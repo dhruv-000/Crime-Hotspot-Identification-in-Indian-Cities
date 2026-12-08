@@ -1,0 +1,3001 @@
+City,Date of Occurrence,Time of Occurrence,Crime Description,Crime Domain,Weapon Used,Victim Age,Victim Gender
+Chennai,06-10-2023,16:13,Assault,Property,None,19,Male
+Nagpur,01-03-2023,11:40,Fraud,Property,None,36,Female
+Bengaluru,07-01-2023,03:18,Burglary,Property,Unknown,25,Male
+Mumbai,26-06-2023,00:35,Theft,Property,Unknown,55,Female
+Hyderabad,26-09-2024,06:53,Theft,Property,None,45,Other
+Ahmedabad,23-05-2023,12:43,Theft,Property,None,52,Male
+Surat,23-02-2024,15:23,Assault,Violent,None,68,Male
+Pune,29-04-2023,13:28,Assault,Property,Unknown,17,Male
+Hyderabad,31-07-2023,22:11,Vehicle Theft,Property,Knife,31,Male
+Nagpur,22-03-2023,10:35,Theft,Cyber,Knife,26,Female
+Nagpur,22-03-2023,19:01,Cyber Crime,Violent,Knife,44,Female
+Chennai,20-03-2024,09:23,Vandalism,Cyber,None,17,Female
+Chennai,20-03-2023,14:45,Assault,Property,Knife,74,Male
+Jaipur,06-02-2024,07:03,Theft,Cyber,None,39,Male
+Ahmedabad,06-11-2023,11:24,Fraud,Violent,Knife,73,Male
+Jaipur,02-05-2023,13:55,Robbery,Cyber,None,41,Female
+Chennai,22-12-2023,12:53,Theft,Cyber,Unknown,60,Male
+Kolkata,14-04-2024,06:08,Theft,Cyber,None,29,Male
+Lucknow,06-12-2023,17:04,Theft,Violent,None,56,Male
+Nagpur,17-07-2023,13:01,Burglary,Property,Unknown,57,Male
+Mumbai,16-05-2024,20:34,Assault,Property,Unknown,30,Female
+Mumbai,08-11-2023,22:58,Vehicle Theft,Property,None,63,Female
+Surat,09-03-2023,15:46,Fraud,Property,Firearm,26,Female
+Kolkata,16-08-2024,16:13,Assault,Property,None,16,Male
+Surat,26-02-2024,11:04,Cyber Crime,Violent,None,41,Male
+Pune,02-11-2024,14:11,Theft,Cyber,Firearm,21,Female
+Kolkata,21-08-2024,22:42,Vehicle Theft,Property,None,22,Male
+Nagpur,11-02-2023,14:16,Burglary,Violent,Knife,19,Female
+Chennai,17-02-2024,20:34,Theft,Property,Blunt object,69,Female
+Lucknow,23-06-2024,18:50,Theft,Property,None,39,Female
+Pune,02-09-2024,11:13,Fraud,Property,None,44,Male
+Delhi,26-11-2023,19:52,Assault,Violent,Unknown,33,Male
+Delhi,29-04-2023,00:50,Burglary,Property,None,58,Female
+Indore,06-11-2024,11:42,Vandalism,Violent,None,51,Male
+Pune,16-10-2024,10:58,Assault,Property,Firearm,55,Male
+Lucknow,03-07-2023,20:46,Assault,Violent,None,47,Male
+Kolkata,18-02-2024,15:33,Vehicle Theft,Property,Unknown,22,Female
+Indore,24-10-2024,12:58,Theft,Violent,Unknown,49,Male
+Indore,02-04-2024,06:58,Robbery,Property,Unknown,16,Male
+Chennai,23-01-2023,21:02,Theft,Violent,None,31,Female
+Delhi,03-02-2023,02:29,Burglary,Violent,None,14,Male
+Indore,02-05-2024,09:39,Cyber Crime,Property,Firearm,36,Female
+Kolkata,07-01-2024,08:21,Robbery,Property,Blunt object,23,Female
+Pune,03-09-2024,12:16,Burglary,Property,Unknown,22,Male
+Kolkata,06-12-2023,21:59,Theft,Property,Firearm,50,Male
+Mumbai,13-07-2023,01:01,Robbery,Property,None,68,Male
+Pune,05-10-2024,20:54,Burglary,Cyber,None,33,Male
+Mumbai,13-10-2024,10:56,Cyber Crime,Property,None,61,Female
+Mumbai,15-04-2023,11:22,Fraud,Violent,Knife,77,Male
+Indore,14-01-2023,09:53,Assault,Property,None,32,Female
+Delhi,08-12-2023,23:27,Theft,Cyber,Unknown,45,Female
+Ahmedabad,05-11-2024,20:01,Theft,Property,Blunt object,70,Male
+Chennai,16-12-2023,14:32,Burglary,Violent,None,61,Male
+Kolkata,30-04-2023,12:55,Theft,Property,Unknown,36,Male
+Kolkata,01-01-2023,17:59,Robbery,Violent,Unknown,50,Male
+Delhi,27-08-2024,23:02,Robbery,Cyber,None,79,
+Mumbai,09-11-2023,23:47,Assault,Violent,None,59,Male
+Lucknow,09-03-2023,10:05,Theft,Property,Blunt object,46,Female
+Delhi,25-01-2023,21:53,Theft,Property,None,65,Male
+Mumbai,27-03-2023,11:31,Cyber Crime,Violent,None,22,Male
+Mumbai,19-05-2023,09:17,Cyber Crime,Property,Unknown,40,Female
+Jaipur,02-02-2023,06:49,Theft,Property,Unknown,26,Male
+Nagpur,17-08-2023,12:54,Robbery,Property,None,56,Female
+Pune,22-12-2023,10:59,Robbery,Property,None,18,Female
+Mumbai,20-07-2024,00:11,Burglary,Property,Knife,64,Female
+Jaipur,17-08-2024,12:51,Cyber Crime,Property,None,47,Male
+Kolkata,03-12-2023,21:21,Vehicle Theft,Property,None,59,Male
+Lucknow,20-03-2024,09:18,Fraud,Property,Knife,60,Female
+Delhi,11-03-2024,09:54,Cyber Crime,Cyber,Unknown,55,Male
+Lucknow,04-09-2023,11:43,Robbery,Property,Blunt object,20,Female
+Nagpur,02-10-2023,18:36,Vehicle Theft,Cyber,None,51,Male
+Bengaluru,27-09-2024,01:07,Theft,Property,Blunt object,51,Male
+Nagpur,27-05-2023,18:04,Fraud,Property,Blunt object,50,Female
+Jaipur,25-05-2023,12:31,Cyber Crime,Property,None,29,Female
+Indore,01-04-2024,22:22,Vehicle Theft,Cyber,None,46,Female
+Bengaluru,20-01-2024,01:55,Robbery,Violent,Firearm,74,Male
+Chennai,14-12-2024,11:06,Robbery,Property,None,67,Male
+Patna,19-01-2024,18:17,Assault,Property,None,52,Male
+Indore,15-11-2024,06:32,Theft,Violent,Unknown,27,Female
+Jaipur,20-12-2024,12:18,Theft,Property,Unknown,68,Female
+Ahmedabad,28-09-2024,22:35,Robbery,Violent,Knife,43,Male
+Pune,27-04-2024,13:52,Vehicle Theft,Property,None,15,Male
+Kolkata,07-10-2024,12:06,Burglary,Cyber,None,61,Male
+Hyderabad,06-10-2024,23:41,Assault,Cyber,Unknown,30,Male
+Kolkata,20-09-2023,12:39,Vehicle Theft,Cyber,None,35,Male
+Pune,11-05-2023,06:34,Theft,Violent,None,25,Male
+Kolkata,10-09-2024,14:45,Cyber Crime,Violent,None,64,Male
+Mumbai,14-02-2024,01:22,Theft,Violent,Knife,22,Male
+Bhopal,04-10-2023,08:58,Burglary,Cyber,None,61,Female
+Bhopal,03-08-2024,23:57,Theft,Violent,Unknown,15,Female
+Ahmedabad,12-04-2024,16:08,Cyber Crime,Violent,None,40,Female
+Delhi,31-07-2024,08:49,Fraud,Cyber,None,65,Male
+Patna,29-01-2023,15:10,Cyber Crime,Violent,None,17,Male
+Bengaluru,18-03-2023,09:23,Vandalism,Violent,Unknown,39,Male
+Mumbai,02-04-2023,01:47,Burglary,Cyber,None,16,Female
+Delhi,25-10-2024,10:17,Cyber Crime,Property,Unknown,60,Male
+Surat,03-01-2024,09:15,Fraud,Property,Unknown,28,Female
+Patna,06-05-2024,12:37,Theft,Violent,Unknown,16,Female
+Bhopal,16-03-2023,19:09,Burglary,Violent,None,72,Male
+Surat,27-11-2023,21:44,Theft,Violent,Knife,22,Male
+Hyderabad,05-09-2023,14:25,Burglary,Cyber,None,61,Female
+Pune,15-07-2024,15:59,Robbery,Violent,Knife,59,Male
+Ahmedabad,08-04-2024,20:08,Burglary,Property,Knife,50,Female
+Mumbai,22-02-2023,22:55,Robbery,Property,Unknown,79,Female
+Mumbai,22-02-2023,01:29,Theft,Violent,None,73,Male
+Ahmedabad,07-09-2023,08:09,Theft,Violent,None,30,Male
+Hyderabad,24-04-2023,06:42,Vehicle Theft,Cyber,None,52,Female
+Mumbai,04-02-2023,15:40,Fraud,Violent,None,53,Male
+Kolkata,28-06-2023,14:38,Vehicle Theft,Property,None,28,Male
+Mumbai,17-12-2023,00:24,Theft,Cyber,None,14,Female
+Lucknow,08-05-2024,16:34,Fraud,Cyber,Blunt object,17,Male
+Mumbai,22-02-2024,01:23,Theft,Violent,Knife,37,Female
+Bhopal,19-08-2023,14:26,Cyber Crime,Property,None,47,Female
+Indore,27-08-2024,16:56,Burglary,Property,Unknown,55,Male
+Delhi,22-07-2024,21:50,Vandalism,Property,None,68,Male
+Delhi,08-09-2023,21:36,Theft,Cyber,Blunt object,67,Male
+Ahmedabad,22-09-2024,11:06,Assault,Cyber,Blunt object,42,Female
+Bengaluru,16-07-2023,08:46,Vandalism,Property,Blunt object,28,Female
+Patna,06-02-2024,23:11,Vehicle Theft,Property,Unknown,76,Female
+Ahmedabad,06-06-2024,07:49,Theft,Property,Blunt object,80,
+Surat,11-10-2024,16:45,Cyber Crime,Cyber,Unknown,32,Male
+Chennai,26-02-2024,10:25,Fraud,Property,Blunt object,30,Female
+Surat,25-10-2023,07:54,Assault,Violent,None,67,Male
+Nagpur,12-07-2023,08:54,Robbery,Property,Unknown,16,Female
+Patna,30-04-2023,14:54,Theft,Property,None,66,Male
+Bengaluru,08-11-2024,22:25,Burglary,Violent,None,64,Male
+Delhi,10-06-2023,03:41,Vehicle Theft,Property,None,71,Male
+Mumbai,12-09-2024,22:20,Assault,Cyber,Blunt object,48,Male
+Bengaluru,28-04-2024,17:08,Vandalism,Property,None,51,Male
+Jaipur,24-02-2023,20:36,Theft,Property,None,29,Male
+Hyderabad,24-08-2023,23:52,Burglary,Cyber,Knife,48,Male
+Kolkata,14-05-2023,16:17,Theft,Violent,Knife,65,Male
+Patna,30-07-2023,23:05,Theft,Violent,Unknown,29,Male
+Jaipur,02-04-2024,21:36,Robbery,Property,Unknown,80,Male
+Chennai,10-05-2024,08:53,Vandalism,Property,None,50,Male
+Mumbai,20-09-2023,06:40,Assault,Violent,None,46,Male
+Lucknow,14-10-2023,20:12,Robbery,Violent,Blunt object,50,Male
+Chennai,08-04-2024,09:28,Assault,Property,None,33,Female
+Delhi,19-11-2023,19:50,Vandalism,Cyber,Blunt object,40,Male
+Jaipur,16-06-2024,19:28,Vehicle Theft,Violent,None,72,Male
+Jaipur,20-12-2024,18:57,Vehicle Theft,Property,Blunt object,39,Male
+Nagpur,15-04-2024,19:24,Assault,Property,None,45,Male
+Mumbai,15-11-2024,02:09,Burglary,Property,None,73,Male
+Delhi,13-01-2023,18:49,Assault,Property,Knife,34,Male
+Hyderabad,02-08-2024,07:09,Robbery,Property,Firearm,29,Male
+Delhi,28-09-2024,10:46,Assault,Cyber,Firearm,55,Female
+Mumbai,12-04-2024,22:17,Burglary,Violent,Blunt object,23,Male
+Mumbai,22-01-2024,02:11,Robbery,Violent,None,33,Female
+Pune,22-05-2023,18:44,Cyber Crime,Property,None,32,Female
+Kolkata,29-08-2023,20:31,Robbery,Property,None,39,Male
+Delhi,21-04-2024,03:59,Theft,Property,Knife,71,Male
+Delhi,16-07-2024,13:37,Cyber Crime,Violent,None,22,Female
+Delhi,24-07-2024,15:30,Fraud,Violent,Blunt object,19,Male
+Kolkata,01-12-2024,12:34,Theft,Property,None,38,Male
+Kolkata,19-10-2024,09:23,Cyber Crime,Property,None,27,Male
+Lucknow,27-01-2023,18:03,Fraud,Cyber,None,40,Male
+Lucknow,20-03-2024,10:25,Vehicle Theft,Violent,None,21,Female
+Patna,28-02-2023,15:02,Assault,Violent,Unknown,66,Male
+Chennai,16-12-2023,11:47,Fraud,Cyber,None,14,Female
+Delhi,26-04-2024,02:41,Theft,Property,Blunt object,68,Male
+Lucknow,22-06-2023,11:31,Cyber Crime,Property,Unknown,29,Male
+Bhopal,07-02-2023,09:34,Cyber Crime,Violent,Unknown,46,Female
+Bengaluru,16-09-2024,17:26,Vandalism,Violent,Unknown,50,Female
+Jaipur,30-06-2024,12:02,Theft,Violent,Blunt object,67,Male
+Hyderabad,07-09-2024,16:00,Fraud,Violent,None,30,Male
+Hyderabad,12-03-2023,16:47,Burglary,Violent,Unknown,33,Male
+Chennai,16-04-2024,16:51,Robbery,Property,Knife,24,Male
+Delhi,13-06-2023,15:05,Fraud,Property,Unknown,34,Male
+Bengaluru,23-04-2023,21:34,Theft,Violent,Unknown,51,Male
+Jaipur,23-09-2023,06:46,Burglary,Property,Unknown,44,Male
+Ahmedabad,31-12-2023,20:42,Assault,Property,None,30,Female
+Lucknow,15-03-2023,23:52,Theft,Cyber,None,66,Male
+Nagpur,18-11-2024,20:12,Assault,Property,None,77,Female
+Kolkata,07-11-2023,15:30,Cyber Crime,Violent,None,32,Female
+Ahmedabad,25-07-2023,13:25,Fraud,Property,None,65,Male
+Bengaluru,09-01-2023,23:42,Burglary,Violent,Blunt object,50,Male
+Mumbai,13-09-2023,13:34,Assault,Violent,Blunt object,59,Male
+Jaipur,15-07-2023,15:52,Burglary,Property,Unknown,72,Female
+Mumbai,05-03-2023,20:13,Assault,Cyber,Blunt object,14,Female
+Delhi,08-02-2024,23:03,Assault,Violent,Knife,35,Female
+Delhi,29-12-2023,12:22,Fraud,Property,Unknown,20,Female
+Chennai,09-07-2023,21:48,Assault,Property,Knife,75,Female
+Delhi,24-02-2024,17:24,Assault,Property,None,40,Female
+Nagpur,18-09-2023,23:59,Theft,Violent,Unknown,54,Female
+Pune,15-11-2024,09:13,Fraud,Property,None,62,Male
+Jaipur,28-03-2023,14:02,Theft,Cyber,Blunt object,28,Female
+Nagpur,01-12-2024,10:18,Theft,Property,Knife,17,Male
+Surat,06-03-2023,09:15,Cyber Crime,Property,None,26,Female
+Bhopal,21-12-2024,08:29,Fraud,Property,Unknown,23,Male
+Kolkata,30-10-2024,13:46,Cyber Crime,Violent,Knife,15,Female
+Patna,19-10-2024,09:19,Cyber Crime,Violent,None,62,Male
+Bhopal,28-06-2023,11:11,Robbery,Property,Blunt object,28,Female
+Jaipur,15-05-2024,19:38,Assault,Property,None,65,Female
+Bhopal,01-11-2023,13:27,Cyber Crime,Property,Blunt object,17,Male
+Surat,29-08-2023,23:41,Burglary,Property,Knife,31,Female
+Delhi,25-03-2024,03:36,Vehicle Theft,Violent,Knife,43,Female
+Indore,08-01-2023,15:30,Robbery,Property,None,28,Female
+Nagpur,23-10-2024,22:08,Vehicle Theft,Cyber,None,58,Male
+Ahmedabad,19-10-2024,09:42,Assault,Property,None,19,Male
+Hyderabad,19-01-2023,11:32,Fraud,Violent,None,59,Female
+Hyderabad,12-06-2024,21:53,Burglary,Violent,Knife,45,Male
+Kolkata,03-04-2023,15:04,Robbery,Cyber,Knife,55,Female
+Bengaluru,12-09-2024,07:45,Vandalism,Property,None,61,Male
+Bengaluru,07-03-2023,21:15,Robbery,Violent,Knife,63,Female
+Patna,19-05-2023,09:08,Fraud,Violent,None,25,Male
+Lucknow,04-05-2023,13:52,Theft,Violent,Knife,50,Male
+Mumbai,11-09-2024,00:58,Burglary,Cyber,None,56,Male
+Hyderabad,03-11-2024,11:55,Theft,Property,Knife,31,Female
+Kolkata,12-04-2024,15:37,Fraud,Property,None,37,Male
+Ahmedabad,09-08-2024,15:43,Theft,Property,Unknown,20,Male
+Bengaluru,10-04-2023,23:26,Vehicle Theft,Violent,None,33,Male
+Surat,28-09-2024,19:00,Cyber Crime,Cyber,None,48,Male
+Delhi,29-12-2024,14:58,Fraud,Cyber,Unknown,71,Male
+Lucknow,14-10-2023,11:24,Burglary,Cyber,None,77,Female
+Bengaluru,23-06-2023,22:32,Vehicle Theft,Violent,None,28,Male
+Kolkata,22-08-2023,17:19,Cyber Crime,Property,Unknown,32,Male
+Bengaluru,20-05-2023,13:40,Fraud,Violent,Unknown,70,Female
+Ahmedabad,05-02-2024,10:05,Assault,Violent,Blunt object,50,Female
+Delhi,25-02-2023,23:21,Theft,Property,Knife,27,Female
+Delhi,04-09-2023,13:10,Assault,Cyber,None,28,Female
+Mumbai,08-05-2024,17:14,Cyber Crime,Property,Blunt object,66,Male
+Patna,27-06-2024,18:22,Theft,Property,Firearm,28,Male
+Jaipur,24-09-2023,15:05,Fraud,Cyber,Unknown,67,Male
+Delhi,08-03-2023,23:45,Robbery,Cyber,None,35,Female
+Ahmedabad,21-06-2023,09:53,Theft,Cyber,None,73,Male
+Hyderabad,10-06-2024,13:25,Theft,Violent,None,28,Female
+Hyderabad,11-06-2023,22:40,Theft,Property,Knife,43,Male
+Indore,20-06-2023,11:44,Cyber Crime,Property,None,30,Male
+Lucknow,27-12-2024,20:32,Burglary,Property,Unknown,69,Male
+Mumbai,13-07-2024,10:49,Fraud,Property,Firearm,67,Female
+Delhi,26-10-2024,21:17,Burglary,Violent,None,31,Other
+Surat,26-10-2023,08:51,Assault,Property,Unknown,22,Male
+Pune,16-10-2023,21:17,Theft,Property,Firearm,15,Female
+Patna,14-11-2023,20:20,Assault,Property,None,80,Male
+Bengaluru,24-01-2024,16:20,Assault,Property,Unknown,53,Male
+Bengaluru,04-04-2023,22:49,Vandalism,Property,None,67,Male
+Mumbai,07-07-2023,23:00,Assault,Violent,Blunt object,44,Male
+Bengaluru,10-01-2023,23:33,Theft,Violent,None,71,Female
+Delhi,30-06-2023,14:12,Assault,Property,Blunt object,64,Male
+Ahmedabad,05-09-2023,19:14,Fraud,Property,Blunt object,49,Male
+Lucknow,14-10-2024,16:55,Assault,Cyber,None,23,Female
+Mumbai,15-10-2024,23:30,Assault,Cyber,None,44,Male
+Nagpur,04-05-2024,06:21,Robbery,Property,None,67,Male
+Kolkata,13-12-2023,17:00,Theft,Violent,Unknown,20,Female
+Bhopal,10-06-2024,13:32,Burglary,Property,None,38,Male
+Bengaluru,14-02-2024,02:37,Vehicle Theft,Violent,None,48,Female
+Bhopal,08-06-2023,22:16,Theft,Violent,None,36,Male
+Lucknow,09-01-2024,13:22,Assault,Cyber,None,14,Female
+Nagpur,30-01-2023,15:53,Assault,Property,Unknown,28,Female
+Ahmedabad,25-10-2023,09:49,Theft,Property,None,33,Male
+Surat,09-12-2024,17:37,Fraud,Property,None,15,Female
+Delhi,06-01-2024,01:44,Theft,Property,Blunt object,31,Female
+Lucknow,22-05-2024,07:08,Burglary,Violent,None,53,Female
+Bengaluru,06-12-2023,11:56,Vandalism,Violent,None,56,Female
+Bengaluru,26-07-2023,08:10,Assault,Property,Unknown,70,Male
+Jaipur,21-10-2023,13:14,Fraud,Cyber,None,33,Female
+Indore,24-10-2024,15:43,Fraud,Property,Firearm,25,Other
+Bhopal,20-07-2024,14:54,Theft,Violent,Blunt object,33,Female
+Chennai,16-07-2023,10:01,Cyber Crime,Cyber,None,47,Female
+Hyderabad,21-01-2024,11:46,Burglary,Property,Knife,77,Male
+Delhi,17-08-2024,21:49,Burglary,Property,Knife,43,Female
+Hyderabad,11-04-2023,13:32,Theft,Violent,None,59,Female
+Jaipur,05-01-2024,13:02,Vehicle Theft,Violent,Unknown,28,Male
+Kolkata,11-02-2024,06:34,Vandalism,Property,None,21,Female
+Lucknow,30-06-2023,08:37,Assault,Cyber,Knife,33,Male
+Surat,04-08-2023,21:58,Robbery,Property,Knife,31,Male
+Lucknow,19-12-2024,23:47,Robbery,Violent,Blunt object,79,Male
+Bengaluru,01-05-2023,08:35,Fraud,Cyber,Unknown,53,Male
+Kolkata,05-02-2023,11:34,Theft,Property,Unknown,79,Male
+Bhopal,26-07-2024,08:51,Fraud,Property,None,28,Male
+Pune,11-08-2024,15:51,Assault,Violent,None,46,Male
+Kolkata,04-04-2024,17:24,Burglary,Property,None,25,Male
+Kolkata,16-05-2023,14:51,Vehicle Theft,Property,Unknown,21,Male
+Surat,30-06-2023,23:22,Vehicle Theft,Cyber,None,51,Female
+Delhi,07-12-2024,01:47,Burglary,Property,Knife,20,Male
+Ahmedabad,14-07-2023,12:28,Robbery,Violent,Unknown,68,Female
+Hyderabad,21-07-2023,07:52,Vehicle Theft,Property,None,22,Female
+Patna,05-12-2024,22:55,Assault,Cyber,None,23,Male
+Jaipur,23-10-2024,11:21,Vandalism,Violent,Unknown,18,Female
+Bengaluru,30-03-2024,06:08,Vandalism,Property,Unknown,69,Female
+Chennai,22-11-2024,08:06,Burglary,Property,Unknown,43,Male
+Pune,26-01-2023,22:06,Theft,Cyber,Knife,80,Female
+Delhi,08-10-2023,01:54,Burglary,Property,None,38,Male
+Pune,17-04-2023,22:42,Theft,Property,None,33,Male
+Jaipur,20-11-2024,14:51,Cyber Crime,Cyber,Knife,47,Female
+Bhopal,21-06-2024,18:02,Robbery,Property,Blunt object,59,Male
+Kolkata,28-06-2024,23:04,Theft,Violent,Unknown,58,Other
+Patna,07-07-2023,11:36,Cyber Crime,Property,Blunt object,37,Male
+Indore,20-12-2024,09:14,Cyber Crime,Cyber,None,77,Male
+Delhi,03-08-2024,11:57,Fraud,Violent,None,15,Male
+Indore,16-09-2023,15:38,Cyber Crime,Property,None,43,Male
+Nagpur,18-04-2023,20:03,Robbery,Property,Knife,38,Male
+Chennai,23-09-2024,15:51,Cyber Crime,Violent,Blunt object,76,Female
+Mumbai,09-08-2023,13:35,Fraud,Cyber,None,74,Male
+Kolkata,28-12-2023,13:52,Vehicle Theft,Violent,None,52,Female
+Chennai,28-04-2023,11:39,Assault,Property,None,32,Female
+Indore,04-09-2023,08:12,Cyber Crime,Property,Blunt object,65,Male
+Kolkata,18-11-2023,23:09,Robbery,Property,Unknown,25,Male
+Delhi,04-04-2024,21:03,Vehicle Theft,Property,None,63,Male
+Jaipur,12-01-2024,06:06,Theft,Violent,None,43,
+Nagpur,12-11-2024,09:45,Fraud,Violent,Unknown,51,Male
+Indore,08-06-2024,12:03,Robbery,Violent,Blunt object,67,Female
+Mumbai,05-09-2024,11:02,Fraud,Violent,Blunt object,31,Female
+Delhi,25-03-2023,03:45,Burglary,Property,None,24,Male
+Kolkata,25-11-2024,19:30,Theft,Violent,Blunt object,41,Male
+Ahmedabad,06-07-2023,12:57,Burglary,Property,None,73,Male
+Pune,13-07-2024,07:26,Theft,Cyber,,39,Male
+Hyderabad,11-08-2024,16:24,Vehicle Theft,Cyber,None,60,Female
+Mumbai,01-09-2023,22:39,Assault,Property,Blunt object,46,Male
+Pune,28-06-2024,17:32,Theft,Violent,Unknown,59,Female
+Hyderabad,25-10-2023,14:53,Fraud,Property,None,37,Male
+Patna,28-07-2024,17:55,Fraud,Property,None,50,Female
+Mumbai,30-06-2024,20:58,Cyber Crime,Property,None,35,Male
+Delhi,20-09-2024,10:23,Cyber Crime,Violent,None,75,Female
+Delhi,26-10-2023,12:12,Vandalism,Violent,Firearm,63,Female
+Delhi,24-04-2023,22:58,Burglary,Property,None,16,Male
+Ahmedabad,11-09-2024,10:56,Fraud,Property,Blunt object,54,Male
+Indore,01-04-2023,06:07,Robbery,Property,Firearm,56,Male
+Delhi,02-02-2024,02:15,Theft,Property,None,42,Male
+Chennai,12-04-2024,21:23,Vandalism,Property,None,58,Male
+Nagpur,02-02-2024,13:59,Burglary,Property,None,67,Female
+Ahmedabad,14-02-2024,11:39,Burglary,Cyber,None,70,Male
+Indore,30-05-2023,15:15,Robbery,Property,None,21,Male
+Surat,11-07-2024,13:55,Cyber Crime,Property,Unknown,27,Female
+Indore,15-09-2023,13:11,Assault,Property,None,22,Other
+Chennai,16-02-2023,15:36,Burglary,Property,Firearm,48,Female
+Surat,26-03-2023,11:29,Theft,Violent,Knife,77,Male
+Patna,06-06-2024,07:34,Burglary,Violent,Firearm,28,Female
+Indore,11-04-2023,21:21,Theft,Violent,Unknown,80,Male
+Bengaluru,06-03-2023,18:49,Assault,Property,Unknown,24,Other
+Hyderabad,26-10-2024,13:12,Vandalism,Cyber,Knife,20,Male
+Delhi,19-01-2023,23:18,Theft,Property,None,54,Male
+Ahmedabad,12-02-2023,15:17,Theft,Property,None,79,Female
+Delhi,07-09-2024,21:33,Burglary,Property,Knife,27,Male
+Ahmedabad,13-07-2023,14:17,Cyber Crime,Property,None,63,Female
+Bengaluru,22-10-2024,02:13,Vehicle Theft,Violent,None,47,Other
+Kolkata,01-07-2023,19:49,Fraud,Violent,Unknown,47,Male
+Kolkata,25-12-2023,16:29,Theft,Property,None,48,Female
+Hyderabad,09-01-2024,14:38,Vandalism,Violent,Blunt object,71,Male
+Mumbai,13-07-2024,21:29,Theft,Cyber,Blunt object,43,Female
+Indore,15-03-2023,14:14,Robbery,Property,None,18,Male
+Bengaluru,22-11-2023,01:19,Theft,Cyber,None,45,Male
+Delhi,01-09-2024,01:09,Theft,Violent,Firearm,58,Male
+Chennai,26-04-2023,22:00,Robbery,Property,None,28,Other
+Pune,17-10-2023,16:07,Theft,Property,None,69,Male
+Bengaluru,27-03-2024,21:30,Vehicle Theft,Cyber,None,54,Male
+Jaipur,16-08-2024,12:24,Cyber Crime,Violent,None,43,Male
+Chennai,10-03-2024,17:40,Assault,Property,None,15,Female
+Lucknow,19-12-2023,23:06,Burglary,Cyber,Knife,57,Male
+Lucknow,27-09-2024,13:26,Assault,Property,Knife,78,Male
+Hyderabad,04-09-2023,07:56,Robbery,Violent,None,52,Male
+Delhi,22-08-2024,19:28,Fraud,Violent,Blunt object,18,Female
+Pune,10-09-2024,09:25,Theft,Property,Blunt object,33,Female
+Bengaluru,03-02-2023,03:37,Burglary,Cyber,None,69,Female
+Bengaluru,01-04-2024,21:14,Assault,Violent,None,61,Female
+Lucknow,19-02-2024,19:47,Robbery,Violent,Unknown,43,Female
+Jaipur,26-01-2023,12:35,Robbery,Property,None,33,Male
+Mumbai,11-04-2023,21:04,Theft,Violent,Blunt object,63,Female
+Mumbai,11-03-2024,11:49,Vandalism,Property,Unknown,57,Female
+Ahmedabad,23-02-2024,10:57,Theft,Property,None,49,Female
+Indore,30-05-2024,10:34,Cyber Crime,Cyber,,50,Male
+Bhopal,24-12-2023,10:28,Assault,Property,Blunt object,58,Female
+Delhi,28-06-2023,14:05,Assault,Property,Blunt object,27,Male
+Jaipur,21-12-2024,10:32,Robbery,Cyber,Unknown,42,Male
+Kolkata,01-06-2023,09:13,Theft,Cyber,Knife,61,Male
+Surat,13-01-2024,17:26,Theft,Property,None,15,Female
+Jaipur,22-08-2024,19:21,Vehicle Theft,Cyber,Unknown,58,Male
+Delhi,04-09-2023,19:35,Vandalism,Violent,None,45,Female
+Surat,17-09-2023,17:12,Robbery,Property,None,59,Female
+Bengaluru,18-07-2023,22:50,Burglary,Violent,None,65,Female
+Bengaluru,22-09-2023,22:58,Theft,Property,None,22,Male
+Chennai,30-06-2024,09:54,Assault,Property,Firearm,48,Male
+Bengaluru,01-11-2023,00:04,Burglary,Violent,Unknown,47,Male
+Indore,22-08-2024,21:04,Burglary,Property,Blunt object,59,Male
+Bengaluru,16-01-2024,21:30,Theft,Violent,Unknown,27,Male
+Delhi,18-11-2023,21:16,Assault,Property,None,69,Male
+Kolkata,14-10-2024,12:33,Theft,Violent,None,18,Female
+Kolkata,07-08-2024,19:45,Theft,Property,Unknown,17,Female
+Delhi,17-04-2023,23:17,Vehicle Theft,Cyber,,46,Male
+Indore,17-09-2024,09:41,Cyber Crime,Cyber,Knife,40,Female
+Mumbai,09-10-2024,03:45,Theft,Cyber,Knife,62,Male
+Ahmedabad,16-11-2024,10:01,Burglary,Property,Unknown,21,Male
+Mumbai,03-10-2024,15:13,Fraud,Violent,None,80,Female
+Ahmedabad,06-11-2024,07:27,Theft,Property,Knife,50,Female
+Indore,16-09-2024,10:26,Theft,Property,None,51,Female
+Bengaluru,20-04-2024,02:21,Robbery,Property,None,21,Male
+Kolkata,17-10-2024,12:26,Fraud,Violent,None,63,Male
+Kolkata,01-06-2024,11:45,Theft,Violent,Unknown,17,Male
+Kolkata,24-05-2024,10:41,Burglary,Cyber,Firearm,52,Male
+Kolkata,17-01-2023,11:31,Fraud,Property,Unknown,14,Male
+Lucknow,10-03-2024,23:40,Theft,Cyber,Blunt object,41,Male
+Nagpur,05-03-2023,21:45,Burglary,Cyber,Knife,23,Male
+Ahmedabad,22-01-2023,20:34,Vehicle Theft,Property,Unknown,69,Male
+Patna,07-03-2024,20:04,Vandalism,Property,None,30,Other
+Pune,20-02-2024,13:11,Theft,Property,None,23,Female
+Delhi,08-03-2024,02:01,Theft,Violent,Unknown,61,Male
+Hyderabad,21-08-2023,13:04,Fraud,Property,None,78,Female
+Kolkata,11-10-2023,09:10,Burglary,Violent,Knife,31,Male
+Pune,07-07-2024,20:54,Robbery,Property,Blunt object,71,Male
+Lucknow,01-10-2023,12:19,Fraud,Violent,None,79,Male
+Lucknow,13-04-2023,10:55,Vandalism,Violent,Unknown,66,Female
+Jaipur,24-09-2024,15:16,Fraud,Violent,Unknown,15,Male
+Chennai,08-07-2024,11:19,Theft,Violent,Unknown,56,Female
+Hyderabad,10-09-2023,07:02,Vandalism,Property,Unknown,76,Male
+Mumbai,08-05-2023,11:45,Vandalism,Property,Blunt object,24,Male
+Delhi,02-08-2023,10:01,Fraud,Property,None,37,Male
+Ahmedabad,03-06-2024,14:40,Cyber Crime,Property,None,51,Male
+Indore,07-07-2023,16:37,Fraud,Property,None,62,Female
+Chennai,20-06-2023,08:18,Burglary,Property,None,26,Female
+Delhi,09-11-2023,12:00,Fraud,Violent,Unknown,46,Female
+Ahmedabad,12-05-2024,14:11,Theft,Violent,,77,Male
+Hyderabad,30-04-2024,07:06,Assault,Cyber,None,59,Female
+Pune,08-05-2023,23:05,Theft,Violent,None,18,Female
+Jaipur,29-09-2023,20:33,Vehicle Theft,Property,Unknown,69,Male
+Kolkata,03-09-2023,16:36,Theft,Property,Unknown,59,Male
+Lucknow,06-03-2023,11:39,Cyber Crime,Violent,None,47,Male
+Patna,28-09-2023,22:56,Assault,Cyber,None,41,Male
+Mumbai,15-05-2023,11:01,Assault,Violent,Knife,22,Male
+Hyderabad,01-10-2023,15:06,Burglary,Cyber,Knife,51,Male
+Chennai,26-06-2023,09:43,Theft,Violent,Blunt object,21,Female
+Chennai,21-06-2024,16:10,Assault,Violent,None,46,Male
+Mumbai,15-04-2023,01:48,Robbery,Property,None,30,Female
+Surat,28-04-2024,11:58,Burglary,Violent,Unknown,22,Male
+Pune,06-06-2024,23:26,Theft,Cyber,Firearm,55,Male
+Bhopal,12-08-2023,18:36,Theft,Violent,Blunt object,29,Female
+Delhi,10-02-2024,03:49,Theft,Property,None,21,Female
+Bhopal,03-09-2024,23:04,Robbery,Property,Blunt object,61,Female
+Jaipur,24-04-2024,20:04,Vandalism,Property,Unknown,69,Male
+Bengaluru,29-03-2024,09:24,Assault,Property,Unknown,61,Female
+Delhi,04-11-2024,22:56,Theft,Property,Unknown,46,Male
+Indore,12-05-2023,15:26,Burglary,Violent,None,44,Male
+Surat,08-10-2024,14:21,Vandalism,Property,Blunt object,25,Female
+Nagpur,13-05-2023,21:43,Assault,Cyber,Knife,21,Female
+Indore,21-03-2024,09:06,Cyber Crime,Violent,Unknown,59,Male
+Patna,28-05-2023,14:34,Fraud,Property,Unknown,78,Female
+Ahmedabad,07-05-2024,14:07,Assault,Cyber,None,76,Female
+Bhopal,29-02-2024,11:45,Assault,Property,Knife,80,Male
+Bengaluru,17-09-2023,14:21,Cyber Crime,Property,Knife,54,Male
+Nagpur,03-01-2024,07:14,Assault,Violent,None,35,Male
+Mumbai,03-07-2024,12:47,Fraud,Cyber,None,22,Male
+Pune,14-10-2024,08:59,Theft,Property,Unknown,74,Other
+Delhi,07-06-2023,00:29,Theft,Property,Unknown,42,Female
+Nagpur,07-04-2024,07:30,Burglary,Property,None,40,Male
+Pune,08-02-2023,16:45,Assault,Property,None,48,Female
+Hyderabad,29-03-2023,12:19,Robbery,Violent,None,64,Female
+Pune,23-07-2024,19:33,Assault,Violent,None,30,Male
+Bhopal,23-12-2024,15:27,Robbery,Property,None,30,Male
+Jaipur,06-06-2024,13:04,Vehicle Theft,Violent,Unknown,38,Female
+Bhopal,03-04-2023,19:48,Fraud,Property,Firearm,74,Female
+Mumbai,28-01-2024,21:25,Burglary,Property,Knife,29,Male
+Ahmedabad,10-04-2023,21:14,Assault,Violent,Firearm,49,Male
+Chennai,30-10-2023,11:54,Burglary,Violent,None,42,Male
+Ahmedabad,06-03-2023,06:48,Vehicle Theft,Property,None,37,Male
+Mumbai,05-12-2023,06:26,Assault,Property,None,38,Male
+Bengaluru,06-06-2023,11:16,Vandalism,Property,None,58,Female
+Indore,18-12-2023,09:55,Cyber Crime,Violent,None,64,Male
+Nagpur,29-06-2024,18:53,Theft,Violent,Knife,35,Male
+Delhi,15-05-2024,09:26,Assault,Violent,Knife,24,Other
+Delhi,28-02-2024,22:54,Burglary,Property,None,80,Male
+Nagpur,29-05-2023,11:22,Assault,Property,None,31,Female
+Bhopal,01-05-2023,11:49,Fraud,Property,None,65,Male
+Ahmedabad,27-10-2023,21:23,Theft,Property,Knife,61,Male
+Jaipur,03-09-2023,14:41,Vehicle Theft,Property,Firearm,33,Female
+Patna,29-09-2023,12:05,Theft,Property,None,26,Male
+Mumbai,21-06-2024,09:05,Fraud,Property,Unknown,32,Female
+Lucknow,15-12-2024,08:03,Cyber Crime,Violent,None,68,Female
+Delhi,07-04-2023,15:06,Cyber Crime,Property,None,22,Female
+Hyderabad,25-03-2024,07:18,Assault,Property,Knife,30,Male
+Hyderabad,16-12-2024,15:08,Cyber Crime,Violent,None,61,Female
+Pune,17-11-2023,14:28,Theft,Violent,Knife,40,Female
+Bengaluru,17-01-2023,02:07,Burglary,Violent,Knife,34,Female
+Hyderabad,17-09-2023,17:21,Robbery,Property,None,56,Female
+Mumbai,10-09-2023,12:01,Cyber Crime,Property,Knife,64,Male
+Bhopal,19-12-2023,12:37,Cyber Crime,Violent,Knife,36,Female
+Pune,19-05-2023,21:58,Assault,Violent,None,24,Male
+Pune,07-04-2024,19:56,Cyber Crime,Property,Blunt object,59,Female
+Surat,15-01-2024,14:31,Robbery,Cyber,None,48,Female
+Jaipur,15-10-2023,15:41,Cyber Crime,Property,Unknown,51,Female
+Bengaluru,21-03-2024,15:54,Fraud,Violent,Unknown,54,Female
+Ahmedabad,30-09-2024,10:36,Burglary,Property,Blunt object,20,Male
+Chennai,02-08-2024,07:26,Assault,Cyber,Knife,64,Male
+Chennai,10-09-2024,07:08,Burglary,Cyber,Blunt object,50,Male
+Delhi,09-03-2024,02:36,Theft,Property,Blunt object,29,Male
+Lucknow,10-04-2023,22:22,Theft,Property,Firearm,46,Female
+Chennai,15-04-2023,15:24,Theft,Property,Knife,67,Female
+Bengaluru,19-07-2023,22:44,Burglary,Property,Unknown,56,Female
+Surat,27-05-2023,14:36,Theft,Cyber,None,29,Female
+Delhi,13-09-2023,09:31,Fraud,Property,None,21,Male
+Delhi,12-11-2023,18:30,Vandalism,Cyber,None,22,Male
+Ahmedabad,14-01-2024,07:22,Theft,Violent,None,32,Female
+Nagpur,11-08-2024,13:45,Fraud,Property,Unknown,66,Male
+Nagpur,24-12-2024,16:51,Theft,Violent,Blunt object,39,Female
+Nagpur,07-09-2024,10:19,Assault,Property,None,14,Female
+Bengaluru,10-07-2023,21:04,Burglary,Cyber,Unknown,43,Female
+Hyderabad,03-06-2023,12:21,Assault,Property,None,15,Male
+Jaipur,14-01-2024,11:28,Fraud,Cyber,Unknown,20,Female
+Chennai,20-12-2024,10:38,Fraud,Property,None,48,Male
+Bhopal,08-01-2023,18:51,Theft,Property,None,33,Male
+Pune,08-01-2023,21:05,Theft,Violent,Knife,21,Male
+Mumbai,11-10-2024,23:58,Robbery,Property,Unknown,53,Male
+Chennai,24-03-2023,09:25,Fraud,Property,Knife,63,Male
+Patna,05-09-2024,06:57,Burglary,Cyber,Blunt object,35,Male
+Surat,16-05-2024,13:33,Cyber Crime,Property,None,16,Male
+Bengaluru,02-04-2024,22:27,Theft,Violent,Unknown,28,Female
+Delhi,31-07-2024,19:54,Assault,Violent,None,51,Female
+Lucknow,08-01-2023,12:14,Vehicle Theft,Property,Firearm,55,Male
+Ahmedabad,27-09-2024,23:33,Assault,Property,Knife,36,Female
+Chennai,04-10-2023,10:38,Theft,Violent,Firearm,22,Male
+Delhi,24-04-2024,21:34,Robbery,Cyber,None,80,Female
+Ahmedabad,01-11-2024,14:35,Cyber Crime,Property,None,35,Male
+Mumbai,15-10-2023,12:24,Cyber Crime,Cyber,None,79,Male
+Lucknow,18-09-2024,06:03,Vandalism,Property,Knife,29,Male
+Delhi,15-03-2024,00:22,Robbery,Violent,None,18,Female
+Kolkata,29-11-2024,15:16,Theft,Property,Unknown,18,Female
+Surat,17-06-2023,22:46,Theft,Property,Firearm,75,Other
+Patna,22-12-2024,21:04,Burglary,Property,Unknown,55,Female
+Lucknow,04-11-2024,10:51,Robbery,Property,None,59,Other
+Mumbai,13-09-2024,11:01,Assault,Cyber,None,76,Male
+Patna,06-09-2024,10:51,Fraud,Property,Knife,35,Male
+Jaipur,28-05-2023,17:13,Robbery,Violent,None,43,Female
+Bengaluru,22-09-2024,09:00,Assault,Violent,None,55,Male
+Indore,07-05-2023,14:27,Assault,Property,None,63,Other
+Ahmedabad,13-05-2023,17:09,Vehicle Theft,Property,None,75,Female
+Hyderabad,14-07-2024,15:18,Theft,Cyber,None,55,Male
+Delhi,18-04-2024,22:28,Vehicle Theft,Property,None,15,Male
+Bhopal,20-06-2023,06:21,Theft,Violent,Blunt object,24,Female
+Bengaluru,04-09-2024,09:15,Assault,Property,None,75,Male
+Pune,26-11-2023,17:23,Robbery,Violent,Blunt object,76,Male
+Pune,28-05-2023,11:16,Theft,Property,Unknown,41,Male
+Chennai,21-12-2023,10:40,Vandalism,Cyber,None,69,Male
+Delhi,10-03-2023,23:04,Vandalism,Property,None,57,Male
+Chennai,05-05-2023,09:09,Theft,Violent,None,62,Female
+Ahmedabad,13-04-2024,06:22,Vandalism,Property,None,53,Male
+Delhi,31-05-2023,03:40,Vehicle Theft,Cyber,Blunt object,64,Male
+Bhopal,17-02-2024,13:49,Fraud,Property,Unknown,18,Female
+Bengaluru,24-03-2023,02:15,Burglary,Property,Blunt object,23,Female
+Delhi,02-04-2023,14:50,Fraud,Property,Blunt object,79,Male
+Hyderabad,25-03-2024,08:48,Burglary,Cyber,None,58,Male
+Kolkata,04-05-2024,23:27,Theft,Violent,None,47,Male
+Lucknow,21-05-2024,11:50,Robbery,Property,Knife,59,Male
+Ahmedabad,24-08-2023,18:54,Assault,Property,None,46,Male
+Nagpur,18-08-2023,11:25,Burglary,Property,None,69,Male
+Hyderabad,20-07-2023,06:20,Theft,Violent,None,56,Male
+Indore,21-04-2023,15:59,Assault,Cyber,Unknown,24,Female
+Patna,26-07-2023,20:24,Theft,Property,None,39,Male
+Lucknow,29-01-2023,17:01,Burglary,Violent,Unknown,52,Male
+Bhopal,03-04-2023,07:39,Robbery,Property,None,71,Female
+Hyderabad,16-07-2023,09:44,Burglary,Violent,None,26,Male
+Hyderabad,06-09-2023,18:39,Burglary,Violent,Unknown,14,Female
+Patna,05-09-2023,15:30,Theft,Property,None,54,Male
+Patna,23-06-2023,19:29,Theft,Property,Blunt object,38,Male
+Ahmedabad,02-04-2024,19:57,Vandalism,Violent,None,68,Female
+Jaipur,08-09-2024,11:43,Theft,Property,Unknown,67,Male
+Delhi,16-06-2023,09:10,Assault,Property,None,76,Male
+Hyderabad,05-07-2023,16:27,Theft,Cyber,None,63,Male
+Hyderabad,10-10-2023,15:19,Burglary,Property,None,19,Male
+Nagpur,01-08-2023,14:08,Robbery,Violent,Knife,38,Male
+Ahmedabad,05-09-2024,15:10,Assault,Property,Knife,54,Female
+Delhi,17-12-2024,01:38,Theft,Property,None,74,Male
+Delhi,26-01-2023,01:24,Burglary,Violent,Knife,39,Male
+Hyderabad,23-04-2023,08:50,Assault,Property,Blunt object,55,Male
+Jaipur,08-09-2023,22:58,Assault,Violent,Blunt object,57,Female
+Patna,06-11-2024,12:00,Cyber Crime,Cyber,None,50,Male
+Patna,17-08-2024,09:08,Assault,Property,Blunt object,80,Male
+Chennai,15-04-2024,13:21,Cyber Crime,Property,Knife,67,Female
+Mumbai,09-05-2024,10:53,Fraud,Violent,Unknown,46,Male
+Lucknow,17-09-2024,08:59,Theft,Property,None,60,Female
+Bengaluru,24-05-2023,22:06,Vandalism,Property,None,46,Male
+Pune,28-01-2024,19:00,Burglary,Property,Knife,31,Other
+Jaipur,29-06-2023,14:51,Cyber Crime,Property,Unknown,55,Male
+Bengaluru,22-05-2023,22:19,Burglary,Violent,Knife,55,Female
+Mumbai,15-11-2024,19:22,Assault,Violent,None,71,Female
+Patna,14-11-2024,08:33,Theft,Violent,None,28,Male
+Bhopal,22-12-2024,20:16,Assault,Property,None,34,Male
+Lucknow,07-04-2024,17:03,Vehicle Theft,Violent,None,65,Male
+Nagpur,27-06-2024,23:18,Robbery,Property,None,43,Male
+Kolkata,26-06-2023,18:17,Vandalism,Cyber,Knife,22,Female
+Bengaluru,23-11-2023,14:50,Cyber Crime,Property,Unknown,71,Other
+Ahmedabad,25-09-2023,23:24,Assault,Violent,Blunt object,15,Female
+Indore,30-03-2023,12:21,Assault,Property,Knife,29,Female
+Hyderabad,01-06-2023,06:42,Theft,Property,None,35,Male
+Indore,15-07-2024,12:16,Assault,Cyber,Blunt object,74,Female
+Delhi,18-09-2023,22:46,Robbery,Property,None,59,Male
+Jaipur,24-09-2023,23:34,Theft,Violent,Unknown,70,Male
+Indore,06-08-2023,20:50,Theft,Property,Unknown,51,Female
+Mumbai,20-06-2024,01:50,Burglary,Cyber,Unknown,35,Female
+Delhi,07-08-2024,00:08,Theft,Violent,None,23,Female
+Surat,31-01-2023,19:11,Theft,Cyber,None,44,Female
+Delhi,02-01-2023,00:16,Theft,Violent,Unknown,63,Male
+Pune,12-07-2024,09:17,Robbery,Property,None,20,Female
+Delhi,21-05-2023,23:34,Theft,Violent,None,78,Male
+Chennai,28-06-2024,11:04,Burglary,Property,Blunt object,26,Male
+Chennai,30-08-2023,18:57,Theft,Property,None,45,Female
+Nagpur,10-03-2023,10:00,Vehicle Theft,Cyber,Firearm,79,Male
+Bhopal,16-05-2024,06:03,Assault,Property,None,23,Male
+Hyderabad,19-05-2024,10:52,Vandalism,Violent,None,62,Male
+Ahmedabad,09-03-2023,15:36,Burglary,Property,Unknown,69,Male
+Lucknow,03-01-2024,08:39,Theft,Violent,None,25,Female
+Surat,27-11-2024,18:43,Cyber Crime,Property,None,32,Female
+Chennai,01-10-2023,18:36,Assault,Property,None,78,Female
+Bhopal,10-07-2023,15:11,Assault,Property,Knife,73,Male
+Patna,04-07-2023,11:50,Assault,Property,None,65,Male
+Chennai,18-06-2023,13:44,Burglary,Property,Blunt object,14,Other
+Patna,04-11-2023,14:20,Vandalism,Cyber,None,51,Female
+Bengaluru,14-10-2023,03:49,Theft,Violent,Blunt object,38,Male
+Delhi,26-03-2023,12:17,Assault,Violent,Blunt object,50,Other
+Chennai,24-09-2024,23:50,Theft,Violent,None,38,Male
+Kolkata,07-08-2024,15:38,Burglary,Property,Firearm,14,Male
+Surat,03-09-2023,08:27,Burglary,Property,Unknown,20,Male
+Chennai,12-01-2023,09:04,Fraud,Violent,None,23,Male
+Kolkata,07-10-2024,13:09,Fraud,Cyber,Knife,71,
+Ahmedabad,02-02-2023,22:12,Theft,Property,Blunt object,35,Female
+Chennai,18-09-2023,06:01,Theft,Violent,None,34,Male
+Delhi,02-12-2024,09:00,Assault,Violent,Blunt object,24,Male
+Chennai,13-05-2023,17:03,Burglary,Violent,None,65,Male
+Chennai,14-04-2024,23:00,Vehicle Theft,Property,None,16,Female
+Lucknow,20-10-2023,23:47,Vandalism,Property,Unknown,60,Female
+Kolkata,28-01-2023,22:20,Robbery,Property,Knife,73,Male
+Jaipur,04-12-2023,13:10,Burglary,Property,Firearm,77,Male
+Mumbai,19-08-2024,21:46,Robbery,Property,None,47,Male
+Lucknow,25-05-2023,22:07,Theft,Property,None,41,Female
+Ahmedabad,09-10-2023,19:20,Theft,Violent,Knife,38,Male
+Kolkata,07-04-2024,06:48,Theft,Violent,Blunt object,46,Male
+Pune,02-08-2023,07:43,Theft,Cyber,Firearm,41,Male
+Chennai,19-02-2024,18:48,Robbery,Violent,None,49,Female
+Chennai,16-10-2023,23:04,Robbery,Violent,Blunt object,41,Female
+Lucknow,02-04-2024,10:55,Fraud,Violent,Unknown,72,Male
+Patna,17-10-2023,12:26,Cyber Crime,Violent,Knife,31,Female
+Kolkata,16-06-2023,06:36,Theft,Property,None,47,Female
+Ahmedabad,30-08-2023,08:10,Robbery,Property,Blunt object,63,Male
+Hyderabad,07-07-2023,12:51,Fraud,Property,Knife,33,Female
+Patna,14-06-2023,08:10,Fraud,Cyber,None,45,Female
+Surat,11-02-2023,11:24,Assault,Cyber,None,78,Female
+Delhi,19-01-2023,00:28,Theft,Cyber,None,38,Female
+Kolkata,29-01-2024,13:30,Theft,Cyber,Knife,50,Male
+Indore,05-11-2023,13:35,Assault,Property,Blunt object,74,Female
+Mumbai,25-07-2024,21:58,Theft,Property,None,66,Male
+Pune,16-04-2023,12:55,Burglary,Violent,None,54,Female
+Surat,20-02-2024,17:22,Vehicle Theft,Property,None,52,Female
+Surat,22-02-2024,20:36,Theft,Violent,None,32,Male
+Chennai,21-07-2024,17:02,Vehicle Theft,Property,Unknown,24,Male
+Hyderabad,12-01-2023,17:30,Theft,Property,None,37,Male
+Bengaluru,29-03-2023,00:42,Robbery,Violent,Unknown,58,Male
+Mumbai,10-02-2024,01:22,Vehicle Theft,Property,None,74,Male
+Ahmedabad,25-07-2024,08:57,Vandalism,Property,None,75,Male
+Bengaluru,25-12-2023,07:52,Assault,Cyber,Knife,73,Female
+Chennai,19-01-2024,16:30,Cyber Crime,Cyber,None,23,Female
+Surat,27-03-2023,21:34,Vehicle Theft,Violent,None,62,Female
+Lucknow,18-10-2023,09:12,Theft,Property,Unknown,65,Male
+Ahmedabad,10-12-2024,13:41,Robbery,Violent,None,14,Female
+Surat,13-06-2023,09:28,Robbery,Property,None,32,Male
+Surat,18-03-2023,23:03,Theft,Violent,Unknown,41,Female
+Bengaluru,13-08-2023,06:24,Vandalism,Violent,None,69,Female
+Bengaluru,05-07-2024,23:37,Vandalism,Property,Unknown,31,Male
+Nagpur,15-12-2023,11:39,Vandalism,Property,Unknown,74,Male
+Indore,14-03-2023,12:26,Robbery,Violent,None,29,Female
+Indore,22-07-2023,18:03,Burglary,Violent,Unknown,17,Male
+Hyderabad,11-02-2023,23:40,Burglary,Property,Knife,61,Female
+Jaipur,01-08-2023,16:49,Vandalism,Cyber,None,55,Male
+Jaipur,04-07-2023,14:41,Fraud,Cyber,None,70,Male
+Pune,08-10-2023,18:24,Fraud,Property,None,46,Female
+Ahmedabad,03-11-2024,17:18,Vehicle Theft,Violent,None,75,Female
+Kolkata,12-05-2024,08:30,Theft,Property,Blunt object,53,Male
+Bhopal,16-12-2024,10:37,Vehicle Theft,Property,Unknown,62,Male
+Chennai,10-12-2023,23:50,Theft,Violent,None,67,Female
+Delhi,03-03-2023,08:37,Vandalism,Cyber,Unknown,55,Male
+Delhi,07-05-2024,02:29,Burglary,Cyber,Knife,14,Male
+Bengaluru,26-11-2024,13:19,Assault,Violent,None,63,Female
+Mumbai,30-06-2024,22:01,Robbery,Cyber,Knife,57,Male
+Ahmedabad,09-12-2024,07:52,Theft,Violent,None,68,Female
+Delhi,15-03-2024,23:11,Robbery,Property,None,50,Male
+Chennai,29-06-2024,22:46,Theft,Property,None,53,Male
+Hyderabad,25-07-2023,06:44,Theft,Property,Knife,40,Female
+Bhopal,13-02-2024,06:25,Vehicle Theft,Violent,Unknown,46,Male
+Chennai,16-06-2024,06:07,Burglary,Violent,Knife,72,Male
+Hyderabad,17-05-2023,17:25,Burglary,Violent,None,27,Female
+Bengaluru,19-09-2023,02:09,Burglary,Property,Unknown,58,Female
+Lucknow,13-05-2023,08:18,Fraud,Cyber,Firearm,40,Female
+Delhi,20-11-2024,15:20,Cyber Crime,Property,None,21,Female
+Bengaluru,07-04-2023,22:38,Robbery,Violent,None,36,Male
+Delhi,08-11-2024,13:02,Fraud,Property,None,15,Male
+Bengaluru,19-06-2023,03:03,Robbery,Property,None,18,Male
+Indore,13-08-2024,10:05,Theft,Property,None,46,Female
+Jaipur,27-02-2023,10:31,Robbery,Property,Firearm,56,Female
+Chennai,15-02-2023,22:52,Assault,Property,None,28,Female
+Delhi,16-02-2023,11:38,Fraud,Cyber,Unknown,68,Male
+Ahmedabad,19-03-2024,22:00,Burglary,Violent,Firearm,22,Male
+Kolkata,14-06-2023,16:12,Burglary,Violent,Unknown,66,Male
+Delhi,16-08-2024,16:00,Cyber Crime,Violent,Knife,32,Male
+Patna,16-12-2024,19:44,Cyber Crime,Property,Knife,24,Male
+Bengaluru,09-02-2024,22:55,Burglary,Violent,Firearm,53,Male
+Delhi,09-01-2023,16:22,Cyber Crime,Property,Knife,45,Female
+Kolkata,11-10-2023,19:40,Theft,Property,None,39,Male
+Chennai,04-08-2023,07:40,Theft,Property,Blunt object,49,Male
+Mumbai,20-01-2024,23:40,Theft,Cyber,None,15,Female
+Kolkata,08-03-2023,18:21,Vehicle Theft,Violent,Blunt object,53,Male
+Surat,27-10-2023,19:33,Theft,Property,None,32,Female
+Mumbai,16-12-2023,01:56,Robbery,Property,Blunt object,65,Male
+Jaipur,05-05-2023,14:20,Cyber Crime,Violent,None,57,Female
+Delhi,06-04-2023,22:37,Theft,Violent,None,31,Male
+Surat,26-05-2024,06:23,Assault,Violent,None,52,Male
+Jaipur,30-01-2024,17:46,Assault,Property,Knife,18,Male
+Ahmedabad,04-02-2024,09:55,Cyber Crime,Violent,Knife,23,Female
+Bengaluru,13-12-2024,03:31,Burglary,Property,None,66,Female
+Bengaluru,04-03-2024,16:07,Assault,Property,Blunt object,30,Female
+Mumbai,12-04-2024,14:51,Fraud,Property,Unknown,64,Male
+Delhi,05-03-2023,21:03,Vehicle Theft,Violent,Unknown,67,Female
+Indore,25-09-2023,11:25,Assault,Violent,None,51,Male
+Nagpur,27-08-2023,08:47,Vehicle Theft,Violent,Blunt object,31,Female
+Bengaluru,18-12-2024,03:15,Robbery,Property,None,28,Male
+Kolkata,10-03-2024,20:26,Theft,Property,None,47,Female
+Delhi,05-05-2024,21:00,Theft,Violent,Blunt object,23,Female
+Bengaluru,08-11-2023,22:57,Vehicle Theft,Property,None,73,Male
+Hyderabad,04-06-2023,16:51,Theft,Property,Unknown,43,Male
+Mumbai,12-09-2023,07:19,Vandalism,Property,Firearm,46,Male
+Hyderabad,05-04-2024,19:07,Burglary,Property,None,63,Female
+Kolkata,10-12-2024,10:47,Fraud,Cyber,None,50,Male
+Chennai,24-06-2023,10:12,Theft,Property,Knife,41,Male
+Nagpur,03-09-2023,06:46,Assault,Cyber,None,26,Male
+Lucknow,06-03-2024,19:02,Vehicle Theft,Cyber,Blunt object,60,Male
+Mumbai,09-07-2024,00:33,Burglary,Property,None,77,Male
+Bhopal,27-05-2024,10:23,Fraud,Cyber,Unknown,57,Male
+Jaipur,07-09-2024,08:17,Vehicle Theft,Violent,None,16,Female
+Chennai,09-02-2023,14:19,Assault,Property,None,47,Male
+Chennai,19-02-2023,19:31,Assault,Cyber,None,56,Male
+Jaipur,06-10-2024,11:51,Theft,Property,Knife,71,Male
+Lucknow,23-03-2023,06:50,Vandalism,Property,None,54,Male
+Lucknow,06-02-2024,12:46,Fraud,Cyber,Unknown,75,Female
+Nagpur,22-08-2023,09:51,Theft,Property,None,57,Female
+Bengaluru,01-03-2024,10:34,Fraud,Cyber,Unknown,77,Female
+Indore,18-11-2024,13:19,Cyber Crime,Property,Firearm,70,Male
+Hyderabad,22-06-2023,14:51,Fraud,Violent,None,47,Male
+Bhopal,02-08-2024,20:51,Burglary,Property,Blunt object,37,Male
+Jaipur,12-05-2024,15:55,Theft,Cyber,Knife,31,Female
+Delhi,28-08-2024,01:30,Vehicle Theft,Violent,Knife,42,Male
+Kolkata,20-06-2023,11:41,Vehicle Theft,Violent,None,72,Male
+Bhopal,19-09-2024,11:11,Vehicle Theft,Property,None,63,Male
+Patna,31-05-2024,23:46,Vehicle Theft,Violent,None,73,Female
+Surat,05-06-2023,14:33,Assault,Property,Unknown,22,Male
+Bengaluru,27-09-2023,17:39,Assault,Property,Knife,41,Male
+Chennai,19-04-2023,22:54,Theft,Violent,Unknown,39,Female
+Delhi,15-09-2024,23:32,Theft,Violent,Knife,77,Male
+Delhi,25-05-2023,23:50,Burglary,Property,Unknown,50,Male
+Pune,07-10-2024,17:20,Vehicle Theft,Violent,None,14,Female
+Bengaluru,10-02-2023,22:03,Vehicle Theft,Cyber,None,14,Male
+Surat,20-01-2024,15:22,Burglary,Property,Firearm,80,Male
+Chennai,11-07-2023,08:56,Robbery,Property,None,79,Female
+Chennai,16-11-2024,11:43,Assault,Property,None,21,Male
+Pune,16-09-2024,08:19,Cyber Crime,Violent,Firearm,42,Male
+Bhopal,05-06-2023,08:21,Theft,Violent,Blunt object,79,Female
+Mumbai,28-10-2024,03:16,Burglary,Property,None,36,Female
+Indore,12-05-2023,07:24,Theft,Property,Unknown,50,Female
+Kolkata,15-05-2023,17:43,Cyber Crime,Cyber,Knife,58,Other
+Chennai,09-11-2024,12:55,Burglary,Cyber,Blunt object,63,Female
+Delhi,07-11-2024,23:09,Theft,Violent,Unknown,52,Male
+Jaipur,01-12-2024,18:32,Cyber Crime,Cyber,None,73,Female
+Pune,30-05-2024,06:32,Burglary,Property,Blunt object,71,Female
+Nagpur,16-01-2023,14:18,Assault,Violent,Firearm,21,Female
+Nagpur,29-06-2024,18:08,Vehicle Theft,Violent,None,65,Male
+Delhi,06-06-2024,13:18,Fraud,Property,None,36,Female
+Indore,03-06-2023,12:53,Burglary,Property,Unknown,60,Female
+Nagpur,22-06-2024,14:41,Cyber Crime,Property,Blunt object,42,Female
+Bengaluru,21-02-2023,21:43,Burglary,Property,Knife,30,Female
+Delhi,30-10-2023,23:10,Theft,Violent,Knife,34,Female
+Surat,24-05-2023,12:53,Robbery,Property,Unknown,24,Female
+Indore,25-12-2024,09:47,Robbery,Cyber,Firearm,31,Female
+Hyderabad,30-12-2023,11:37,Burglary,Property,None,29,Male
+Delhi,20-08-2023,23:11,Theft,Violent,Unknown,39,Male
+Bengaluru,27-07-2023,22:57,Theft,Property,None,70,Male
+Chennai,04-07-2024,06:38,Assault,Violent,Unknown,49,Female
+Mumbai,21-09-2023,01:39,Burglary,Property,None,70,Female
+Delhi,26-11-2024,18:23,Vandalism,Property,None,28,Male
+Bengaluru,04-02-2023,06:16,Assault,Cyber,Unknown,37,Male
+Nagpur,03-03-2024,12:35,Burglary,Cyber,None,66,Male
+Kolkata,16-09-2023,20:45,Burglary,Cyber,Unknown,16,Female
+Patna,01-09-2024,06:08,Assault,Violent,None,14,Male
+Pune,02-07-2024,23:06,Theft,Property,Unknown,16,Female
+Bhopal,01-05-2023,08:49,Cyber Crime,Property,None,58,Female
+Pune,10-07-2023,17:21,Burglary,Violent,None,44,Female
+Pune,01-05-2024,16:35,Robbery,Property,Knife,74,Male
+Bhopal,27-04-2024,17:53,Burglary,Violent,Knife,35,Male
+Lucknow,26-01-2024,09:43,Theft,Violent,Blunt object,68,Other
+Hyderabad,08-12-2024,11:35,Cyber Crime,Violent,Blunt object,41,Male
+Surat,18-12-2023,14:38,Vandalism,Property,None,46,Male
+Bhopal,04-06-2023,19:13,Vehicle Theft,Property,Blunt object,78,Female
+Nagpur,25-08-2024,10:29,Robbery,Violent,Knife,73,Female
+Surat,16-02-2023,14:39,Cyber Crime,Property,Firearm,49,Male
+Bengaluru,04-12-2024,14:02,Assault,Cyber,None,34,Female
+Kolkata,24-10-2023,14:04,Cyber Crime,Property,Blunt object,67,Male
+Indore,08-07-2024,20:32,Theft,Violent,None,38,Male
+Patna,30-12-2024,06:24,Robbery,Violent,None,53,Male
+Delhi,24-10-2024,21:43,Theft,Violent,None,79,Female
+Mumbai,03-10-2023,02:33,Burglary,Property,None,52,Male
+Mumbai,07-09-2023,12:30,Fraud,Violent,None,53,Female
+Chennai,12-07-2023,15:27,Cyber Crime,Cyber,Firearm,55,Male
+Kolkata,23-04-2023,16:53,Robbery,Property,Blunt object,80,Female
+Hyderabad,26-10-2023,16:40,Fraud,Property,None,27,Male
+Surat,11-08-2023,19:54,Fraud,Property,Blunt object,78,Male
+Jaipur,11-10-2024,16:24,Assault,Property,None,54,Male
+Bengaluru,18-10-2024,21:47,Vandalism,Property,Blunt object,34,
+Delhi,07-03-2024,10:58,Vandalism,Property,None,60,Female
+Pune,19-08-2023,06:53,Vehicle Theft,Violent,Knife,67,Male
+Nagpur,17-02-2023,19:28,Fraud,Cyber,None,44,Male
+Kolkata,25-09-2023,17:51,Burglary,Property,None,17,Male
+Bengaluru,27-12-2024,20:15,Assault,Cyber,Knife,27,Male
+Bengaluru,27-10-2024,11:16,Assault,Property,None,37,Female
+Indore,31-12-2023,08:52,Theft,Cyber,None,63,Other
+Lucknow,22-05-2024,16:28,Assault,Property,Blunt object,62,Male
+Nagpur,10-02-2024,06:13,Theft,Violent,None,27,Female
+Kolkata,17-05-2023,07:40,Robbery,Property,Unknown,24,Male
+Lucknow,14-05-2023,12:27,Assault,Violent,None,38,Male
+Chennai,14-02-2024,18:58,Robbery,Property,None,24,Male
+Nagpur,30-12-2024,07:50,Burglary,Property,Blunt object,38,Male
+Lucknow,27-02-2024,08:42,Vehicle Theft,Violent,None,72,Female
+Ahmedabad,23-01-2023,20:17,Theft,Property,Blunt object,33,Female
+Chennai,04-06-2023,20:43,Burglary,Violent,None,64,Female
+Delhi,02-08-2023,00:52,Theft,Property,None,72,Male
+Chennai,02-07-2023,13:43,Theft,Property,Firearm,35,Male
+Delhi,29-09-2024,23:39,Assault,Violent,Firearm,76,Male
+Chennai,09-01-2023,06:36,Vandalism,Property,None,28,Male
+Mumbai,23-12-2024,14:05,Fraud,Violent,Blunt object,24,Female
+Pune,26-06-2024,21:13,Robbery,Cyber,None,43,Male
+Mumbai,26-03-2024,10:24,Vandalism,Property,None,40,Female
+Pune,07-07-2024,14:54,Burglary,Violent,Blunt object,70,Male
+Ahmedabad,07-09-2024,18:48,Burglary,Violent,None,59,Female
+Lucknow,22-12-2024,17:55,Theft,Property,None,34,Male
+Lucknow,22-11-2023,14:30,Fraud,Violent,None,34,Male
+Mumbai,02-04-2024,06:21,Assault,Property,None,21,Male
+Ahmedabad,01-04-2023,06:34,Theft,Property,None,43,Female
+Bengaluru,24-03-2023,12:37,Fraud,Property,Unknown,19,Male
+Kolkata,19-12-2023,23:04,Burglary,Cyber,None,34,Female
+Kolkata,07-10-2024,17:00,Burglary,Cyber,None,25,Male
+Jaipur,10-09-2023,11:36,Fraud,Violent,None,74,Male
+Delhi,21-11-2023,23:13,Theft,Property,Knife,38,Male
+Jaipur,27-09-2024,17:16,Burglary,Property,Blunt object,50,Other
+Delhi,17-08-2023,17:17,Assault,Property,None,56,Male
+Kolkata,29-10-2023,12:08,Theft,Violent,Knife,23,Male
+Ahmedabad,08-04-2023,17:26,Fraud,Violent,Unknown,64,Male
+Indore,12-01-2023,19:18,Vandalism,Violent,Firearm,65,Male
+Delhi,13-04-2023,02:31,Burglary,Property,Blunt object,54,Male
+Hyderabad,08-10-2024,20:28,Theft,Cyber,None,56,Male
+Surat,06-03-2024,17:33,Theft,Violent,None,79,Male
+Ahmedabad,16-06-2023,11:34,Burglary,Property,None,42,Male
+Indore,01-01-2024,12:10,Cyber Crime,Property,Firearm,56,Male
+Pune,11-11-2024,14:54,Fraud,Property,Knife,53,Female
+Hyderabad,01-09-2023,11:46,Fraud,Cyber,None,80,Male
+Chennai,26-03-2023,15:58,Vehicle Theft,Property,None,65,Male
+Surat,27-05-2024,13:48,Theft,Cyber,Blunt object,20,Female
+Pune,28-11-2023,18:39,Theft,Property,None,23,Male
+Delhi,07-08-2024,23:53,Burglary,Property,None,66,Male
+Nagpur,10-03-2023,08:17,Cyber Crime,Violent,Unknown,27,Male
+Surat,28-07-2023,22:57,Theft,Violent,Knife,27,Female
+Delhi,29-08-2024,22:43,Vehicle Theft,Property,Blunt object,39,Male
+Jaipur,29-07-2023,10:05,Assault,Cyber,None,20,Female
+Hyderabad,23-05-2023,20:34,Fraud,Violent,Blunt object,34,Male
+Bhopal,06-01-2024,12:40,Cyber Crime,Property,Unknown,14,Male
+Pune,21-01-2024,12:47,Cyber Crime,Violent,None,43,Male
+Delhi,10-03-2024,11:52,Cyber Crime,Property,Knife,27,Female
+Patna,08-09-2024,10:04,Assault,Property,Firearm,29,Female
+Hyderabad,01-04-2023,16:00,Burglary,Property,Unknown,66,Male
+Patna,15-06-2024,07:52,Robbery,Property,Unknown,15,Male
+Kolkata,18-11-2023,19:00,Vehicle Theft,Cyber,Blunt object,42,Male
+Kolkata,19-12-2023,19:04,Burglary,Violent,Unknown,53,Male
+Delhi,28-10-2024,03:22,Robbery,Property,None,45,Male
+Bhopal,28-05-2024,12:34,Cyber Crime,Property,None,71,Male
+Surat,31-10-2023,15:16,Robbery,Property,Blunt object,41,Female
+Mumbai,27-09-2024,13:33,Cyber Crime,Property,None,54,Female
+Mumbai,23-12-2023,00:26,Robbery,Property,None,18,Female
+Hyderabad,30-09-2023,15:54,Assault,Property,Unknown,76,Female
+Kolkata,25-10-2023,21:42,Vandalism,Property,None,16,Male
+Nagpur,17-02-2023,09:36,Assault,Property,Unknown,35,Female
+Patna,29-09-2024,15:48,Burglary,Cyber,Blunt object,40,Male
+Pune,18-09-2024,13:50,Fraud,Cyber,Unknown,26,Female
+Mumbai,01-07-2023,10:53,Assault,Violent,Unknown,66,Female
+Hyderabad,31-01-2023,12:38,Burglary,Property,Unknown,29,Female
+Indore,08-04-2024,18:35,Robbery,Property,Knife,56,Female
+Hyderabad,18-07-2024,09:22,Assault,Violent,Unknown,69,Male
+Indore,22-03-2023,22:53,Theft,Property,None,33,Male
+Ahmedabad,20-05-2024,17:23,Assault,Property,None,42,Male
+Mumbai,17-06-2024,22:10,Theft,Property,None,24,Male
+Bengaluru,28-10-2024,12:59,Vandalism,Violent,None,58,Female
+Lucknow,18-03-2024,13:44,Theft,Violent,None,60,Female
+Lucknow,19-06-2024,06:43,Theft,Cyber,Unknown,50,Female
+Mumbai,24-02-2024,03:29,Burglary,Property,Blunt object,50,Male
+Ahmedabad,27-03-2024,07:00,Vehicle Theft,Violent,None,70,Female
+Hyderabad,08-01-2024,17:50,Robbery,Violent,None,71,Male
+Hyderabad,23-11-2024,11:08,Theft,Property,None,73,Male
+Nagpur,09-12-2024,16:00,Burglary,Property,Unknown,72,Male
+Jaipur,20-08-2023,11:16,Vandalism,Cyber,Knife,71,Female
+Mumbai,11-01-2024,00:25,Burglary,Property,Knife,31,Female
+Bhopal,04-11-2023,20:28,Assault,Property,Unknown,61,Other
+Patna,15-01-2024,10:42,Theft,Property,None,23,Female
+Bhopal,26-02-2023,16:35,Fraud,Property,Unknown,55,Female
+Bhopal,06-05-2023,07:17,Burglary,Violent,None,41,Female
+Nagpur,15-06-2024,18:19,Fraud,Violent,Unknown,71,Male
+Mumbai,27-12-2023,21:58,Vehicle Theft,Violent,Blunt object,65,Male
+Surat,04-09-2024,21:24,Vandalism,Cyber,None,62,Female
+Ahmedabad,15-05-2024,11:32,Assault,Property,Knife,73,Male
+Mumbai,16-04-2024,01:50,Robbery,Violent,None,41,Male
+Surat,14-05-2024,16:31,Assault,Property,Blunt object,45,Male
+Kolkata,04-10-2024,15:28,Cyber Crime,Property,None,20,Male
+Pune,04-06-2024,06:04,Robbery,Violent,None,14,Female
+Mumbai,07-01-2023,22:56,Theft,Cyber,None,25,Female
+Pune,11-04-2024,19:54,Vehicle Theft,Property,None,23,Female
+Surat,27-02-2024,16:28,Fraud,Property,None,51,Female
+Pune,08-08-2024,09:17,Burglary,Property,None,45,Male
+Delhi,20-06-2024,22:16,Theft,Violent,None,69,Female
+Hyderabad,26-10-2024,13:22,Burglary,Property,None,74,Male
+Kolkata,21-05-2023,14:39,Fraud,Violent,Firearm,18,Male
+Delhi,07-03-2024,22:22,Robbery,Cyber,None,33,Female
+Nagpur,17-06-2024,21:32,Theft,Property,Blunt object,79,Male
+Pune,15-08-2024,11:25,Burglary,Property,Blunt object,50,Male
+Bhopal,17-03-2023,07:11,Robbery,Violent,None,39,Female
+Chennai,10-01-2023,07:16,Theft,Violent,None,42,Male
+Chennai,11-09-2023,20:27,Theft,Property,None,56,Male
+Delhi,31-03-2024,14:51,Assault,Property,None,28,Male
+Patna,03-05-2024,16:22,Cyber Crime,Cyber,None,27,Male
+Chennai,16-11-2023,12:08,Assault,Property,Unknown,39,Other
+Kolkata,08-12-2023,22:06,Burglary,Property,None,76,Female
+Jaipur,04-02-2024,10:52,Cyber Crime,Property,Blunt object,75,Other
+Delhi,07-01-2024,03:12,Robbery,Violent,Blunt object,54,Female
+Nagpur,27-01-2024,12:23,Fraud,Violent,None,60,Female
+Mumbai,08-08-2023,23:14,Vehicle Theft,Property,Knife,67,Female
+Surat,10-04-2023,17:11,Assault,Violent,Unknown,26,Female
+Ahmedabad,13-06-2023,20:07,Cyber Crime,Violent,None,58,Female
+Lucknow,11-07-2023,07:34,Theft,Property,None,71,Male
+Ahmedabad,22-07-2023,19:39,Assault,Cyber,Firearm,58,Female
+Delhi,28-10-2023,23:13,Theft,Cyber,Unknown,20,Male
+Patna,11-11-2023,13:24,Cyber Crime,Cyber,None,26,Male
+Pune,14-02-2024,18:38,Vandalism,Violent,None,43,Female
+Bhopal,28-05-2024,23:22,Theft,Property,None,79,Male
+Jaipur,28-03-2024,19:21,Vehicle Theft,Property,Unknown,39,Female
+Surat,04-03-2024,17:09,Robbery,Violent,Blunt object,19,Female
+Delhi,31-01-2024,00:53,Theft,Property,Blunt object,24,Male
+Pune,06-12-2023,18:39,Fraud,Property,Knife,29,Male
+Hyderabad,30-09-2024,10:56,Cyber Crime,Cyber,Unknown,42,Female
+Kolkata,23-09-2024,17:48,Burglary,Violent,Blunt object,73,Male
+Pune,13-04-2023,14:06,Fraud,Violent,Blunt object,24,Male
+Bhopal,17-09-2024,17:22,Cyber Crime,Property,None,61,Male
+Bengaluru,03-03-2024,02:25,Theft,Property,Firearm,64,Female
+Bengaluru,12-08-2024,03:44,Theft,Property,None,30,Male
+Jaipur,03-05-2023,20:43,Cyber Crime,Violent,Blunt object,24,Female
+Patna,17-09-2024,20:29,Assault,Property,None,57,Female
+Jaipur,04-02-2023,11:46,Cyber Crime,Violent,Knife,42,Male
+Indore,19-10-2024,09:48,Robbery,Property,Firearm,66,Male
+Bhopal,24-02-2024,16:58,Fraud,Violent,Unknown,64,Female
+Indore,27-06-2024,15:14,Theft,Property,Unknown,79,Female
+Surat,14-05-2023,06:17,Vehicle Theft,Property,None,41,Other
+Nagpur,22-02-2024,16:16,Robbery,Cyber,None,38,Female
+Ahmedabad,03-08-2024,12:19,Theft,Property,None,40,Male
+Delhi,08-05-2023,23:14,Theft,Violent,Knife,15,Female
+Bengaluru,16-07-2024,23:32,Burglary,Violent,Unknown,46,Female
+Pune,02-07-2023,13:13,Assault,Property,Blunt object,44,Male
+Nagpur,07-04-2023,08:09,Vandalism,Violent,None,38,Female
+Bhopal,17-02-2024,18:49,Robbery,Property,Firearm,25,Female
+Ahmedabad,04-01-2023,20:34,Vandalism,Violent,Firearm,62,Male
+Chennai,08-07-2024,15:42,Fraud,Property,None,38,Female
+Mumbai,30-12-2023,12:50,Assault,Property,Knife,27,Male
+Chennai,28-03-2024,21:39,Theft,Property,Blunt object,47,Female
+Patna,13-12-2023,14:21,Theft,Cyber,None,53,Male
+Mumbai,30-03-2023,00:14,Robbery,Property,None,41,Male
+Bengaluru,15-10-2024,01:27,Theft,Property,None,35,Male
+Pune,25-09-2024,10:51,Assault,Property,Knife,78,Female
+Mumbai,16-03-2023,14:12,Vandalism,Violent,None,43,Other
+Patna,11-12-2023,13:02,Assault,Property,None,76,Male
+Mumbai,19-10-2024,21:43,Burglary,Property,None,68,Female
+Hyderabad,29-06-2023,11:06,Theft,Property,Unknown,78,Male
+Mumbai,05-04-2023,10:52,Assault,Property,None,49,Male
+Indore,30-10-2024,18:47,Theft,Property,Blunt object,58,Male
+Bengaluru,25-11-2023,21:15,Burglary,Property,None,59,Male
+Mumbai,27-10-2024,09:43,Assault,Property,None,54,
+Chennai,04-11-2023,14:59,Theft,Cyber,None,39,Male
+Patna,13-09-2024,10:15,Theft,Violent,None,48,Male
+Bengaluru,22-01-2024,20:35,Assault,Cyber,Knife,36,Male
+Jaipur,10-04-2023,13:56,Theft,Property,Firearm,23,Male
+Hyderabad,25-03-2024,15:42,Fraud,Property,Unknown,40,Male
+Bengaluru,11-06-2024,03:41,Burglary,Property,Unknown,32,Female
+Ahmedabad,19-07-2023,10:02,Vandalism,Property,None,33,Male
+Mumbai,13-02-2024,08:06,Fraud,Cyber,None,62,Male
+Patna,20-11-2024,21:25,Burglary,Violent,None,41,Male
+Ahmedabad,17-12-2023,11:34,Cyber Crime,Property,None,21,Female
+Patna,29-02-2024,11:21,Assault,Property,None,25,Female
+Bengaluru,30-04-2023,01:31,Vehicle Theft,Violent,None,67,Female
+Mumbai,06-05-2023,13:20,Cyber Crime,Property,Blunt object,15,Female
+Surat,28-10-2023,10:46,Theft,Violent,Knife,32,Female
+Ahmedabad,30-01-2023,09:34,Burglary,Violent,None,76,Male
+Chennai,04-01-2024,11:57,Burglary,Property,None,66,Male
+Delhi,12-06-2024,22:48,Robbery,Property,None,17,Female
+Delhi,02-10-2024,23:59,Vehicle Theft,Property,Unknown,68,Female
+Surat,10-10-2024,22:04,Assault,Cyber,None,53,Female
+Bhopal,21-02-2024,22:44,Burglary,Property,None,38,Male
+Delhi,24-08-2023,21:07,Vehicle Theft,Property,None,15,Male
+Kolkata,26-07-2024,12:47,Assault,Property,None,74,Female
+Ahmedabad,03-10-2023,10:23,Theft,Violent,None,24,Male
+Patna,28-11-2023,10:58,Burglary,Cyber,None,61,Female
+Patna,23-09-2024,21:11,Assault,Violent,Unknown,47,Male
+Delhi,16-01-2024,01:24,Theft,Property,Firearm,47,Female
+Delhi,07-04-2024,10:42,Fraud,Property,None,33,Female
+Lucknow,23-09-2023,11:52,Fraud,Violent,Blunt object,56,Male
+Pune,21-09-2024,16:50,Theft,Property,Blunt object,37,Female
+Chennai,02-01-2023,08:38,Fraud,Violent,None,17,Female
+Lucknow,22-11-2024,20:04,Robbery,Property,None,77,Male
+Patna,18-11-2024,12:42,Assault,Violent,Blunt object,42,Female
+Kolkata,22-04-2023,17:03,Vehicle Theft,Property,None,79,Female
+Bengaluru,28-05-2024,00:10,Robbery,Cyber,None,66,Male
+Jaipur,06-07-2024,17:57,Vandalism,Violent,None,48,Male
+Mumbai,05-06-2024,17:12,Vandalism,Violent,Knife,37,Male
+Chennai,10-07-2023,22:07,Vehicle Theft,Property,Unknown,62,Male
+Bengaluru,12-01-2024,19:49,Assault,Violent,Knife,43,Female
+Delhi,27-03-2023,00:12,Robbery,Violent,Unknown,20,Male
+Ahmedabad,12-05-2023,13:01,Fraud,Property,Knife,80,Male
+Kolkata,06-08-2024,19:31,Theft,Property,Unknown,31,Male
+Mumbai,14-08-2023,22:42,Theft,Cyber,Knife,58,Female
+Surat,12-09-2023,16:29,Cyber Crime,Property,None,48,Female
+Patna,20-10-2023,15:46,Theft,Cyber,Knife,33,Other
+Mumbai,27-11-2023,21:05,Vehicle Theft,Violent,None,47,Female
+Surat,05-04-2023,22:32,Robbery,Property,Knife,52,Male
+Lucknow,23-08-2023,07:28,Robbery,Property,None,35,Female
+Lucknow,08-02-2024,12:58,Robbery,Cyber,Blunt object,57,Male
+Hyderabad,02-01-2024,12:34,Assault,Property,None,73,Male
+Pune,24-03-2024,10:05,Cyber Crime,Property,Knife,67,Female
+Bengaluru,16-09-2024,21:38,Theft,Property,Knife,60,Other
+Jaipur,11-01-2024,09:59,Burglary,Violent,None,67,Male
+Mumbai,05-02-2023,18:53,Fraud,Cyber,None,34,Male
+Bengaluru,07-06-2023,21:23,Assault,Property,None,20,Female
+Hyderabad,15-03-2023,13:43,Fraud,Violent,Unknown,19,Male
+Bhopal,29-10-2024,20:13,Theft,Property,None,71,Male
+Kolkata,23-06-2024,06:18,Robbery,Property,None,47,Female
+Lucknow,27-03-2023,11:53,Burglary,Property,Knife,55,Male
+Chennai,26-07-2024,11:13,Burglary,Violent,None,60,Female
+Mumbai,24-01-2023,00:30,Burglary,Property,Knife,65,Male
+Chennai,30-12-2023,12:25,Theft,Property,Knife,80,Male
+Delhi,15-12-2023,13:38,Cyber Crime,Property,None,72,Male
+Indore,31-10-2024,11:32,Theft,Violent,Unknown,76,Male
+Bhopal,29-07-2024,06:28,Vehicle Theft,Property,Knife,61,Male
+Jaipur,06-03-2023,23:43,Theft,Violent,Blunt object,77,Female
+Surat,21-04-2023,17:48,Theft,Violent,None,79,Female
+Mumbai,14-11-2023,16:56,Cyber Crime,Violent,None,43,Female
+Bengaluru,12-01-2023,19:23,Assault,Property,Unknown,63,Female
+Chennai,24-03-2023,23:04,Theft,Property,None,79,Female
+Pune,15-05-2023,16:41,Assault,Violent,None,64,Male
+Chennai,27-10-2023,10:11,Assault,Violent,None,29,Male
+Hyderabad,20-02-2024,17:52,Assault,Violent,Blunt object,75,Male
+Chennai,23-12-2024,17:50,Vehicle Theft,Property,Blunt object,50,Female
+Delhi,11-04-2024,20:25,Assault,Violent,None,66,Male
+Ahmedabad,03-02-2024,10:04,Fraud,Property,None,40,Male
+Ahmedabad,23-09-2023,08:10,Cyber Crime,Cyber,None,35,Female
+Indore,01-12-2024,15:59,Burglary,Violent,None,62,Female
+Bengaluru,10-12-2023,23:38,Assault,Cyber,Unknown,15,Male
+Surat,14-05-2024,17:16,Burglary,Cyber,None,28,Other
+Mumbai,25-02-2024,02:23,Robbery,Property,Unknown,47,Male
+Chennai,13-12-2023,08:40,Fraud,Property,None,62,Male
+Lucknow,29-07-2024,12:57,Theft,Violent,Unknown,39,Female
+Hyderabad,16-04-2023,15:27,Burglary,Violent,Unknown,46,Male
+Kolkata,17-10-2023,11:44,Theft,Cyber,None,43,Male
+Chennai,28-09-2024,13:32,Theft,Violent,None,39,Male
+Lucknow,27-01-2023,22:06,Vehicle Theft,Violent,Knife,24,Male
+Kolkata,29-08-2024,17:09,Theft,Property,None,58,Male
+Hyderabad,07-03-2024,14:24,Fraud,Cyber,None,36,Female
+Chennai,14-06-2024,13:43,Assault,Property,Knife,51,Male
+Jaipur,17-05-2024,10:56,Robbery,Property,None,63,Male
+Nagpur,03-11-2023,14:44,Assault,Violent,Blunt object,71,Female
+Lucknow,26-09-2024,09:40,Robbery,Property,Unknown,36,Female
+Mumbai,06-11-2023,21:12,Theft,Violent,Knife,48,Female
+Delhi,18-07-2024,12:51,Cyber Crime,Cyber,None,70,Male
+Lucknow,14-11-2023,10:08,Robbery,Cyber,None,78,Male
+Chennai,06-03-2024,19:03,Burglary,Property,Unknown,39,Female
+Mumbai,11-09-2023,10:48,Vandalism,Property,None,49,Male
+Jaipur,23-05-2024,12:52,Cyber Crime,Cyber,None,48,Male
+Delhi,06-06-2023,02:26,Burglary,Property,Firearm,63,Female
+Bengaluru,02-01-2024,17:50,Assault,Property,None,16,Male
+Lucknow,07-07-2023,08:55,Burglary,Violent,Blunt object,73,Other
+Bengaluru,19-06-2024,01:31,Robbery,Property,None,60,Female
+Delhi,18-12-2024,14:01,Fraud,Violent,Firearm,66,Male
+Nagpur,02-10-2024,23:23,Theft,Violent,None,16,Male
+Jaipur,30-08-2024,14:36,Vandalism,Property,None,50,Male
+Patna,29-10-2023,11:49,Assault,Property,Unknown,39,Female
+Delhi,21-02-2024,01:16,Burglary,Violent,None,57,Male
+Indore,26-11-2024,06:03,Burglary,Violent,Knife,49,Female
+Mumbai,24-04-2023,00:32,Burglary,Violent,None,50,Female
+Bengaluru,09-01-2024,14:28,Cyber Crime,Cyber,None,21,Male
+Bhopal,22-01-2023,19:46,Vehicle Theft,Cyber,Knife,34,Male
+Delhi,02-11-2024,10:48,Cyber Crime,Cyber,None,48,Female
+Nagpur,30-10-2024,20:44,Burglary,Property,None,41,Female
+Chennai,08-10-2023,09:21,Theft,Cyber,Blunt object,55,Male
+Nagpur,14-05-2024,13:20,Robbery,Property,None,79,Female
+Mumbai,15-09-2024,22:03,Robbery,Violent,None,71,Female
+Ahmedabad,24-10-2024,12:55,Cyber Crime,Violent,Blunt object,64,Male
+Kolkata,23-11-2024,18:14,Theft,Cyber,Knife,67,Female
+Delhi,25-04-2024,19:07,Cyber Crime,Violent,None,63,Female
+Patna,04-01-2024,08:15,Assault,Property,None,32,Female
+Delhi,18-03-2024,01:10,Theft,Cyber,Blunt object,30,Female
+Lucknow,04-10-2023,19:54,Theft,Property,None,38,Female
+Mumbai,28-05-2023,00:47,Robbery,Violent,None,73,Male
+Bhopal,08-12-2024,16:46,Vehicle Theft,Property,None,36,Male
+Lucknow,10-05-2023,23:02,Assault,Violent,None,42,Female
+Indore,24-06-2023,18:31,Assault,Cyber,Knife,24,Female
+Bhopal,08-01-2023,14:21,Fraud,Violent,None,76,Female
+Delhi,09-09-2023,01:11,Burglary,Cyber,None,69,Female
+Bengaluru,22-08-2024,21:53,Robbery,Cyber,Unknown,39,Other
+Indore,10-07-2024,09:43,Robbery,Property,Unknown,40,Female
+Ahmedabad,06-12-2023,09:15,Fraud,Property,Knife,16,Male
+Delhi,23-04-2024,11:13,Fraud,Cyber,None,68,Male
+Jaipur,27-09-2024,11:17,Vehicle Theft,Violent,Unknown,68,Male
+Bengaluru,15-09-2023,07:26,Vandalism,Property,None,20,Male
+Nagpur,05-05-2023,17:43,Cyber Crime,Violent,Blunt object,60,Male
+Bhopal,09-03-2023,09:11,Fraud,Cyber,Unknown,58,Male
+Mumbai,10-11-2024,23:30,Assault,Property,Knife,60,Male
+Bhopal,20-12-2023,11:38,Theft,Property,None,55,Male
+Lucknow,18-03-2024,22:04,Theft,Violent,Knife,43,Male
+Bengaluru,09-04-2023,17:02,Assault,Property,Firearm,73,Female
+Jaipur,24-12-2023,12:54,Fraud,Property,None,42,Male
+Surat,22-08-2023,20:45,Robbery,Violent,Knife,48,Male
+Patna,13-10-2023,08:23,Cyber Crime,Cyber,None,68,Female
+Nagpur,16-02-2023,12:53,Fraud,Property,None,59,Male
+Bengaluru,28-07-2023,14:27,Assault,Violent,None,36,Female
+Mumbai,01-11-2023,11:46,Assault,Violent,None,68,Female
+Kolkata,19-09-2024,14:54,Fraud,Violent,Unknown,77,Female
+Bengaluru,04-10-2024,02:49,Theft,Property,Blunt object,47,Male
+Ahmedabad,18-05-2023,22:46,Burglary,Violent,None,16,Female
+Surat,15-05-2024,16:58,Fraud,Property,None,41,Female
+Patna,01-08-2024,08:40,Burglary,Property,None,77,Female
+Delhi,10-03-2023,21:47,Burglary,Violent,None,67,Female
+Delhi,01-03-2024,21:49,Theft,Cyber,None,40,Male
+Chennai,12-06-2024,12:17,Cyber Crime,Property,None,68,Male
+Delhi,10-08-2023,02:08,Burglary,Property,None,46,Female
+Mumbai,11-06-2023,12:51,Cyber Crime,Property,Unknown,33,Male
+Patna,31-07-2024,11:18,Assault,Violent,None,37,Male
+Mumbai,14-06-2023,19:05,Assault,Violent,Unknown,75,Male
+Pune,25-09-2024,20:14,Assault,Property,Knife,68,Male
+Jaipur,27-05-2024,15:41,Robbery,Violent,Unknown,21,Male
+Chennai,11-11-2023,07:57,Robbery,Property,None,64,Male
+Surat,17-02-2023,20:41,Theft,Cyber,Knife,56,Female
+Hyderabad,18-01-2023,10:32,Theft,Property,None,46,Female
+Kolkata,29-07-2024,12:42,Vandalism,Property,None,28,Female
+Hyderabad,07-12-2024,20:44,Theft,Property,None,39,Male
+Chennai,21-12-2023,13:09,Theft,Property,Unknown,46,Female
+Indore,24-05-2024,20:05,Burglary,Property,Knife,40,Female
+Ahmedabad,23-08-2024,07:13,Theft,Property,Blunt object,60,Female
+Chennai,06-03-2024,20:25,Robbery,Violent,Unknown,27,Male
+Patna,16-09-2023,23:47,Theft,Property,Knife,41,Male
+Chennai,26-02-2023,22:36,Assault,Property,None,23,Male
+Bengaluru,19-03-2024,03:15,Theft,Cyber,Knife,68,Male
+Patna,25-07-2024,10:59,Cyber Crime,Cyber,Blunt object,20,Male
+Surat,14-06-2023,10:48,Vehicle Theft,Cyber,Blunt object,29,Male
+Mumbai,29-08-2024,06:02,Vandalism,Violent,Unknown,31,Male
+Lucknow,16-03-2024,18:39,Theft,Property,Blunt object,39,Female
+Pune,19-05-2024,10:30,Burglary,Cyber,Unknown,28,Male
+Hyderabad,23-03-2024,09:59,Burglary,Cyber,Knife,41,Female
+Pune,23-08-2023,20:17,Burglary,Property,None,50,Male
+Mumbai,08-06-2024,03:43,Theft,Property,Firearm,51,Female
+Delhi,27-09-2023,00:19,Robbery,Cyber,Blunt object,43,Female
+Mumbai,22-03-2023,10:30,Assault,Property,Knife,53,Female
+Kolkata,16-05-2023,21:31,Theft,Property,None,49,Female
+Ahmedabad,01-05-2024,16:36,Assault,Violent,None,38,Female
+Jaipur,28-07-2023,23:59,Robbery,Property,None,67,Male
+Mumbai,29-02-2024,16:02,Fraud,Violent,None,51,Female
+Mumbai,16-06-2024,19:07,Cyber Crime,Violent,Knife,32,Male
+Lucknow,03-02-2024,06:35,Assault,Cyber,None,59,Female
+Mumbai,19-03-2023,03:28,Robbery,Property,Blunt object,65,Female
+Kolkata,04-09-2024,06:12,Burglary,Property,Knife,29,Male
+Pune,13-05-2023,10:00,Theft,Violent,None,78,Female
+Hyderabad,20-08-2023,11:56,Theft,Property,Blunt object,38,Female
+Delhi,18-05-2024,12:54,Cyber Crime,Violent,Knife,65,Male
+Bengaluru,16-09-2023,01:02,Theft,Property,Unknown,28,Female
+Delhi,26-09-2024,23:02,Robbery,Cyber,None,75,Female
+Ahmedabad,27-10-2024,08:02,Vehicle Theft,Violent,Unknown,22,Female
+Jaipur,06-09-2023,20:04,Assault,Cyber,Unknown,64,Female
+Mumbai,18-02-2023,02:35,Burglary,Property,None,69,Male
+Mumbai,15-09-2024,02:07,Robbery,Violent,None,36,Male
+Bhopal,03-05-2024,12:12,Fraud,Property,Blunt object,66,Male
+Chennai,29-03-2024,11:06,Fraud,Cyber,Unknown,32,Male
+Bhopal,28-05-2024,22:14,Burglary,Property,Knife,36,Male
+Patna,25-01-2023,19:53,Vehicle Theft,Property,None,43,Male
+Mumbai,17-07-2024,21:23,Theft,Property,None,66,Female
+Hyderabad,05-04-2024,13:23,Assault,Property,None,16,Male
+Patna,30-12-2024,13:01,Fraud,Property,None,67,Female
+Kolkata,12-01-2023,17:44,Vehicle Theft,Violent,Firearm,57,Female
+Pune,24-04-2023,18:50,Theft,Violent,Knife,80,Female
+Lucknow,25-02-2023,15:18,Fraud,Cyber,Knife,36,Female
+Jaipur,22-08-2023,13:10,Cyber Crime,Property,None,32,Male
+Delhi,04-02-2023,01:34,Burglary,Violent,None,30,Male
+Bengaluru,18-04-2023,22:42,Burglary,Violent,Unknown,57,Female
+Ahmedabad,08-12-2023,07:47,Assault,Violent,Firearm,53,Female
+Lucknow,06-03-2023,08:48,Burglary,Property,None,61,Female
+Chennai,12-08-2023,15:27,Theft,Property,None,14,Male
+Hyderabad,11-12-2024,10:03,Robbery,Violent,Blunt object,28,Female
+Surat,19-09-2024,08:19,Robbery,Cyber,Unknown,73,Male
+Mumbai,12-04-2024,10:37,Vandalism,Cyber,None,17,Female
+Surat,10-07-2023,10:28,Cyber Crime,Violent,None,19,Female
+Kolkata,28-07-2024,14:06,Theft,Property,None,78,Male
+Jaipur,15-06-2023,19:09,Assault,Property,,26,Female
+Delhi,20-03-2024,23:14,Burglary,Cyber,None,61,Male
+Hyderabad,22-07-2023,14:48,Theft,Property,Firearm,17,Male
+Chennai,11-08-2023,17:50,Theft,Property,None,48,Male
+Chennai,04-02-2024,07:24,Burglary,Cyber,None,51,Male
+Mumbai,13-05-2024,22:09,Theft,Violent,Unknown,45,Male
+Chennai,23-01-2023,15:20,Theft,Property,None,67,Male
+Bengaluru,20-07-2023,22:40,Vandalism,Violent,None,37,Female
+Jaipur,03-10-2023,11:05,Theft,Property,None,40,Female
+Indore,18-11-2024,07:08,Theft,Violent,None,55,Male
+Mumbai,13-08-2024,22:27,Theft,Violent,Knife,49,Male
+Lucknow,23-04-2024,08:25,Theft,Violent,None,27,Female
+Bengaluru,14-06-2024,16:05,Assault,Violent,None,49,Female
+Ahmedabad,01-11-2024,12:06,Assault,Violent,None,31,Female
+Delhi,18-10-2023,08:19,Fraud,Violent,Blunt object,35,Female
+Nagpur,19-03-2024,12:38,Vandalism,Property,Knife,37,Male
+Hyderabad,05-12-2023,09:49,Assault,Property,Knife,68,Female
+Lucknow,20-07-2023,16:09,Vandalism,Property,Firearm,34,Male
+Lucknow,08-11-2024,19:42,Robbery,Property,Firearm,43,Male
+Delhi,06-05-2024,16:22,Fraud,Violent,Blunt object,59,Female
+Mumbai,03-01-2024,18:29,Assault,Property,Knife,51,Female
+Nagpur,23-12-2024,09:36,Assault,Violent,None,27,Female
+Delhi,19-09-2023,02:25,Burglary,Violent,None,14,Female
+Delhi,06-12-2024,15:34,Cyber Crime,Violent,Knife,23,Female
+Delhi,27-06-2023,23:03,Theft,Violent,None,38,Female
+Indore,03-12-2023,19:05,Burglary,Violent,Knife,28,Female
+Kolkata,01-12-2023,21:35,Burglary,Violent,Knife,29,Male
+Nagpur,10-05-2024,17:19,Burglary,Property,None,59,Female
+Chennai,09-11-2023,09:13,Cyber Crime,Property,None,43,Male
+Indore,20-08-2023,08:35,Assault,Violent,None,52,Female
+Chennai,28-05-2024,20:31,Vehicle Theft,Property,Unknown,71,Male
+Delhi,24-08-2024,16:56,Assault,Violent,Blunt object,79,Male
+Indore,05-07-2023,19:39,Assault,Property,Unknown,61,Female
+Mumbai,05-01-2024,12:49,Fraud,Property,,59,Female
+Hyderabad,02-10-2023,18:08,Assault,Violent,None,78,Female
+Jaipur,14-06-2023,13:04,Cyber Crime,Cyber,None,30,Female
+Hyderabad,24-08-2023,20:43,Theft,Violent,Knife,74,Female
+Ahmedabad,22-05-2023,14:01,Vandalism,Property,Knife,20,Female
+Indore,08-08-2023,20:00,Theft,Violent,None,53,Male
+Surat,27-09-2023,23:25,Vandalism,Violent,Knife,54,Female
+Bengaluru,29-07-2024,22:16,Burglary,Violent,Blunt object,15,Female
+Kolkata,24-02-2024,21:44,Vandalism,Cyber,Unknown,30,Male
+Pune,28-04-2023,15:06,Burglary,Property,Firearm,42,Other
+Ahmedabad,15-09-2024,15:29,Assault,Cyber,None,79,Male
+Kolkata,15-03-2023,21:50,Assault,Property,None,24,Male
+Surat,15-05-2023,08:27,Theft,Violent,None,57,Female
+Pune,17-08-2023,14:10,Vehicle Theft,Property,Unknown,22,Male
+Kolkata,16-09-2023,06:18,Robbery,Property,Unknown,15,Male
+Delhi,25-04-2023,00:38,Theft,Violent,None,30,Male
+Hyderabad,04-04-2024,20:19,Vandalism,Violent,Blunt object,68,Male
+Lucknow,26-09-2023,15:18,Cyber Crime,Violent,None,29,Male
+Delhi,14-03-2024,02:24,Theft,Property,None,40,Female
+Kolkata,14-12-2023,09:16,Theft,Property,Blunt object,18,Female
+Mumbai,13-05-2023,22:23,Theft,Cyber,Blunt object,72,Female
+Mumbai,12-07-2023,08:24,Fraud,Cyber,Unknown,67,Male
+Bengaluru,14-10-2024,22:28,Robbery,Cyber,None,72,Male
+Chennai,11-02-2023,06:51,Theft,Property,Knife,48,Male
+Delhi,08-04-2024,03:42,Theft,Violent,Blunt object,70,Male
+Kolkata,12-07-2024,14:51,Assault,Property,Unknown,23,Male
+Delhi,11-07-2024,01:59,Robbery,Cyber,None,74,Male
+Pune,01-09-2023,11:07,Cyber Crime,Property,Knife,42,Male
+Kolkata,16-11-2024,08:49,Theft,Property,None,71,Female
+Jaipur,18-02-2023,09:46,Assault,Violent,Unknown,80,Male
+Patna,05-07-2023,19:47,Assault,Property,None,63,Female
+Lucknow,13-04-2023,12:09,Theft,Property,None,14,Male
+Mumbai,15-03-2024,10:56,Assault,Property,None,61,Male
+Nagpur,14-09-2024,20:21,Burglary,Property,Firearm,20,Female
+Hyderabad,01-03-2023,12:29,Fraud,Property,None,43,Female
+Ahmedabad,19-09-2024,13:19,Cyber Crime,Property,Unknown,16,Female
+Kolkata,23-04-2023,14:09,Theft,Cyber,Blunt object,15,Male
+Nagpur,02-06-2024,10:41,Fraud,Property,None,73,Male
+Mumbai,30-10-2023,10:12,Assault,Violent,Knife,60,Male
+Indore,29-10-2024,11:19,Fraud,Property,None,35,Male
+Kolkata,15-04-2024,14:42,Robbery,Property,None,55,Female
+Ahmedabad,21-01-2024,20:26,Vehicle Theft,Violent,None,79,Female
+Surat,23-02-2023,08:49,Vandalism,Property,Knife,25,Male
+Pune,08-03-2023,17:10,Assault,Violent,Blunt object,26,Male
+Indore,10-04-2023,08:46,Fraud,Property,Blunt object,25,Male
+Bhopal,27-05-2023,16:12,Cyber Crime,Property,None,67,Female
+Jaipur,10-03-2024,16:44,Theft,Cyber,Unknown,55,Male
+Surat,13-05-2024,11:12,Burglary,Cyber,Blunt object,77,Female
+Chennai,27-12-2023,16:59,Vehicle Theft,Violent,None,17,Female
+Bengaluru,23-11-2023,22:31,Vehicle Theft,Violent,Blunt object,53,Female
+Lucknow,20-12-2024,10:10,Cyber Crime,Property,Knife,75,Female
+Mumbai,25-11-2023,11:06,Cyber Crime,Property,Blunt object,42,Female
+Chennai,09-12-2023,22:14,Vandalism,Violent,Blunt object,50,Male
+Ahmedabad,12-02-2023,06:11,Vehicle Theft,Cyber,None,71,Male
+Nagpur,03-01-2024,18:07,Burglary,Violent,None,36,Female
+Lucknow,19-06-2024,10:36,Cyber Crime,Property,None,18,Female
+Lucknow,02-09-2024,10:48,Theft,Property,Unknown,69,Female
+Delhi,24-04-2023,08:34,Fraud,Cyber,None,22,Female
+Indore,12-10-2023,19:09,Theft,Property,Knife,16,Female
+Nagpur,01-04-2024,17:39,Assault,Violent,Knife,22,Male
+Bengaluru,26-09-2023,21:38,Theft,Property,Unknown,20,Male
+Mumbai,07-10-2024,01:42,Robbery,Property,Unknown,78,Male
+Pune,06-01-2023,08:59,Cyber Crime,Property,None,39,Male
+Kolkata,12-03-2023,11:25,Vehicle Theft,Violent,Blunt object,66,Male
+Indore,29-06-2024,11:16,Robbery,Property,Knife,53,Female
+Pune,31-05-2024,21:31,Vehicle Theft,Property,None,16,Female
+Pune,09-04-2023,13:51,Burglary,Violent,Unknown,19,Female
+Hyderabad,19-04-2024,14:47,Burglary,Cyber,None,19,Female
+Kolkata,13-03-2024,15:15,Vandalism,Property,None,53,Male
+Patna,07-04-2024,14:29,Burglary,Violent,Unknown,67,Female
+Hyderabad,23-09-2023,10:14,Burglary,Cyber,None,45,Male
+Pune,30-03-2023,11:50,Assault,Property,None,50,Male
+Nagpur,27-08-2024,07:48,Vandalism,Property,None,17,Female
+Bengaluru,13-05-2024,17:09,Vandalism,Violent,Knife,14,Male
+Mumbai,28-12-2024,11:14,Cyber Crime,Property,Knife,40,Male
+Lucknow,05-02-2024,22:19,Theft,Cyber,None,54,Male
+Delhi,06-04-2023,23:25,Robbery,Violent,None,73,Male
+Hyderabad,05-07-2023,17:58,Theft,Property,Unknown,36,Male
+Ahmedabad,05-10-2024,17:09,Vehicle Theft,Cyber,Knife,31,Male
+Kolkata,02-01-2024,23:05,Vandalism,Property,Blunt object,57,Male
+Nagpur,25-04-2023,06:38,Theft,Violent,Unknown,74,Female
+Delhi,14-02-2023,01:06,Burglary,Property,None,51,Male
+Kolkata,26-02-2023,06:56,Robbery,Violent,Knife,24,Female
+Mumbai,27-07-2024,10:08,Cyber Crime,Property,None,65,Female
+Bhopal,05-11-2023,11:41,Cyber Crime,Property,Blunt object,33,Male
+Delhi,06-05-2024,23:55,Burglary,Property,None,52,Female
+Mumbai,24-09-2024,02:47,Theft,Cyber,None,60,Female
+Bengaluru,08-11-2023,00:34,Theft,Cyber,Blunt object,41,Male
+Bengaluru,20-09-2024,14:29,Fraud,Property,None,43,Female
+Lucknow,13-01-2024,13:03,Theft,Violent,Knife,54,Male
+Nagpur,12-04-2024,17:36,Burglary,Property,Unknown,56,Female
+Surat,22-11-2023,15:51,Theft,Cyber,Knife,78,Male
+Lucknow,18-03-2023,08:46,Fraud,Property,None,57,Male
+Mumbai,01-12-2024,22:19,Assault,Cyber,Knife,51,Male
+Patna,05-02-2024,16:01,Burglary,Property,None,26,Female
+Delhi,15-05-2024,08:43,Fraud,Violent,Unknown,14,Female
+Kolkata,30-07-2024,16:50,Robbery,Property,None,48,Male
+Mumbai,27-11-2023,02:05,Vehicle Theft,Cyber,Knife,65,Male
+Ahmedabad,19-03-2024,23:43,Theft,Violent,None,64,Other
+Lucknow,08-01-2024,14:37,Theft,Cyber,None,39,Male
+Delhi,13-02-2023,23:27,Robbery,Violent,Blunt object,15,Male
+Surat,21-09-2024,16:24,Vehicle Theft,Property,None,26,Female
+Bhopal,13-11-2024,06:41,Theft,Violent,Blunt object,58,Female
+Bengaluru,23-07-2023,01:48,Burglary,Cyber,None,29,Male
+Mumbai,25-05-2024,09:50,Vandalism,Property,Blunt object,29,Male
+Pune,01-03-2024,10:47,Burglary,Property,Unknown,15,Female
+Hyderabad,18-12-2024,13:57,Fraud,Violent,None,19,Male
+Surat,09-12-2023,10:33,Theft,Cyber,Blunt object,45,Male
+Surat,21-05-2023,06:40,Theft,Property,None,30,Female
+Surat,23-03-2023,08:53,Vehicle Theft,Property,None,28,Female
+Hyderabad,05-09-2023,07:19,Assault,Property,Knife,45,Male
+Lucknow,02-06-2023,19:25,Vandalism,Violent,None,24,Male
+Chennai,30-07-2024,18:07,Theft,Property,None,40,Female
+Bengaluru,29-06-2024,16:54,Fraud,Cyber,None,24,Male
+Ahmedabad,29-08-2023,15:05,Assault,Violent,None,48,Male
+Delhi,23-11-2023,13:32,Assault,Cyber,None,75,Male
+Delhi,13-01-2024,00:44,Theft,Property,None,74,Female
+Hyderabad,19-07-2024,14:17,Assault,Property,None,72,Female
+Mumbai,31-08-2023,14:37,Cyber Crime,Property,Unknown,50,Female
+Surat,25-03-2024,22:22,Robbery,Violent,Knife,35,Male
+Surat,21-10-2023,15:36,Cyber Crime,Property,None,71,Male
+Hyderabad,18-05-2023,11:38,Vehicle Theft,Violent,Blunt object,51,Male
+Kolkata,31-01-2024,13:41,Fraud,Property,None,73,Male
+Mumbai,22-12-2023,21:17,Vehicle Theft,Violent,None,44,Female
+Delhi,05-08-2024,15:23,Fraud,Property,Unknown,20,Female
+Ahmedabad,22-05-2023,13:47,Theft,Property,Blunt object,33,Female
+Delhi,12-10-2023,23:00,Burglary,Violent,None,76,Male
+Mumbai,29-09-2024,09:10,Cyber Crime,Cyber,None,72,Male
+Hyderabad,08-12-2023,19:08,Vehicle Theft,Violent,None,21,Female
+Bengaluru,15-07-2023,02:24,Robbery,Violent,Blunt object,49,Female
+Delhi,20-06-2023,15:48,Assault,Property,Unknown,79,Female
+Chennai,05-01-2023,14:24,Fraud,Violent,Unknown,36,Male
+Mumbai,02-09-2024,17:40,Cyber Crime,Cyber,None,40,Male
+Mumbai,05-12-2024,22:05,Burglary,Property,None,52,Female
+Pune,24-09-2024,13:42,Burglary,Property,Firearm,59,Female
+Delhi,04-06-2023,00:05,Robbery,Property,None,46,Female
+Bengaluru,29-07-2023,22:21,Vehicle Theft,Violent,None,71,Female
+Bengaluru,07-02-2024,21:57,Vehicle Theft,Violent,Knife,17,Male
+Jaipur,16-10-2024,14:02,Fraud,Violent,None,71,Female
+Delhi,22-02-2023,11:12,Fraud,Property,None,58,Female
+Surat,26-02-2024,10:10,Robbery,Property,Firearm,71,Male
+Nagpur,19-07-2024,12:20,Cyber Crime,Violent,Knife,62,Female
+Kolkata,13-03-2024,21:54,Burglary,Violent,Blunt object,36,Female
+Jaipur,01-10-2023,13:14,Assault,Property,Unknown,24,Female
+Kolkata,17-10-2023,11:29,Robbery,Property,None,39,Male
+Pune,27-11-2024,06:55,Vehicle Theft,Property,Blunt object,26,Female
+Chennai,13-03-2024,08:29,Robbery,Cyber,Firearm,26,Male
+Delhi,04-01-2024,13:18,Cyber Crime,Property,Unknown,80,Male
+Bengaluru,01-08-2024,13:05,Fraud,Property,Knife,56,Male
+Hyderabad,26-01-2023,14:09,Assault,Violent,Unknown,65,Female
+Bhopal,28-07-2024,16:55,Theft,Cyber,None,69,Male
+Mumbai,12-12-2023,08:06,Cyber Crime,Property,Knife,67,Male
+Pune,23-04-2023,15:39,Burglary,Property,Blunt object,74,Female
+Bhopal,26-12-2024,09:37,Fraud,Violent,None,46,Male
+Kolkata,25-01-2023,12:56,Assault,Cyber,Knife,40,Female
+Chennai,08-01-2024,09:48,Fraud,Violent,Blunt object,24,Female
+Mumbai,07-04-2023,13:20,Cyber Crime,Property,Blunt object,30,Male
+Pune,26-01-2024,09:17,Theft,Violent,None,59,Female
+Lucknow,29-06-2024,08:20,Cyber Crime,Property,None,75,Female
+Ahmedabad,20-12-2023,06:57,Assault,Property,None,43,Female
+Bhopal,15-09-2023,16:35,Burglary,Violent,None,57,Female
+Bhopal,06-01-2023,15:22,Theft,Property,None,41,Male
+Surat,22-03-2023,21:49,Assault,Cyber,None,26,Female
+Kolkata,23-03-2024,10:50,Robbery,Property,None,34,Female
+Bengaluru,12-05-2024,03:17,Theft,Violent,None,18,Female
+Bengaluru,06-04-2024,23:56,Vehicle Theft,Cyber,None,49,Male
+Kolkata,21-02-2024,22:34,Burglary,Property,Knife,23,Female
+Surat,25-06-2024,16:23,Theft,Property,None,46,Male
+Delhi,21-08-2023,03:34,Burglary,Violent,None,42,Female
+Chennai,09-01-2024,17:58,Burglary,Violent,None,15,Female
+Indore,04-03-2024,14:21,Fraud,Violent,Blunt object,14,Male
+Delhi,19-10-2024,03:10,Burglary,Violent,Unknown,19,Male
+Bhopal,04-04-2024,14:06,Cyber Crime,Property,Blunt object,62,Male
+Mumbai,15-05-2024,23:10,Assault,Cyber,Knife,27,Male
+Bhopal,10-12-2024,16:16,Robbery,Property,None,76,Male
+Mumbai,12-07-2023,16:20,Cyber Crime,Cyber,None,43,Male
+Kolkata,12-07-2024,16:25,Theft,Property,Unknown,73,Female
+Delhi,25-04-2024,00:08,Vehicle Theft,Cyber,Blunt object,15,Female
+Surat,28-03-2023,17:04,Assault,Property,None,70,Female
+Indore,02-06-2023,13:57,Fraud,Property,Unknown,65,Male
+Delhi,18-08-2023,00:31,Burglary,Property,Knife,69,Female
+Hyderabad,23-08-2024,14:32,Fraud,Cyber,None,74,Female
+Lucknow,29-07-2024,12:13,Theft,Property,None,37,Female
+Surat,23-12-2024,14:55,Vandalism,Violent,Unknown,48,Male
+Lucknow,16-11-2024,18:19,Vehicle Theft,Property,None,20,Female
+Bengaluru,17-01-2024,22:58,Theft,Property,None,66,Female
+Mumbai,06-04-2024,11:36,Fraud,Property,Knife,43,Male
+Pune,06-02-2024,23:37,Theft,Cyber,None,28,Male
+Indore,19-04-2024,08:54,Theft,Property,None,55,
+Lucknow,07-05-2023,12:41,Theft,Violent,Blunt object,41,Male
+Pune,04-03-2023,08:08,Cyber Crime,Property,Unknown,14,Male
+Mumbai,19-08-2024,12:32,Fraud,Property,None,74,Female
+Chennai,06-06-2024,16:45,Theft,Property,None,26,Male
+Mumbai,15-05-2024,01:44,Theft,Violent,Unknown,73,Female
+Chennai,28-10-2024,22:25,Theft,Cyber,Knife,18,Female
+Lucknow,21-01-2023,13:04,Burglary,Violent,None,54,Male
+Chennai,08-11-2023,11:37,Robbery,Violent,None,77,Female
+Mumbai,04-03-2024,00:40,Theft,Violent,Firearm,23,Female
+Indore,06-01-2023,09:18,Fraud,Cyber,None,51,Female
+Jaipur,23-08-2023,13:19,Theft,Violent,Knife,45,Female
+Delhi,24-08-2023,00:59,Robbery,Property,Unknown,52,Female
+Delhi,07-09-2024,22:21,Burglary,Violent,Blunt object,55,Male
+Hyderabad,26-09-2024,10:11,Fraud,Violent,None,57,Male
+Indore,17-02-2024,08:29,Theft,Property,None,30,Female
+Kolkata,30-10-2023,12:22,Fraud,Cyber,Unknown,51,Male
+Chennai,21-05-2023,07:10,Robbery,Violent,None,24,Male
+Bengaluru,06-07-2024,14:40,Fraud,Property,None,20,Male
+Patna,05-06-2024,12:34,Cyber Crime,Violent,Knife,71,Male
+Kolkata,07-04-2023,23:26,Vandalism,Property,None,41,Female
+Nagpur,11-11-2023,15:08,Burglary,Property,None,55,Female
+Kolkata,17-09-2023,20:26,Fraud,Property,Blunt object,37,Male
+Jaipur,07-04-2023,06:25,Burglary,Violent,None,26,Male
+Delhi,13-02-2024,19:38,Assault,Violent,Firearm,56,Male
+Indore,23-04-2023,08:49,Vehicle Theft,Cyber,None,77,Female
+Pune,03-12-2023,16:58,Robbery,Violent,None,17,Male
+Lucknow,12-02-2023,14:12,Robbery,Property,Blunt object,14,Female
+Pune,18-06-2024,13:43,Theft,Cyber,None,68,Male
+Jaipur,10-08-2023,12:36,Cyber Crime,Cyber,Unknown,33,Female
+Kolkata,26-11-2024,20:12,Theft,Property,Unknown,73,Female
+Pune,27-06-2023,12:54,Fraud,Property,None,19,Female
+Jaipur,04-05-2024,11:29,Robbery,Property,None,46,Other
+Pune,11-02-2023,06:10,Vehicle Theft,Property,None,38,Female
+Hyderabad,15-04-2023,12:37,Burglary,Property,None,22,Female
+Nagpur,23-04-2023,15:15,Theft,Property,None,38,Female
+Surat,03-10-2024,14:14,Fraud,Violent,None,71,Male
+Ahmedabad,28-03-2023,09:15,Theft,Violent,Blunt object,52,Male
+Mumbai,03-01-2023,02:10,Robbery,Violent,Unknown,14,Female
+Surat,26-02-2023,16:13,Theft,Property,None,66,Female
+Kolkata,01-07-2023,18:29,Vehicle Theft,Cyber,Unknown,78,Male
+Bengaluru,18-04-2023,22:01,Burglary,Cyber,Unknown,24,Male
+Bengaluru,20-05-2023,03:25,Theft,Violent,,62,Male
+Mumbai,27-11-2024,13:51,Assault,Property,None,60,Female
+Delhi,25-10-2024,11:42,Fraud,Property,None,34,Male
+Ahmedabad,18-08-2023,12:36,Assault,Property,None,46,Female
+Mumbai,12-10-2024,16:55,Vandalism,Violent,None,21,Female
+Pune,01-12-2023,19:46,Burglary,Property,None,69,Female
+Kolkata,31-08-2023,21:58,Assault,Cyber,Knife,63,Female
+Pune,21-01-2024,07:50,Vandalism,Property,None,29,Female
+Surat,25-06-2023,15:22,Robbery,Property,None,46,Female
+Bengaluru,01-03-2024,00:19,Theft,Property,Firearm,60,Male
+Delhi,31-08-2023,15:09,Assault,Violent,None,74,Male
+Mumbai,19-11-2023,20:31,Assault,Property,None,53,Female
+Delhi,15-12-2024,03:28,Theft,Property,Unknown,45,Male
+Surat,18-10-2023,06:01,Robbery,Property,Unknown,79,Female
+Patna,29-09-2023,10:29,Burglary,Violent,Blunt object,52,Female
+Lucknow,29-09-2023,08:50,Fraud,Property,None,52,Female
+Surat,22-03-2024,08:13,Burglary,Property,Knife,54,Male
+Pune,04-08-2024,12:19,Burglary,Cyber,None,24,Male
+Patna,22-05-2024,09:43,Cyber Crime,Property,None,52,Female
+Lucknow,29-06-2024,15:04,Robbery,Violent,None,65,Male
+Lucknow,31-07-2024,07:29,Assault,Violent,Knife,31,Female
+Kolkata,10-05-2023,09:03,Assault,Violent,None,53,Male
+Chennai,05-09-2023,20:42,Vandalism,Violent,Knife,74,Male
+Kolkata,16-10-2024,17:06,Theft,Violent,Firearm,22,Male
+Mumbai,26-12-2023,11:46,Cyber Crime,Property,Knife,21,Male
+Delhi,04-12-2023,13:06,Assault,Violent,None,34,Male
+Jaipur,24-03-2023,21:32,Burglary,Violent,None,20,Female
+Chennai,11-08-2024,16:52,Fraud,Property,Blunt object,35,Male
+Delhi,29-05-2024,18:16,Assault,Cyber,None,23,Male
+Patna,30-04-2024,14:41,Assault,Property,Blunt object,79,Male
+Bengaluru,07-05-2023,22:05,Vehicle Theft,Violent,Blunt object,60,Female
+Mumbai,11-09-2024,21:56,Theft,Violent,Unknown,80,Other
+Ahmedabad,10-11-2024,16:08,Cyber Crime,Violent,Knife,14,Male
+Mumbai,27-10-2024,08:56,Assault,Violent,None,70,Male
+Jaipur,07-01-2023,18:46,Burglary,Property,Knife,47,Male
+Delhi,22-04-2023,09:10,Assault,Property,Blunt object,37,Female
+Pune,03-07-2024,09:14,Fraud,Cyber,None,19,Male
+Mumbai,03-04-2023,15:26,Fraud,Property,None,41,Male
+Chennai,06-08-2024,07:42,Robbery,Property,Blunt object,38,Male
+Nagpur,15-10-2023,15:47,Cyber Crime,Violent,Knife,57,Male
+Kolkata,15-05-2024,15:02,Assault,Cyber,Unknown,55,Male
+Hyderabad,04-07-2024,19:02,Robbery,Property,Firearm,46,Male
+Hyderabad,21-10-2024,22:50,Assault,Property,None,29,Female
+Patna,11-02-2024,12:34,Cyber Crime,Property,Unknown,73,Other
+Kolkata,27-09-2023,16:58,Theft,Property,Knife,20,Female
+Patna,30-09-2023,06:56,Theft,Cyber,None,38,Male
+Nagpur,17-03-2024,09:16,Fraud,Property,Unknown,29,Male
+Delhi,14-12-2024,01:42,Theft,Cyber,None,47,Female
+Chennai,08-02-2024,21:07,Assault,Property,None,60,Female
+Bengaluru,03-12-2023,21:33,Theft,Violent,Unknown,46,Female
+Delhi,01-11-2023,02:08,Burglary,Cyber,Unknown,80,Male
+Kolkata,21-04-2023,16:38,Theft,Property,Firearm,48,Male
+Delhi,04-05-2023,22:04,Robbery,Cyber,Unknown,75,Male
+Jaipur,14-10-2023,18:26,Robbery,Property,None,33,Female
+Bengaluru,20-01-2023,23:15,Vehicle Theft,Property,Unknown,56,Female
+Chennai,16-07-2023,16:47,Theft,Property,None,42,Male
+Kolkata,15-04-2024,15:26,Theft,Violent,Unknown,56,Female
+Hyderabad,13-08-2023,21:35,Vandalism,Property,Blunt object,59,Male
+Patna,22-07-2024,13:46,Theft,Violent,None,71,Male
+Chennai,02-08-2024,12:17,Assault,Property,None,40,Female
+Ahmedabad,12-03-2023,13:02,Fraud,Violent,None,49,Male
+Indore,02-06-2023,23:19,Assault,Cyber,Unknown,54,Male
+Jaipur,16-05-2023,11:49,Cyber Crime,Violent,Blunt object,41,Male
+Bengaluru,02-03-2024,21:13,Burglary,Property,None,41,Male
+Hyderabad,03-10-2024,16:23,Theft,Property,None,17,Male
+Kolkata,02-05-2024,06:26,Burglary,Violent,Firearm,78,Female
+Delhi,25-07-2023,01:53,Vehicle Theft,Cyber,Knife,52,Male
+Patna,11-03-2023,12:40,Theft,Cyber,Knife,30,Female
+Nagpur,23-12-2024,23:03,Burglary,Violent,None,77,Male
+Chennai,21-12-2024,06:11,Vehicle Theft,Violent,None,42,Male
+Delhi,03-11-2023,03:17,Robbery,Violent,Unknown,27,Male
+Chennai,13-02-2024,08:49,Burglary,Property,None,20,Male
+Jaipur,12-09-2023,21:25,Assault,Violent,None,23,Male
+Delhi,03-01-2023,13:12,Assault,Violent,None,43,Female
+Jaipur,18-06-2024,12:02,Vehicle Theft,Cyber,None,58,Male
+Pune,03-06-2024,11:42,Cyber Crime,Property,Knife,34,Male
+Nagpur,30-11-2024,21:11,Theft,Cyber,None,48,Female
+Jaipur,22-07-2023,11:22,Theft,Property,None,42,Female
+Delhi,15-02-2024,10:03,Cyber Crime,Violent,Blunt object,17,Male
+Ahmedabad,04-11-2023,16:07,Vehicle Theft,Property,None,14,Female
+Indore,27-05-2024,14:30,Fraud,Property,None,42,Female
+Indore,16-02-2024,09:18,Theft,Violent,Unknown,34,Female
+Bengaluru,10-02-2023,15:43,Cyber Crime,Violent,None,16,Male
+Hyderabad,04-03-2023,09:58,Burglary,Cyber,Unknown,28,Male
+Pune,06-02-2023,15:58,Assault,Property,None,54,Male
+Lucknow,29-12-2024,09:13,Fraud,Property,None,26,Male
+Jaipur,16-04-2024,19:43,Theft,Violent,Unknown,15,Female
+Mumbai,27-10-2023,16:27,Assault,Cyber,None,61,Female
+Chennai,16-12-2024,12:49,Theft,Violent,None,51,Female
+Hyderabad,08-03-2024,09:25,Cyber Crime,Property,None,76,Female
+Nagpur,14-02-2024,19:55,Theft,Property,Blunt object,71,Male
+Chennai,10-06-2023,20:12,Assault,Property,None,65,Male
+Surat,14-03-2024,15:11,Assault,Violent,None,74,Female
+Kolkata,08-08-2024,06:55,Burglary,Violent,None,77,Female
+Ahmedabad,25-10-2024,08:33,Vehicle Theft,Violent,Knife,38,Male
+Jaipur,01-05-2024,09:17,Fraud,Cyber,Blunt object,52,Male
+Surat,29-02-2024,12:39,Cyber Crime,Property,None,78,Female
+Pune,21-12-2024,14:39,Assault,Property,None,47,Male
+Hyderabad,29-07-2023,09:01,Cyber Crime,Cyber,None,36,Female
+Bengaluru,25-12-2023,23:16,Vehicle Theft,Cyber,Unknown,74,Female
+Bengaluru,17-11-2024,01:32,Robbery,Property,None,52,Male
+Bengaluru,31-01-2024,21:28,Robbery,Property,None,44,Female
+Lucknow,28-08-2023,12:36,Theft,Violent,Unknown,17,Male
+Mumbai,27-04-2023,21:06,Vehicle Theft,Violent,None,29,Male
+Lucknow,04-12-2024,08:57,Cyber Crime,Cyber,None,54,Male
+Pune,29-12-2023,10:07,Theft,Violent,Blunt object,48,Female
+Indore,03-10-2024,09:58,Burglary,Property,None,53,Female
+Delhi,24-05-2024,00:47,Burglary,Property,Knife,22,Male
+Lucknow,16-09-2024,08:13,Vandalism,Property,Unknown,23,Male
+Hyderabad,02-01-2023,18:29,Robbery,Cyber,Blunt object,68,Female
+Pune,21-02-2024,21:51,Vehicle Theft,Property,None,40,Male
+Lucknow,25-05-2023,21:00,Theft,Property,Firearm,45,Male
+Bengaluru,29-02-2024,19:38,Assault,Cyber,Blunt object,33,Male
+Jaipur,23-12-2023,15:52,Assault,Property,Knife,60,Male
+Ahmedabad,22-08-2024,06:38,Theft,Cyber,Knife,58,Male
+Kolkata,16-05-2024,23:03,Assault,Property,Knife,24,Male
+Surat,26-08-2024,08:01,Fraud,Violent,,79,Male
+Pune,29-05-2023,21:17,Vehicle Theft,Violent,None,46,Male
+Chennai,31-05-2024,20:11,Theft,Violent,Blunt object,32,Male
+Pune,18-01-2023,16:06,Theft,Cyber,Blunt object,74,Male
+Jaipur,06-06-2024,15:39,Theft,Property,None,49,Male
+Mumbai,20-05-2024,23:57,Robbery,Cyber,Firearm,37,Male
+Ahmedabad,19-04-2023,13:20,Theft,Property,Unknown,64,Female
+Nagpur,03-11-2024,19:46,Vehicle Theft,Violent,Unknown,34,Female
+Surat,13-03-2023,22:44,Robbery,Violent,Knife,21,Male
+Mumbai,18-09-2023,20:25,Fraud,Violent,None,73,Male
+Hyderabad,21-08-2024,14:53,Assault,Violent,None,41,Female
+Ahmedabad,26-09-2023,15:05,Cyber Crime,Property,None,59,Male
+Bengaluru,28-04-2024,23:07,Burglary,Violent,None,79,Female
+Hyderabad,23-07-2023,23:27,Burglary,Violent,Unknown,61,Male
+Chennai,30-06-2023,23:38,Theft,Violent,Unknown,33,Female
+Nagpur,06-09-2024,09:45,Vehicle Theft,Violent,Knife,63,Female
+Mumbai,04-01-2023,01:01,Robbery,Property,None,43,Female
+Pune,23-06-2024,06:21,Assault,Violent,None,58,Female
+Kolkata,28-03-2023,08:08,Theft,Property,Knife,72,Male
+Chennai,06-11-2023,09:09,Vehicle Theft,Cyber,Knife,40,Female
+Surat,17-09-2024,22:37,Theft,Property,None,25,Male
+Pune,13-10-2023,22:55,Assault,Violent,Knife,53,Female
+Delhi,14-06-2024,21:14,Theft,Property,Blunt object,15,Female
+Ahmedabad,21-11-2024,10:32,Assault,Property,None,20,Male
+Jaipur,21-10-2024,23:11,Vehicle Theft,Property,None,51,Male
+Kolkata,14-01-2023,09:01,Burglary,Property,None,34,Male
+Jaipur,04-10-2024,23:25,Burglary,Violent,None,60,Male
+Ahmedabad,28-08-2024,13:26,Cyber Crime,Property,None,45,Female
+Surat,12-02-2023,12:44,Vandalism,Property,Unknown,61,Female
+Jaipur,10-09-2023,16:26,Robbery,Property,None,56,Female
+Lucknow,21-12-2023,06:21,Assault,Violent,Blunt object,59,Male
+Mumbai,21-04-2024,21:43,Robbery,Property,None,50,Male
+Hyderabad,15-01-2024,09:13,Cyber Crime,Property,None,74,Male
+Kolkata,28-06-2023,08:40,Theft,Violent,Unknown,66,Male
+Kolkata,10-04-2024,13:10,Cyber Crime,Property,None,67,Female
+Nagpur,07-11-2024,08:04,Vehicle Theft,Property,Knife,60,Male
+Pune,06-09-2024,08:52,Assault,Property,Unknown,15,Male
+Chennai,15-05-2023,23:41,Theft,Property,None,56,Female
+Delhi,15-06-2023,00:12,Theft,Violent,None,32,Female
+Bengaluru,25-03-2023,21:01,Burglary,Violent,Knife,39,Female
+Jaipur,16-01-2023,14:13,Theft,Violent,Firearm,47,Female
+Chennai,20-10-2023,09:59,Burglary,Violent,Unknown,76,Male
+Pune,05-12-2023,20:11,Assault,Property,None,66,Female
+Nagpur,19-12-2023,09:55,Fraud,Violent,Knife,39,Female
+Patna,11-03-2024,11:37,Cyber Crime,Cyber,Unknown,27,Male
+Indore,20-08-2024,17:31,Cyber Crime,Property,None,41,Female
+Lucknow,18-10-2023,22:25,Theft,Property,Blunt object,72,Female
+Pune,24-10-2023,16:33,Theft,Property,Knife,47,Male
+Hyderabad,14-09-2024,16:07,Theft,Cyber,Knife,80,Female
+Bengaluru,15-01-2023,01:36,Robbery,Property,None,17,Female
+Surat,17-01-2024,13:50,Cyber Crime,Violent,Unknown,30,Male
+Mumbai,19-04-2023,08:55,Fraud,Cyber,Unknown,61,Male
+Hyderabad,20-10-2024,15:41,Robbery,Violent,Unknown,31,Female
+Bengaluru,14-03-2023,06:38,Vandalism,Violent,Knife,75,Female
+Ahmedabad,15-11-2024,15:51,Fraud,Property,None,43,Male
+Delhi,21-11-2023,07:14,Vandalism,Property,None,77,Male
+Bhopal,22-01-2024,15:07,Theft,Property,Firearm,69,Male
+Bhopal,28-03-2023,16:04,Theft,Property,Blunt object,61,
+Mumbai,10-08-2023,23:21,Burglary,Violent,None,19,Male
+Lucknow,12-11-2023,18:49,Vehicle Theft,Property,None,56,Male
+Chennai,05-12-2024,11:21,Robbery,Property,None,53,Male
+Surat,19-11-2024,08:02,Assault,Property,Unknown,47,Female
+Ahmedabad,13-08-2023,10:58,Fraud,Property,None,65,Male
+Delhi,06-08-2023,06:44,Assault,Property,None,36,Male
+Kolkata,24-01-2023,09:38,Cyber Crime,Cyber,None,24,Female
+Delhi,07-03-2024,23:12,Theft,Violent,Knife,65,Male
+Delhi,24-12-2024,21:08,Theft,Property,Knife,15,Male
+Ahmedabad,02-01-2023,18:52,Vehicle Theft,Violent,Knife,25,Male
+Jaipur,06-10-2024,08:54,Burglary,Violent,None,46,Female
+Hyderabad,18-08-2024,17:18,Robbery,Property,Knife,56,Male
+Indore,18-11-2023,23:27,Assault,Property,Knife,20,Female
+Mumbai,29-07-2023,13:18,Fraud,Property,None,52,Female
+Surat,18-04-2023,09:11,Vandalism,Cyber,None,50,Female
+Bhopal,25-05-2023,06:10,Assault,Property,None,35,Female
+Mumbai,20-08-2023,02:26,Burglary,Violent,None,76,Male
+Delhi,14-03-2024,00:21,Theft,Violent,None,68,Male
+Bengaluru,10-09-2023,23:52,Burglary,Violent,None,26,Male
+Chennai,21-08-2023,17:40,Vandalism,Violent,None,61,Female
+Lucknow,20-11-2024,15:40,Theft,Property,Knife,57,Male
+Nagpur,27-09-2024,12:00,Fraud,Property,Blunt object,79,Male
+Ahmedabad,15-01-2023,13:54,Assault,Violent,None,22,Male
+Ahmedabad,20-03-2023,08:56,Cyber Crime,Property,None,72,Male
+Nagpur,25-05-2024,18:47,Theft,Property,None,66,Male
+Lucknow,29-11-2023,21:27,Theft,Property,None,32,Male
+Surat,02-06-2024,14:09,Theft,Property,,27,Male
+Hyderabad,10-06-2024,16:47,Burglary,Property,Unknown,26,Female
+Nagpur,16-11-2024,11:08,Fraud,Property,None,28,Male
+Lucknow,01-05-2024,07:07,Theft,Property,None,33,Male
+Lucknow,17-06-2023,19:47,Vandalism,Violent,None,27,Male
+Kolkata,06-03-2023,23:28,Burglary,Violent,Firearm,54,Male
+Pune,27-04-2024,14:11,Vehicle Theft,Cyber,Unknown,75,Male
+Patna,06-09-2023,06:27,Theft,Property,Blunt object,62,Male
+Delhi,21-05-2024,01:45,Theft,Cyber,Unknown,46,Male
+Delhi,15-01-2023,23:43,Vehicle Theft,Violent,None,50,Male
+Chennai,10-04-2023,11:21,Fraud,Property,None,16,Male
+Chennai,19-08-2023,12:17,Vehicle Theft,Violent,Blunt object,39,Female
+Chennai,18-12-2024,12:39,Robbery,Property,Firearm,62,Female
+Mumbai,17-07-2023,11:07,Assault,Cyber,Unknown,56,Female
+Nagpur,28-04-2024,17:08,Fraud,Cyber,None,60,Male
+Pune,04-12-2024,17:15,Vandalism,Cyber,None,56,Female
+Jaipur,24-11-2024,09:10,Theft,Violent,Unknown,77,Male
+Surat,07-12-2023,13:46,Fraud,Violent,Firearm,53,Male
+Nagpur,06-03-2023,07:29,Burglary,Property,None,62,Female
+Mumbai,16-04-2024,23:02,Robbery,Property,Knife,31,Female
+Nagpur,10-04-2023,14:19,Burglary,Property,Blunt object,36,Female
+Lucknow,10-05-2024,19:46,Assault,Violent,None,29,Male
+Chennai,11-04-2023,14:06,Burglary,Violent,None,58,Male
+Nagpur,11-05-2023,23:56,Vehicle Theft,Cyber,None,37,Male
+Bhopal,20-07-2024,07:49,Burglary,Property,Blunt object,80,Female
+Mumbai,16-06-2023,03:36,Robbery,Violent,Blunt object,49,Female
+Delhi,04-12-2024,10:40,Assault,Violent,None,22,Male
+Mumbai,23-08-2024,21:35,Theft,Property,Unknown,41,Female
+Nagpur,20-02-2024,19:43,Assault,Violent,None,22,Male
+Hyderabad,21-04-2023,15:26,Theft,Property,Knife,66,Female
+Delhi,28-05-2024,00:08,Theft,Violent,None,45,Female
+Ahmedabad,18-12-2023,22:09,Burglary,Property,None,44,Female
+Kolkata,25-08-2024,10:34,Robbery,Cyber,Knife,36,Male
+Nagpur,10-05-2023,08:58,Cyber Crime,Property,Knife,38,Male
+Pune,03-04-2023,15:29,Theft,Violent,Blunt object,76,Male
+Lucknow,11-07-2024,06:05,Burglary,Property,Knife,43,Male
+Kolkata,29-02-2024,07:48,Assault,Property,None,38,Female
+Chennai,30-01-2024,07:52,Theft,Property,Knife,32,Male
+Hyderabad,04-08-2023,07:32,Robbery,Violent,Knife,63,Female
+Pune,15-11-2023,21:16,Robbery,Property,Unknown,73,Male
+Nagpur,18-11-2023,07:53,Theft,Property,Blunt object,43,Male
+Bengaluru,27-08-2024,23:53,Theft,Cyber,Firearm,36,Male
+Mumbai,01-11-2024,14:29,Cyber Crime,Violent,None,42,Male
+Surat,18-09-2023,17:45,Burglary,Property,None,48,Male
+Jaipur,16-11-2023,21:52,Theft,Cyber,None,78,Female
+Bhopal,07-04-2024,23:07,Theft,Property,Unknown,64,Male
+Mumbai,24-08-2023,00:18,Robbery,Cyber,None,64,Female
+Mumbai,29-09-2023,11:48,Fraud,Property,None,34,Male
+Jaipur,30-08-2023,21:35,Vehicle Theft,Property,None,33,Female
+Jaipur,11-02-2023,11:49,Burglary,Cyber,Blunt object,52,Male
+Pune,16-03-2023,09:02,Cyber Crime,Property,Blunt object,55,Male
+Pune,16-08-2023,10:36,Fraud,Property,None,40,Male
+Chennai,07-01-2024,09:04,Theft,Property,Blunt object,20,Male
+Hyderabad,25-03-2024,10:16,Theft,Property,Knife,37,Male
+Lucknow,09-07-2023,12:34,Theft,Violent,Unknown,60,Male
+Indore,29-12-2023,18:23,Robbery,Property,None,78,Male
+Chennai,28-03-2023,07:48,Robbery,Cyber,None,44,Female
+Hyderabad,31-10-2023,21:38,Burglary,Property,None,57,Male
+Jaipur,16-06-2023,08:08,Assault,Violent,Blunt object,24,Male
+Mumbai,10-10-2024,23:46,Burglary,Violent,Unknown,64,Male
+Mumbai,03-07-2024,23:17,Robbery,Property,None,22,Male
+Delhi,22-08-2023,02:47,Vehicle Theft,Property,Knife,41,Male
+Kolkata,20-10-2023,20:05,Robbery,Property,None,73,Female
+Indore,04-10-2023,11:01,Robbery,Property,Knife,62,Female
+Indore,03-07-2024,07:25,Assault,Violent,None,46,Male
+Surat,18-09-2023,23:56,Vehicle Theft,Cyber,None,41,Male
+Mumbai,24-12-2024,09:44,Vandalism,Violent,Knife,51,Female
+Delhi,30-07-2024,18:29,Fraud,Violent,None,17,Male
+Surat,14-08-2024,22:53,Theft,Cyber,None,76,Female
+Patna,04-12-2024,18:32,Assault,Property,Firearm,33,Male
+Delhi,22-08-2023,23:33,Burglary,Violent,None,34,Female
+Mumbai,03-08-2023,02:08,Theft,Property,None,38,Female
+Bengaluru,15-02-2023,01:58,Vehicle Theft,Property,Knife,36,Female
+Lucknow,14-05-2024,20:55,Assault,Property,Knife,14,Female
+Bengaluru,11-06-2023,13:01,Assault,Cyber,Blunt object,75,Male
+Bengaluru,25-10-2024,10:34,Cyber Crime,Violent,None,19,Male
+Pune,15-06-2023,10:17,Fraud,Cyber,Knife,17,Male
+Mumbai,09-04-2023,12:23,Fraud,Property,None,38,Male
+Bhopal,11-12-2024,12:03,Theft,Violent,Knife,48,Female
+Chennai,23-04-2024,12:48,Theft,Cyber,None,23,Male
+Hyderabad,13-05-2023,10:08,Theft,Property,None,71,Male
+Chennai,23-11-2024,10:42,Assault,Property,Blunt object,58,Female
+Patna,18-03-2024,15:40,Fraud,Cyber,None,68,Male
+Delhi,27-03-2023,22:40,Theft,Cyber,None,33,Male
+Hyderabad,25-11-2023,13:38,Cyber Crime,Violent,Unknown,16,Female
+Bhopal,07-12-2023,18:46,Burglary,Violent,Knife,51,Female
+Hyderabad,19-11-2023,09:01,Assault,Property,Knife,74,Female
+Delhi,14-11-2024,13:40,Assault,Violent,None,23,Female
+Kolkata,06-07-2024,22:16,Vehicle Theft,Violent,None,80,Female
+Kolkata,18-06-2023,21:38,Robbery,Property,None,75,Female
+Kolkata,16-11-2024,16:39,Assault,Cyber,None,76,Female
+Chennai,25-04-2023,14:10,Cyber Crime,Property,None,73,Male
+Hyderabad,11-03-2024,20:15,Vehicle Theft,Property,None,33,Female
+Lucknow,16-11-2023,12:19,Cyber Crime,Property,Firearm,70,Female
+Surat,28-12-2024,14:00,Fraud,Violent,None,79,Male
+Hyderabad,05-05-2024,19:00,Vehicle Theft,Cyber,Blunt object,42,Male
+Ahmedabad,12-03-2024,09:40,Theft,Violent,None,57,Female
+Chennai,23-06-2024,22:02,Assault,Property,None,39,Female
+Mumbai,18-11-2024,02:13,Vehicle Theft,Property,Firearm,71,Female
+Indore,09-12-2023,14:36,Vandalism,Property,None,21,Male
+Nagpur,15-03-2024,15:02,Assault,Property,None,68,Male
+Patna,05-09-2023,19:43,Assault,Cyber,Knife,53,Female
+Pune,17-01-2023,12:52,Theft,Property,None,50,Female
+Bengaluru,04-12-2024,23:44,Theft,Property,Knife,47,Male
+Indore,26-12-2023,12:35,Burglary,Cyber,Unknown,26,Female
+Mumbai,29-01-2023,10:39,Assault,Property,None,48,Female
+Mumbai,16-04-2023,23:05,Assault,Property,None,34,Male
+Bengaluru,02-11-2023,02:09,Theft,Cyber,None,18,Male
+Surat,16-10-2024,08:13,Fraud,Violent,Blunt object,34,Male
+Nagpur,26-04-2024,17:34,Burglary,Violent,None,58,Female
+Bengaluru,11-04-2023,01:06,Vehicle Theft,Property,None,20,Male
+Pune,04-12-2023,21:00,Vehicle Theft,Violent,None,23,Male
+Ahmedabad,24-01-2024,09:38,Vehicle Theft,Property,Unknown,37,Male
+Indore,04-10-2024,08:46,Theft,Cyber,None,63,Male
+Jaipur,02-03-2023,10:16,Robbery,Violent,Unknown,22,Female
+Pune,23-09-2024,14:21,Assault,Property,None,14,Male
+Mumbai,01-04-2023,06:46,Assault,Cyber,Unknown,68,Male
+Nagpur,27-12-2023,15:08,Robbery,Violent,None,76,Male
+Pune,22-06-2024,11:38,Assault,Violent,None,64,Male
+Surat,12-01-2023,13:22,Assault,Property,None,16,Female
+Mumbai,16-11-2024,11:58,Fraud,Cyber,None,66,Female
+Pune,09-12-2023,20:48,Robbery,Property,Firearm,37,Male
+Nagpur,27-07-2023,10:41,Fraud,Property,Blunt object,51,Male
+Ahmedabad,20-12-2023,08:32,Theft,Violent,Unknown,50,Male
+Nagpur,20-06-2023,07:06,Vehicle Theft,Violent,Blunt object,40,Male
+Delhi,16-03-2024,14:14,Fraud,Cyber,None,73,Female
+Mumbai,11-02-2024,19:32,Fraud,Property,Unknown,51,Female
+Lucknow,19-04-2023,10:44,Cyber Crime,Violent,None,47,Male
+Hyderabad,28-12-2024,06:02,Assault,Property,Knife,71,Female
+Hyderabad,10-06-2023,15:24,Robbery,Property,Knife,46,Male
+Kolkata,11-07-2023,06:04,Burglary,Violent,None,52,Male
+Pune,24-12-2023,20:49,Cyber Crime,Property,Unknown,78,Female
+Ahmedabad,16-02-2024,08:52,Fraud,Property,Firearm,34,Male
+Hyderabad,02-01-2023,06:32,Robbery,Cyber,None,62,Female
+Lucknow,13-08-2023,14:28,Theft,Property,Blunt object,26,Male
+Kolkata,14-02-2023,14:21,Vandalism,Property,None,42,Male
+Pune,13-10-2023,22:07,Robbery,Cyber,None,21,Female
+Jaipur,19-07-2023,18:31,Theft,Violent,None,32,Male
+Surat,31-01-2023,18:34,Vandalism,Violent,None,52,Female
+Delhi,27-02-2024,09:54,Vandalism,Violent,None,21,Male
+Surat,03-06-2024,06:32,Burglary,Cyber,None,44,Female
+Hyderabad,06-06-2024,15:47,Theft,Property,Knife,25,Female
+Bhopal,19-05-2023,15:52,Cyber Crime,Property,Unknown,75,Male
+Kolkata,13-03-2024,14:49,Burglary,Violent,None,33,Female
+Surat,26-01-2024,07:49,Vehicle Theft,Property,Blunt object,43,Female
+Nagpur,07-06-2024,18:23,Assault,Property,None,42,Male
+Hyderabad,15-09-2023,15:35,Robbery,Property,Firearm,59,Male
+Jaipur,30-11-2023,14:04,Vandalism,Property,Blunt object,26,Male
+Surat,24-12-2023,17:32,Vehicle Theft,Cyber,None,20,Female
+Chennai,02-12-2023,11:23,Fraud,Property,None,54,Female
+Jaipur,28-09-2023,19:14,Vehicle Theft,Violent,None,64,Female
+Hyderabad,19-04-2023,08:56,Theft,Property,Blunt object,20,Male
+Mumbai,13-12-2024,00:16,Theft,Property,None,80,Female
+Hyderabad,19-05-2024,20:33,Burglary,Violent,Knife,25,Male
+Delhi,24-05-2024,10:00,Assault,Property,Unknown,53,Female
+Bengaluru,02-12-2024,01:58,Robbery,Violent,None,67,Female
+Mumbai,28-02-2024,22:56,Burglary,Violent,Firearm,41,Male
+Bengaluru,24-09-2023,23:16,Robbery,Property,Unknown,50,Male
+Surat,23-08-2023,10:07,Theft,Property,None,77,Male
+Bengaluru,07-04-2023,01:55,Theft,Property,Knife,29,Male
+Kolkata,27-10-2024,09:12,Fraud,Cyber,Knife,16,Male
+Kolkata,21-08-2024,09:26,Robbery,Violent,None,21,Male
+Bengaluru,17-12-2024,00:44,Burglary,Cyber,Knife,36,Male
+Kolkata,04-03-2023,13:34,Theft,Property,None,65,Female
+Delhi,11-11-2024,03:46,Burglary,Property,Unknown,29,Male
+Patna,09-06-2023,21:55,Theft,Property,Unknown,46,Female
+Nagpur,26-09-2023,13:27,Theft,Property,Blunt object,50,Female
+Indore,11-12-2023,06:04,Vehicle Theft,Cyber,Blunt object,51,Male
+Ahmedabad,26-07-2024,10:24,Cyber Crime,Property,None,49,Female
+Delhi,19-09-2023,14:33,Fraud,Violent,Knife,72,Female
+Surat,21-11-2023,14:05,Fraud,Violent,None,42,Male
+Chennai,25-11-2023,08:11,Theft,Property,None,61,Female
+Kolkata,28-11-2024,12:49,Cyber Crime,Cyber,Unknown,37,Female
+Patna,12-06-2024,06:55,Theft,Violent,None,34,Male
+Pune,14-05-2024,13:34,Assault,Property,None,16,Male
+Nagpur,13-03-2024,13:09,Theft,Violent,None,49,Female
+Ahmedabad,29-04-2023,06:59,Theft,Cyber,Knife,26,Female
+Chennai,27-05-2023,13:42,Assault,Cyber,None,28,Female
+Indore,03-02-2023,16:39,Vandalism,Property,None,38,Male
+Kolkata,09-05-2024,12:10,Theft,Cyber,None,80,Male
+Chennai,21-04-2024,07:38,Burglary,Property,Blunt object,76,Male
+Surat,26-06-2023,13:49,Cyber Crime,Cyber,Unknown,64,Male
+Jaipur,27-10-2023,11:37,Assault,Violent,Knife,63,Male
+Indore,18-02-2024,08:27,Theft,Cyber,None,54,Male
+Ahmedabad,01-06-2024,12:40,Vandalism,Property,Unknown,65,Female
+Delhi,31-05-2023,21:48,Theft,Property,Firearm,46,Female
+Nagpur,17-11-2023,14:37,Fraud,Violent,Unknown,74,Male
+Pune,24-09-2024,15:14,Assault,Property,Blunt object,28,Male
+Indore,21-02-2024,07:39,Vandalism,Property,None,33,Female
+Delhi,01-10-2023,14:15,Fraud,Violent,None,19,Female
+Kolkata,24-12-2023,18:48,Theft,Cyber,None,33,Male
+Lucknow,05-01-2024,12:12,Robbery,Property,Blunt object,57,Male
+Chennai,29-08-2023,13:27,Fraud,Violent,None,44,Male
+Kolkata,10-10-2024,15:57,Robbery,Violent,Unknown,63,Female
+Delhi,11-06-2024,01:07,Theft,Cyber,Unknown,47,Male
+Hyderabad,11-08-2023,14:23,Vehicle Theft,Property,None,68,Other
+Indore,17-07-2023,15:33,Fraud,Violent,None,20,Male
+Jaipur,14-03-2024,22:37,Assault,Violent,None,79,Female
+Chennai,11-04-2023,16:52,Cyber Crime,Property,Knife,77,Female
+Bhopal,14-09-2024,08:09,Theft,Property,Blunt object,44,Male
+Mumbai,11-06-2023,17:00,Assault,Property,Unknown,27,Male
+Patna,27-04-2023,14:47,Burglary,Violent,None,37,Female
+Patna,24-08-2024,08:39,Cyber Crime,Violent,None,42,Male
+Indore,05-01-2024,23:53,Vehicle Theft,Property,None,34,Male
+Kolkata,05-11-2024,13:51,Burglary,Violent,Blunt object,41,Male
+Bhopal,20-09-2023,08:48,Burglary,Cyber,None,23,Male
+Kolkata,18-08-2024,16:15,Burglary,Cyber,None,56,Male
+Lucknow,03-09-2024,10:32,Theft,Property,Firearm,78,Male
+Ahmedabad,05-05-2024,10:48,Cyber Crime,Violent,Knife,41,Male
+Surat,27-12-2024,14:11,Theft,Cyber,Knife,59,Other
+Pune,28-12-2024,13:55,Fraud,Cyber,Knife,30,Male
+Mumbai,07-03-2023,00:23,Robbery,Property,None,25,Female
+Pune,24-01-2023,09:14,Assault,Cyber,None,45,Male
+Ahmedabad,02-02-2023,13:38,Assault,Property,None,75,Other
+Bengaluru,05-04-2023,21:07,Vehicle Theft,Violent,None,57,Female
+Bengaluru,12-01-2024,13:20,Assault,Property,None,51,Female
+Mumbai,20-08-2024,01:57,Theft,Property,Blunt object,68,Male
+Mumbai,15-04-2024,11:16,Cyber Crime,Property,Blunt object,57,Female
+Indore,13-10-2024,08:21,Fraud,Property,Blunt object,49,Male
+Kolkata,05-03-2024,14:57,Assault,Property,None,79,Male
+Ahmedabad,19-08-2023,16:30,Theft,Property,Knife,50,Male
+Lucknow,09-11-2023,14:00,Vehicle Theft,Property,Unknown,33,Male
+Bhopal,25-10-2023,20:26,Vandalism,Cyber,None,60,Male
+Patna,02-11-2023,21:18,Theft,Violent,None,27,Female
+Surat,23-03-2023,12:24,Fraud,Property,Blunt object,33,Female
+Nagpur,12-08-2023,17:23,Cyber Crime,Violent,None,71,Female
+Ahmedabad,08-11-2023,22:03,Vehicle Theft,Property,None,75,Female
+Bengaluru,10-08-2023,01:36,Theft,Property,None,31,Female
+Nagpur,16-03-2024,15:14,Robbery,Violent,Blunt object,29,Male
+Indore,03-12-2023,08:42,Vehicle Theft,Violent,Firearm,62,Male
+Mumbai,27-08-2024,02:42,Vehicle Theft,Violent,Knife,70,Female
+Lucknow,01-05-2023,13:43,Fraud,Cyber,None,15,Female
+Ahmedabad,28-05-2023,13:30,Fraud,Property,None,43,Male
+Delhi,29-08-2024,02:38,Burglary,Violent,None,73,Female
+Pune,26-06-2024,22:50,Assault,Violent,Blunt object,29,Female
+Delhi,11-01-2024,12:46,Fraud,Violent,None,58,Female
+Bengaluru,06-06-2024,23:22,Vehicle Theft,Property,Knife,69,Male
+Bhopal,28-04-2023,20:47,Robbery,Property,Knife,44,Female
+Mumbai,06-09-2023,03:32,Robbery,Violent,None,44,Male
+Hyderabad,12-04-2023,14:06,Robbery,Property,None,61,Female
+Mumbai,06-01-2023,23:19,Robbery,Property,None,54,Female
+Mumbai,12-03-2023,10:10,Assault,Cyber,Unknown,76,Female
+Surat,18-09-2024,22:48,Vandalism,Violent,Knife,40,Female
+Delhi,04-11-2024,21:49,Robbery,Property,None,27,Male
+Kolkata,21-01-2023,09:24,Assault,Violent,Blunt object,44,Male
+Mumbai,12-08-2023,16:08,Assault,Cyber,Unknown,36,Female
+Lucknow,22-08-2023,19:13,Cyber Crime,Property,None,38,Female
+Mumbai,03-08-2024,01:25,Theft,Property,None,23,Male
+Surat,14-06-2023,10:18,Theft,Violent,Knife,72,Male
+Kolkata,03-07-2024,22:19,Theft,Property,Unknown,30,Female
+Chennai,30-01-2024,14:28,Fraud,Property,Knife,70,Female
+Bengaluru,04-10-2023,16:12,Fraud,Cyber,Blunt object,29,Female
+Pune,23-07-2023,16:02,Theft,Violent,None,61,Male
+Indore,15-08-2024,09:06,Theft,Property,None,38,Female
+Bengaluru,08-03-2024,21:16,Burglary,Property,None,66,Female
+Chennai,19-06-2023,06:33,Vandalism,Violent,None,70,Male
+Kolkata,08-06-2023,13:41,Fraud,Property,Unknown,49,Male
+Mumbai,18-05-2023,22:58,Burglary,Property,Unknown,61,Male
+Patna,09-04-2024,12:48,Assault,Violent,None,16,Female
+Lucknow,21-12-2023,06:30,Burglary,Property,Unknown,48,Male
+Hyderabad,20-10-2024,21:27,Vandalism,Cyber,None,55,Male
+Bengaluru,05-08-2023,02:48,Theft,Violent,None,23,Male
+Bengaluru,24-02-2024,23:52,Theft,Property,Unknown,58,Male
+Mumbai,01-04-2023,10:13,Assault,Property,None,56,Male
+Chennai,21-01-2023,13:59,Vandalism,Cyber,Unknown,32,Male
+Mumbai,17-01-2023,11:56,Vandalism,Property,None,79,Male
+Nagpur,25-09-2023,10:27,Assault,Property,Knife,49,Female
+Hyderabad,25-12-2023,06:36,Vehicle Theft,Property,Firearm,14,Male
+Mumbai,06-01-2024,12:28,Vandalism,Violent,Blunt object,35,Male
+Pune,16-10-2024,23:44,Vandalism,Violent,None,54,Male
+Indore,28-08-2024,12:11,Burglary,Violent,Unknown,21,Female
+Surat,03-06-2024,17:32,Assault,Violent,None,15,Female
+Mumbai,04-11-2023,20:14,Assault,Property,Firearm,52,Male
+Hyderabad,11-06-2023,14:51,Burglary,Violent,Unknown,57,Female
+Kolkata,17-02-2023,06:38,Assault,Property,Unknown,75,Male
+Chennai,24-05-2024,18:19,Vandalism,Property,None,34,Female
+Bengaluru,12-12-2024,02:47,Burglary,Cyber,None,62,Female
+Kolkata,26-02-2024,08:38,Burglary,Violent,None,79,Male
+Bengaluru,21-10-2024,11:33,Assault,Violent,None,22,Male
+Indore,12-06-2023,18:37,Assault,Property,None,38,Male
+Bhopal,24-12-2023,16:27,Fraud,Violent,None,20,Female
+Ahmedabad,24-06-2023,12:43,Fraud,Property,Knife,59,Female
+Nagpur,27-05-2024,18:41,Fraud,Property,Knife,75,Female
+Mumbai,31-05-2024,00:07,Theft,Violent,None,29,Male
+Lucknow,12-06-2023,19:00,Theft,Violent,Unknown,32,Female
+Nagpur,05-11-2024,12:42,Vehicle Theft,Property,None,31,Male
+Mumbai,25-01-2024,22:05,Robbery,Violent,Knife,33,Female
+Kolkata,07-01-2024,07:33,Vehicle Theft,Property,None,80,Male
+Indore,15-01-2024,17:39,Burglary,Violent,None,37,Male
+Bengaluru,21-06-2024,23:39,Robbery,Violent,Firearm,63,Female
+Nagpur,01-07-2023,20:35,Cyber Crime,Cyber,Knife,69,Male
+Mumbai,23-06-2023,23:46,Vehicle Theft,Violent,Firearm,40,Male
+Mumbai,20-11-2023,12:31,Fraud,Property,Blunt object,45,Male
+Nagpur,19-10-2023,22:15,Theft,Property,None,71,Female
+Ahmedabad,26-06-2024,21:20,Theft,Cyber,Unknown,72,Male
+Mumbai,22-11-2024,23:20,Burglary,Violent,Knife,20,Male
+Bengaluru,07-01-2023,23:51,Theft,Cyber,Knife,49,Male
+Pune,27-05-2024,21:54,Theft,Property,Unknown,77,Male
+Pune,28-02-2024,10:57,Assault,Violent,None,45,Female
+Patna,05-09-2024,10:31,Theft,Violent,None,70,Male
+Mumbai,13-12-2024,21:33,Burglary,Violent,Blunt object,67,Male
+Lucknow,05-12-2024,07:55,Theft,Violent,None,59,Female
+Jaipur,01-11-2024,08:39,Vandalism,Property,None,41,Male
+Patna,25-02-2024,18:57,Assault,Violent,Unknown,62,Female
+Bengaluru,02-04-2023,20:00,Cyber Crime,Property,Blunt object,72,Male
+Surat,14-11-2023,06:37,Vehicle Theft,Property,Unknown,36,Female
+Indore,15-09-2024,17:39,Robbery,Property,Blunt object,71,Male
+Pune,31-08-2023,16:08,Theft,Cyber,Firearm,14,Male
+Delhi,26-03-2024,01:51,Theft,Violent,Unknown,17,Male
+Indore,16-04-2024,19:06,Theft,Property,None,69,Male
+Nagpur,22-07-2023,14:49,Assault,Cyber,None,22,Male
+Mumbai,09-01-2023,23:37,Vehicle Theft,Violent,None,68,Female
+Pune,06-08-2023,20:23,Vehicle Theft,Violent,None,69,Female
+Ahmedabad,11-07-2024,10:11,Fraud,Property,Knife,47,Male
+Jaipur,23-11-2024,19:30,Burglary,Property,None,17,Female
+Mumbai,06-05-2023,00:31,Theft,Violent,None,24,Male
+Jaipur,26-11-2024,19:06,Vehicle Theft,Violent,Blunt object,35,Male
+Lucknow,20-05-2023,11:48,Theft,Property,Blunt object,61,Female
+Bengaluru,28-02-2024,16:46,Fraud,Cyber,None,35,Male
+Surat,12-06-2024,15:27,Robbery,Property,Blunt object,65,Female
+Pune,22-06-2023,10:56,Cyber Crime,Violent,Knife,64,Female
+Bengaluru,24-09-2024,21:33,Theft,Property,None,22,Female
+Hyderabad,23-11-2023,20:22,Theft,Violent,Knife,29,Male
+Delhi,21-05-2023,16:27,Fraud,Violent,None,25,Female
+Hyderabad,20-02-2024,17:30,Robbery,Property,Firearm,42,Male
+Bengaluru,21-11-2024,13:08,Assault,Property,None,26,Female
+Mumbai,18-02-2024,01:43,Theft,Cyber,Blunt object,48,Female
+Surat,17-10-2024,16:52,Fraud,Violent,None,69,Female
+Surat,02-11-2024,10:16,Theft,Violent,None,17,Female
+Pune,25-10-2023,17:39,Robbery,Violent,Blunt object,58,Male
+Indore,27-07-2024,18:27,Burglary,Property,Knife,35,Female
+Surat,24-07-2024,22:30,Assault,Violent,Firearm,36,Female
+Nagpur,12-07-2023,09:25,Cyber Crime,Violent,Knife,18,Male
+Indore,17-05-2024,12:07,Fraud,Property,None,65,Male
+Bhopal,07-05-2023,17:17,Theft,Property,,27,Female
+Bengaluru,20-09-2024,15:40,Fraud,Property,None,51,Female
+Jaipur,20-01-2023,12:08,Burglary,Violent,None,28,Female
+Patna,27-04-2024,17:29,Burglary,Property,None,14,Female
+Bengaluru,21-06-2023,01:43,Theft,Cyber,Unknown,43,Female
+Bhopal,16-12-2024,14:07,Cyber Crime,Violent,None,23,Female
+Kolkata,08-12-2023,17:55,Robbery,Violent,None,54,Female
+Pune,26-03-2024,09:53,Theft,Property,None,46,Female
+Delhi,14-09-2023,16:50,Fraud,Property,None,49,Male
+Indore,23-06-2023,09:10,Burglary,Property,Knife,19,Female
+Patna,28-07-2023,19:49,Vehicle Theft,Property,None,65,Male
+Bengaluru,24-08-2024,16:07,Vandalism,Cyber,None,41,Female
+Mumbai,28-04-2023,01:33,Vehicle Theft,Property,Knife,28,Male
+Indore,15-07-2024,10:01,Cyber Crime,Property,None,65,Female
+Delhi,10-02-2024,17:40,Fraud,Property,None,22,Male
+Mumbai,20-05-2023,22:33,Theft,Cyber,None,67,Male
+Ahmedabad,16-09-2024,06:27,Assault,Property,None,68,Male
+Bengaluru,10-12-2024,00:27,Burglary,Property,Unknown,67,Female
+Surat,21-10-2024,10:22,Vehicle Theft,Violent,None,47,Male
+Jaipur,05-09-2023,08:03,Theft,Property,,56,Male
+Pune,08-10-2023,19:57,Theft,Violent,None,41,Male
+Ahmedabad,25-07-2024,09:48,Vehicle Theft,Property,Blunt object,17,Male
+Lucknow,22-05-2024,10:41,Theft,Violent,None,20,Male
+Chennai,11-06-2023,14:12,Robbery,Property,Knife,57,Female
+Jaipur,19-05-2023,13:43,Theft,Violent,Knife,24,Male
+Pune,28-09-2023,18:53,Cyber Crime,Violent,Unknown,55,Male
+Bhopal,26-03-2024,12:39,Vandalism,Violent,None,36,Female
+Hyderabad,17-06-2023,16:39,Cyber Crime,Property,None,14,Male
+Pune,22-03-2024,08:27,Fraud,Cyber,None,34,Male
+Nagpur,28-01-2023,09:45,Burglary,Violent,None,48,Female
+Bhopal,12-08-2023,12:32,Burglary,Property,Unknown,70,Female
+Ahmedabad,18-12-2023,17:22,Fraud,Cyber,None,61,Female
+Chennai,24-08-2024,15:46,Robbery,Property,None,36,Female
+Surat,23-08-2024,17:59,Burglary,Property,None,80,Female
+Lucknow,12-04-2023,08:12,Assault,Property,Knife,33,Male
+Pune,17-10-2024,18:28,Theft,Cyber,None,76,Female
+Pune,15-01-2024,14:58,Assault,Property,Unknown,78,Male
+Chennai,12-05-2024,21:00,Burglary,Property,Knife,36,Female
+Nagpur,03-08-2023,19:42,Vehicle Theft,Violent,None,29,Female
+Chennai,02-09-2024,13:44,Burglary,Violent,Knife,76,Female
+Delhi,21-05-2024,02:48,Burglary,Violent,Blunt object,22,Male
+Bengaluru,05-09-2023,03:35,Burglary,Violent,None,53,Male
+Chennai,15-11-2024,11:50,Burglary,Property,None,77,Male
+Pune,09-03-2023,08:23,Burglary,Property,None,65,Male
+Patna,06-11-2023,06:47,Assault,Violent,Blunt object,35,Male
+Hyderabad,16-12-2024,20:24,Assault,Property,None,79,Female
+Delhi,07-09-2024,01:00,Burglary,Property,Blunt object,52,Female
+Kolkata,22-12-2024,09:56,Fraud,Property,Firearm,78,Female
+Bengaluru,16-12-2023,18:59,Fraud,Violent,Blunt object,69,Male
+Mumbai,08-03-2024,02:57,Theft,Cyber,None,68,Male
+Mumbai,04-02-2023,03:34,Theft,Property,Knife,44,Male
+Nagpur,21-01-2023,08:31,Cyber Crime,Property,None,62,Female
+Hyderabad,05-09-2023,21:24,Vehicle Theft,Violent,Unknown,42,Male
+Delhi,10-07-2023,08:15,Assault,Property,None,58,Female
+Delhi,17-11-2024,10:54,Cyber Crime,Property,Unknown,48,Female
+Delhi,26-03-2024,01:11,Burglary,Property,Knife,57,Female
+Bhopal,18-04-2023,20:35,Burglary,Property,Knife,38,Other
+Chennai,22-01-2023,18:23,Assault,Property,Unknown,27,Male
+Lucknow,03-09-2024,11:37,Fraud,Cyber,None,30,Male
+Indore,06-08-2024,09:36,Cyber Crime,Violent,Unknown,61,Male
+Delhi,28-03-2023,22:27,Burglary,Violent,None,57,Male
+Bengaluru,22-12-2023,00:07,Vehicle Theft,Property,Blunt object,52,Male
+Mumbai,21-06-2024,22:55,Theft,Violent,None,18,Male
+Pune,02-10-2023,06:13,Vandalism,Cyber,Unknown,18,Male
+Indore,10-12-2024,16:13,Fraud,Cyber,None,65,Female
+Delhi,21-06-2024,22:33,Vehicle Theft,Property,Knife,59,Male
+Lucknow,30-01-2023,23:43,Vehicle Theft,Violent,None,75,Male
+Bhopal,23-09-2023,09:08,Assault,Violent,None,41,Female
+Mumbai,13-01-2023,08:00,Fraud,Property,None,77,Male
+Indore,02-09-2024,21:24,Assault,Cyber,Blunt object,44,Male
+Chennai,14-03-2023,09:56,Vandalism,Cyber,Unknown,48,Male
+Surat,31-01-2024,15:27,Theft,Violent,None,38,Female
+Bengaluru,21-03-2023,22:51,Burglary,Property,None,67,Male
+Kolkata,20-10-2024,09:43,Fraud,Violent,Blunt object,14,Female
+Pune,20-12-2024,06:29,Theft,Property,Unknown,48,Female
+Lucknow,28-11-2023,11:40,Assault,Violent,Unknown,34,Male
+Patna,01-01-2024,19:57,Theft,Property,None,36,Female
+Mumbai,25-07-2024,23:31,Robbery,Violent,None,56,Female
+Pune,03-09-2023,17:35,Robbery,Property,None,40,Female
+Bhopal,23-09-2023,22:51,Theft,Property,None,76,Female
+Chennai,18-12-2023,21:03,Robbery,Cyber,None,69,Female
+Surat,22-11-2023,14:13,Vehicle Theft,Property,Unknown,45,Male
+Nagpur,26-12-2023,06:38,Theft,Violent,None,73,Male
+Jaipur,24-07-2024,22:13,Vandalism,Property,None,17,Female
+Mumbai,22-07-2024,11:30,Cyber Crime,Property,Blunt object,25,Male
+Ahmedabad,06-02-2023,07:19,Assault,Property,None,75,Female
+Surat,10-08-2024,19:40,Robbery,Cyber,None,50,Male
+Mumbai,25-02-2023,14:21,Fraud,Property,Blunt object,79,Female
+Patna,13-07-2024,10:06,Cyber Crime,Property,Unknown,72,Male
+Delhi,13-11-2024,12:40,Fraud,Property,None,65,Male
+Lucknow,04-05-2024,10:18,Robbery,Violent,Blunt object,35,Male
+Bengaluru,06-08-2024,21:46,Theft,Violent,Knife,64,Female
+Patna,21-08-2024,06:28,Theft,Property,Unknown,71,Female
+Delhi,04-06-2023,23:54,Burglary,Property,Knife,67,Female
+Bengaluru,28-07-2023,23:56,Theft,Violent,Firearm,60,Male
+Mumbai,02-01-2023,02:12,Robbery,Property,None,69,Male
+Nagpur,02-03-2023,16:22,Burglary,Property,Blunt object,56,Male
+Hyderabad,16-01-2023,15:45,Vehicle Theft,Property,Blunt object,42,Female
+Surat,08-03-2024,11:40,Fraud,Cyber,None,27,Female
+Chennai,29-05-2024,14:54,Cyber Crime,Property,None,32,Male
+Bhopal,15-09-2023,12:17,Assault,Property,Blunt object,34,Female
+Mumbai,03-02-2023,10:26,Fraud,Property,Blunt object,32,Male
+Mumbai,21-10-2023,14:00,Assault,Cyber,Unknown,28,Female
+Surat,24-04-2023,21:46,Burglary,Violent,None,31,Male
+Jaipur,10-12-2024,14:27,Theft,Property,None,64,Male
+Delhi,13-07-2023,11:37,Assault,Violent,None,21,Female
+Mumbai,16-08-2024,01:26,Robbery,Property,Unknown,18,Male
+Mumbai,10-12-2023,17:56,Assault,Cyber,Unknown,23,Male
+Surat,03-06-2024,16:24,Theft,Property,Unknown,45,Female
+Nagpur,12-09-2023,07:16,Burglary,Violent,Unknown,24,Female
+Bengaluru,21-11-2023,01:53,Burglary,Violent,Knife,39,Female
+Bengaluru,01-12-2024,13:12,Cyber Crime,Property,None,39,Male
+Chennai,28-07-2024,20:30,Fraud,Property,Firearm,33,Female
+Delhi,07-06-2024,16:48,Fraud,Violent,None,48,Male
+Bengaluru,06-11-2024,11:56,Fraud,Property,Unknown,42,Male
+Bhopal,16-06-2023,15:00,Assault,Cyber,Unknown,40,Male
+Lucknow,30-11-2024,23:27,Vandalism,Property,Blunt object,30,Male
+Hyderabad,14-12-2024,10:52,Cyber Crime,Property,Unknown,43,Male
+Delhi,08-12-2024,08:30,Assault,Property,Knife,52,Female
+Ahmedabad,05-03-2024,11:39,Burglary,Violent,None,39,Female
+Bengaluru,07-02-2024,20:12,Assault,Property,None,27,Male
+Ahmedabad,14-11-2023,22:52,Theft,Violent,None,32,Male
+Ahmedabad,27-09-2023,11:42,Cyber Crime,Cyber,None,59,Male
+Hyderabad,09-12-2024,20:38,Assault,Cyber,None,72,Female
+Bengaluru,11-04-2023,13:49,Cyber Crime,Property,None,61,Male
+Delhi,15-03-2023,16:28,Assault,Property,Blunt object,67,Female
+Jaipur,25-12-2024,14:46,Burglary,Property,None,65,Female
+Indore,20-11-2023,06:42,Theft,Cyber,None,16,Female
+Ahmedabad,01-03-2024,18:47,Theft,Violent,None,77,Female
+Delhi,16-12-2023,02:06,Theft,Property,None,25,Male
+Pune,10-11-2023,18:37,Robbery,Violent,Blunt object,30,Other
+Ahmedabad,17-05-2023,07:32,Robbery,Cyber,None,63,Male
+Indore,20-01-2023,23:48,Theft,Property,None,27,Male
+Kolkata,12-05-2023,18:04,Assault,Violent,None,78,Male
+Hyderabad,17-06-2023,15:55,Assault,Property,Unknown,22,Male
+Kolkata,13-12-2023,12:31,Cyber Crime,Cyber,None,63,Male
+Pune,21-05-2023,08:48,Vehicle Theft,Cyber,None,20,Male
+Kolkata,25-02-2024,11:44,Fraud,Property,None,16,Female
+Patna,13-10-2024,12:28,Theft,Violent,None,15,Male
+Surat,20-07-2023,10:09,Burglary,Violent,None,43,Female
+Lucknow,27-06-2024,06:54,Assault,Property,None,59,Male
+Patna,29-12-2023,18:08,Cyber Crime,Property,Unknown,52,Female
+Kolkata,16-08-2023,18:33,Assault,Violent,None,64,Female
+Bengaluru,24-09-2024,09:03,Cyber Crime,Property,Blunt object,66,Female
+Delhi,19-12-2024,00:29,Vehicle Theft,Violent,Knife,75,Other
+Kolkata,11-03-2023,08:10,Cyber Crime,Cyber,Knife,64,Male
+Pune,21-10-2023,17:03,Vehicle Theft,Property,None,39,Male
+Nagpur,15-07-2023,13:32,Cyber Crime,Violent,None,22,Female
+Delhi,30-05-2023,00:29,Theft,Cyber,Knife,69,Female
+Delhi,08-02-2023,01:11,Robbery,Violent,None,15,Female
+Kolkata,31-05-2024,19:53,Vehicle Theft,Cyber,Blunt object,25,Female
+Indore,22-09-2023,21:55,Burglary,Violent,None,71,Female
+Bengaluru,16-10-2024,09:55,Cyber Crime,Cyber,None,68,Male
+Mumbai,16-03-2023,19:14,Vandalism,Cyber,Unknown,61,Female
+Pune,23-10-2024,11:57,Cyber Crime,Property,Knife,75,Male
+Bhopal,29-02-2024,14:51,Fraud,Violent,Knife,65,Male
+Lucknow,05-02-2024,06:10,Vehicle Theft,Property,Unknown,24,Male
+Mumbai,14-02-2023,22:24,Assault,Property,None,57,Male
+Bengaluru,16-10-2024,22:36,Burglary,Violent,None,19,Male
+Delhi,07-06-2024,10:02,Assault,Violent,Knife,23,Male
+Chennai,24-08-2024,17:28,Robbery,Property,Knife,76,Male
+Mumbai,09-03-2024,02:24,Robbery,Property,Blunt object,38,Female
+Bengaluru,11-12-2024,23:38,Theft,Property,Knife,23,Male
+Bengaluru,27-07-2023,23:21,Vehicle Theft,Property,Firearm,49,Female
+Surat,28-07-2024,16:19,Assault,Violent,Unknown,48,Male
+Chennai,31-08-2024,17:04,Theft,Cyber,Unknown,60,Male
+Bengaluru,05-12-2023,17:36,Assault,Property,Unknown,79,Male
+Delhi,19-04-2023,01:38,Burglary,Property,Blunt object,21,Male
+Bengaluru,14-04-2024,22:24,Theft,Property,None,80,Male
+Nagpur,10-07-2024,09:48,Robbery,Property,Unknown,66,Female
+Patna,28-06-2023,07:05,Robbery,Violent,None,53,Female
+Delhi,22-03-2023,11:24,Fraud,Cyber,Blunt object,35,Female
+Delhi,10-12-2023,17:48,Fraud,Property,None,56,Male
+Mumbai,30-03-2023,22:40,Theft,Violent,None,29,Male
+Mumbai,05-08-2024,03:48,Theft,Violent,None,62,Male
+Jaipur,04-10-2023,10:29,Fraud,Property,None,23,Male
+Delhi,01-11-2023,00:55,Theft,Violent,None,77,Male
+Bhopal,28-12-2024,09:08,Assault,Cyber,None,54,Female
+Bengaluru,16-12-2024,14:04,Fraud,Property,Blunt object,15,Male
+Kolkata,27-01-2023,21:19,Theft,Violent,None,35,Female
+Chennai,12-05-2024,09:38,Vehicle Theft,Violent,Unknown,38,Female
+Pune,27-08-2023,20:10,Assault,Property,Firearm,50,Male
+Bengaluru,31-08-2023,00:27,Burglary,Property,Knife,45,Male
+Ahmedabad,23-10-2024,10:58,Robbery,Property,None,67,Male
+Kolkata,03-10-2023,12:34,Fraud,Property,Knife,42,Male
+Chennai,15-01-2024,19:50,Vehicle Theft,Violent,None,56,Male
+Ahmedabad,14-12-2024,16:55,Robbery,Violent,Blunt object,66,Female
+Patna,09-12-2023,21:47,Burglary,Cyber,Knife,33,Male
+Kolkata,07-12-2024,23:05,Assault,Violent,None,23,Male
+Mumbai,02-12-2023,03:33,Burglary,Property,Unknown,44,Female
+Pune,23-10-2024,07:54,Theft,Property,None,70,Female
+Ahmedabad,22-08-2023,13:00,Robbery,Property,Unknown,72,Male
+Patna,05-12-2023,09:28,Assault,Cyber,Blunt object,26,Male
+Mumbai,14-01-2023,22:16,Theft,Violent,None,35,Male
+Nagpur,19-06-2024,11:35,Cyber Crime,Violent,None,63,Male
+Delhi,14-09-2023,10:18,Assault,Violent,Knife,33,Male
+Pune,21-02-2023,19:59,Burglary,Cyber,None,44,Female
+Chennai,05-02-2023,14:44,Assault,Property,Unknown,57,Female
+Chennai,07-10-2023,17:10,Burglary,Property,Unknown,47,Male
+Pune,18-06-2023,10:58,Fraud,Property,None,54,Female
+Kolkata,19-12-2024,13:56,Fraud,Property,None,72,Female
+Jaipur,02-08-2024,21:30,Assault,Violent,Unknown,60,Female
+Patna,12-11-2024,19:45,Assault,Property,Unknown,74,Female
+Surat,02-12-2023,13:14,Fraud,Violent,Knife,20,Male
+Surat,03-05-2023,06:26,Assault,Violent,Firearm,33,Female
+Patna,30-12-2023,16:45,Theft,Property,None,39,Male
+Lucknow,27-06-2024,22:11,Assault,Property,None,65,Female
+Pune,12-12-2023,23:39,Burglary,Violent,Blunt object,34,Male
+Bengaluru,19-02-2024,21:09,Robbery,Property,None,45,Male
+Lucknow,27-07-2024,19:21,Assault,Property,Blunt object,61,Male
+Surat,22-06-2024,11:48,Theft,Cyber,Unknown,22,Male
+Hyderabad,24-01-2024,17:38,Robbery,Property,Unknown,51,Male
+Chennai,01-01-2024,16:57,Cyber Crime,Cyber,Unknown,58,Male
+Pune,16-07-2023,20:09,Vehicle Theft,Violent,Unknown,49,Female
+Ahmedabad,05-04-2023,10:10,Burglary,Violent,None,56,Female
+Kolkata,23-04-2024,11:53,Assault,Cyber,Firearm,32,Male
+Bengaluru,26-08-2024,00:28,Vehicle Theft,Violent,Firearm,64,Male
+Ahmedabad,29-01-2024,14:38,Theft,Property,Unknown,57,Male
+Bengaluru,12-04-2023,22:02,Vehicle Theft,Violent,None,51,Female
+Lucknow,09-08-2023,11:08,Burglary,Violent,None,48,Female
+Mumbai,28-01-2024,03:48,Burglary,Violent,None,35,Male
+Delhi,21-04-2024,14:47,Cyber Crime,Violent,Unknown,59,Female
+Nagpur,10-01-2023,08:49,Robbery,Property,None,24,Other
+Delhi,25-11-2024,17:49,Assault,Violent,Blunt object,66,Female
+Pune,05-12-2023,07:52,Burglary,Violent,None,50,Male
+Delhi,28-05-2024,01:10,Robbery,Property,Unknown,56,Male
+Bhopal,04-04-2023,16:18,Cyber Crime,Violent,None,20,Male
+Bengaluru,03-11-2024,03:48,Burglary,Violent,Blunt object,49,Male
+Mumbai,12-01-2023,14:49,Assault,Violent,None,44,Female
+Bengaluru,06-07-2023,02:02,Robbery,Violent,None,54,Female
+Chennai,19-01-2024,13:46,Theft,Cyber,Blunt object,51,Male
+Jaipur,02-01-2023,09:44,Robbery,Violent,None,18,Female
+Indore,27-01-2023,19:27,Burglary,Property,Unknown,80,Male
+Lucknow,09-12-2024,08:05,Fraud,Violent,None,45,Male
+Kolkata,03-10-2024,16:36,Vehicle Theft,Violent,Blunt object,16,Female
+Delhi,04-09-2023,20:16,Assault,Violent,None,19,Male
+Bhopal,29-06-2023,21:24,Robbery,Property,None,44,Male
+Bengaluru,23-08-2024,15:15,Assault,Property,None,17,Male
+Ahmedabad,17-02-2023,12:56,Vehicle Theft,Violent,Firearm,61,Female
+Bengaluru,25-11-2024,02:40,Burglary,Property,Blunt object,48,Male
+Pune,25-12-2023,23:41,Theft,Property,Firearm,77,Male
+Patna,13-10-2023,10:08,Robbery,Cyber,Knife,21,Male
+Patna,15-11-2023,21:44,Theft,Cyber,None,39,Female
+Delhi,22-03-2023,23:12,Theft,Property,Knife,79,Female
+Bengaluru,16-08-2024,13:58,Cyber Crime,Violent,Unknown,67,Male
+Patna,18-06-2023,15:16,Theft,Violent,Unknown,45,Female
+Hyderabad,04-07-2024,10:17,Cyber Crime,Property,Knife,57,Male
+Mumbai,15-07-2023,02:34,Robbery,Violent,None,33,Male
+Pune,30-03-2023,10:09,Robbery,Violent,Knife,48,Female
+Pune,19-08-2023,13:13,Burglary,Violent,None,16,Female
+Indore,24-05-2024,10:15,Fraud,Property,Blunt object,58,Male
+Surat,06-05-2023,06:48,Burglary,Violent,Unknown,28,Female
+Lucknow,20-05-2023,12:21,Theft,Property,None,79,Male
+Bengaluru,31-05-2024,11:40,Assault,Violent,None,67,Male
+Chennai,19-09-2023,10:51,Cyber Crime,Violent,None,42,Female
+Indore,11-07-2023,11:25,Fraud,Cyber,Knife,50,Male
+Bengaluru,23-04-2023,22:36,Robbery,Cyber,None,77,Female
+Bengaluru,12-02-2024,01:15,Vehicle Theft,Property,None,23,Female
+Mumbai,13-03-2024,22:12,Theft,Property,Firearm,73,Male
+Nagpur,07-05-2024,16:59,Vehicle Theft,Violent,Knife,30,Female
+Indore,25-04-2023,20:53,Theft,Violent,Firearm,62,Male
+Bengaluru,21-11-2024,23:36,Burglary,Violent,Knife,16,Female
+Kolkata,25-05-2023,11:50,Cyber Crime,Violent,None,14,Female
+Mumbai,25-09-2023,10:10,Fraud,Violent,Knife,76,Female
+Mumbai,21-12-2024,19:42,Assault,Violent,Unknown,50,Female
+Delhi,29-05-2024,22:09,Theft,Property,None,18,Female
+Pune,12-01-2023,14:41,Fraud,Property,None,35,Female
+Indore,10-01-2023,22:18,Burglary,Violent,None,66,Male
+Pune,28-05-2024,10:59,Fraud,Property,Unknown,79,Male
+Mumbai,07-05-2024,20:01,Assault,Property,Unknown,23,Male
+Bengaluru,17-05-2024,22:02,Robbery,Property,Knife,66,Male
+Kolkata,10-06-2023,23:54,Assault,Property,Blunt object,80,Male
+Hyderabad,21-04-2024,09:02,Burglary,Violent,None,23,Male
+Delhi,17-10-2023,00:36,Robbery,Property,None,21,Male
+Bengaluru,21-06-2023,06:40,Assault,Property,Blunt object,60,Male
+Ahmedabad,21-12-2023,20:56,Assault,Property,None,31,Male
+Nagpur,22-08-2023,15:03,Robbery,Violent,Knife,76,Male
+Jaipur,14-06-2024,20:22,Robbery,Property,None,72,Male
+Chennai,09-02-2023,12:04,Cyber Crime,Property,None,16,Female
+Kolkata,15-04-2024,10:20,Cyber Crime,Violent,None,18,Male
+Lucknow,24-07-2024,23:58,Burglary,Violent,Firearm,24,Male
+Bengaluru,06-08-2023,02:56,Burglary,Property,None,80,Male
+Lucknow,24-09-2023,17:49,Vandalism,Violent,None,34,
+Hyderabad,25-03-2024,13:53,Vehicle Theft,Violent,Unknown,61,Male
+Mumbai,01-04-2023,03:49,Theft,Property,None,55,Male
+Nagpur,07-01-2024,15:52,Fraud,Property,None,64,Male
+Lucknow,12-12-2024,19:26,Theft,Cyber,None,28,Male
+Mumbai,27-04-2023,11:59,Fraud,Property,Blunt object,47,Male
+Indore,07-11-2023,11:29,Vehicle Theft,Property,None,78,Other
+Bengaluru,20-03-2023,22:21,Vehicle Theft,Property,Unknown,68,Male
+Indore,05-02-2023,20:28,Theft,Violent,Blunt object,58,Male
+Kolkata,26-05-2023,11:56,Burglary,Violent,None,58,Female
+Delhi,31-10-2024,23:48,Theft,Violent,None,43,Male
+Pune,25-01-2024,08:18,Robbery,Violent,None,52,Male
+Jaipur,07-12-2024,11:19,Burglary,Violent,Knife,62,Male
+Pune,18-11-2023,13:03,Theft,Cyber,Unknown,19,Female
+Kolkata,13-01-2023,18:04,Robbery,Violent,Unknown,36,Female
+Mumbai,13-02-2024,23:13,Assault,Property,Unknown,41,Female
+Patna,11-09-2024,18:52,Burglary,Property,Knife,60,Male
+Jaipur,13-07-2024,22:59,Robbery,Property,Unknown,15,Male
+Lucknow,16-09-2024,20:49,Burglary,Property,Knife,31,Male
+Delhi,21-11-2024,08:07,Cyber Crime,Property,Unknown,20,Male
+Patna,23-04-2024,17:13,Vehicle Theft,Violent,None,20,Male
+Hyderabad,25-03-2024,13:21,Cyber Crime,Cyber,None,76,Female
+Delhi,29-11-2023,00:00,Vehicle Theft,Cyber,Firearm,80,Male
+Jaipur,25-02-2024,15:02,Fraud,Violent,None,35,Male
+Delhi,22-11-2024,01:31,Robbery,Property,Knife,35,Female
+Jaipur,14-06-2023,14:44,Theft,Property,Unknown,78,Male
+Hyderabad,31-03-2023,06:56,Vehicle Theft,Property,None,35,Female
+Delhi,08-01-2023,11:18,Assault,Property,Firearm,22,Male
+Chennai,14-03-2024,11:10,Vandalism,Violent,None,63,Female
+Hyderabad,30-07-2024,06:24,Theft,Cyber,Unknown,66,Female
+Pune,24-01-2024,13:34,Cyber Crime,Property,Firearm,58,Male
+Kolkata,03-07-2024,22:07,Theft,Cyber,None,59,Male
+Kolkata,16-10-2023,20:01,Theft,Violent,None,54,Female
+Jaipur,06-04-2023,18:42,Assault,Cyber,Blunt object,48,Female
+Jaipur,11-01-2024,07:32,Vandalism,Property,None,55,Female
+Delhi,20-10-2023,21:16,Theft,Violent,None,70,Female
+Surat,21-09-2024,10:19,Robbery,Property,Unknown,28,Male
+Delhi,24-11-2023,01:56,Theft,Violent,Unknown,35,Male
+Mumbai,30-11-2024,11:13,Fraud,Violent,None,24,Male
+Lucknow,27-06-2024,14:38,Theft,Property,None,14,Female
+Lucknow,08-01-2024,09:13,Robbery,Violent,None,25,Female
+Indore,31-03-2023,07:26,Theft,Violent,Unknown,37,Female
+Lucknow,25-04-2024,19:29,Vandalism,Cyber,Knife,59,Female
+Chennai,08-12-2024,21:46,Robbery,Cyber,None,57,Male
+Bengaluru,19-03-2023,12:31,Fraud,Property,None,69,Male
+Bengaluru,15-01-2023,23:07,Robbery,Property,Blunt object,64,Male
+Kolkata,22-10-2023,21:11,Theft,Violent,None,68,Male
+Bhopal,25-11-2023,17:40,Vehicle Theft,Property,None,55,Female
+Pune,03-03-2024,20:25,Burglary,Violent,Blunt object,50,Female
+Ahmedabad,02-01-2024,18:30,Fraud,Property,Knife,52,Male
+Nagpur,17-10-2024,06:47,Theft,Property,None,66,Male
+Delhi,18-09-2023,00:25,Burglary,Property,None,26,Male
+Kolkata,07-10-2024,09:25,Burglary,Violent,Knife,51,Male
+Nagpur,23-04-2024,15:09,Fraud,Cyber,Firearm,76,Male
+Chennai,15-03-2024,22:55,Assault,Violent,Firearm,76,Male
+Delhi,27-01-2023,02:12,Burglary,Violent,None,61,Male
+Bengaluru,09-09-2024,19:05,Assault,Property,None,42,Other
+Lucknow,16-03-2024,13:43,Robbery,Violent,None,37,Male
+Pune,05-03-2024,19:41,Assault,Property,None,61,Male
+Patna,03-06-2024,19:05,Theft,Cyber,None,30,Male
+Bhopal,08-03-2023,18:15,Theft,Property,None,21,Male
+Delhi,26-02-2023,15:27,Fraud,Violent,None,74,Male
+Hyderabad,18-12-2023,06:33,Robbery,Cyber,Knife,75,Male
+Lucknow,26-06-2023,15:02,Theft,Cyber,None,50,Male
+Patna,29-03-2024,17:14,Robbery,Violent,Unknown,73,Male
+Indore,17-11-2023,09:38,Vehicle Theft,Property,Unknown,14,Male
+Nagpur,10-10-2023,20:22,Robbery,Cyber,Knife,71,Female
+Kolkata,17-06-2024,17:48,Robbery,Property,Unknown,51,Male
+Ahmedabad,21-01-2024,17:29,Burglary,Violent,None,61,Male
+Delhi,21-04-2023,02:40,Theft,Property,None,27,Male
+Chennai,23-10-2024,12:01,Fraud,Property,None,79,Male
+Patna,28-04-2024,13:21,Fraud,Property,None,21,Female
+Mumbai,14-09-2024,11:51,Fraud,Violent,Unknown,70,Female
+Mumbai,17-05-2023,13:43,Assault,Cyber,Blunt object,65,Female
+Lucknow,04-03-2023,20:12,Theft,Property,None,68,Male
+Nagpur,11-07-2023,08:54,Robbery,Cyber,Unknown,70,Female
+Surat,06-10-2024,10:25,Robbery,Violent,Unknown,46,Female
+Pune,01-10-2023,20:19,Assault,Property,None,32,Female
+Mumbai,14-07-2023,22:29,Vehicle Theft,Cyber,Unknown,50,Male
+Ahmedabad,13-07-2024,18:51,Burglary,Property,None,59,Female
+Patna,01-04-2024,07:45,Robbery,Property,Blunt object,62,Male
+Bengaluru,12-06-2023,21:17,Robbery,Property,Unknown,25,Male
+Jaipur,22-12-2024,06:39,Theft,Property,None,59,Male
+Delhi,15-01-2024,18:34,Fraud,Property,Unknown,62,Female
+Bengaluru,09-05-2023,23:00,Burglary,Violent,Knife,63,Female
+Surat,22-03-2024,21:37,Vandalism,Violent,Knife,16,Male
+Bhopal,18-11-2023,13:01,Burglary,Violent,None,78,Male
+Pune,27-08-2024,10:05,Robbery,Property,Knife,76,Male
+Kolkata,04-08-2023,14:44,Vehicle Theft,Property,Unknown,39,Other
+Kolkata,05-03-2023,17:42,Robbery,Property,None,46,Female
+Delhi,17-06-2024,21:09,Burglary,Property,Knife,31,Female
+Ahmedabad,17-10-2024,11:09,Cyber Crime,Property,None,72,Male
+Surat,09-08-2024,22:37,Burglary,Property,None,50,Male
+Surat,19-01-2023,16:56,Assault,Violent,None,72,Male
+Indore,14-12-2024,21:50,Vehicle Theft,Property,Blunt object,17,Male
+Mumbai,14-08-2023,02:05,Theft,Violent,Blunt object,57,Male
+Hyderabad,30-03-2024,17:05,Burglary,Violent,Unknown,51,Female
+Mumbai,17-10-2024,20:57,Assault,Property,Unknown,73,Male
+Kolkata,13-03-2023,14:33,Fraud,Violent,None,46,Female
+Lucknow,22-08-2024,11:16,Cyber Crime,Violent,Firearm,44,Female
+Indore,24-02-2024,11:59,Theft,Property,Blunt object,52,Female
+Bhopal,04-06-2023,10:19,Cyber Crime,Property,Blunt object,64,Female
+Lucknow,06-04-2024,18:12,Theft,Property,None,22,Male
+Delhi,24-01-2023,21:32,Vehicle Theft,Violent,Firearm,24,Female
+Nagpur,31-08-2023,12:16,Burglary,Violent,Unknown,50,Male
+Pune,18-02-2024,15:15,Assault,Property,None,40,Male
+Bhopal,28-06-2024,17:56,Cyber Crime,Violent,None,62,Male
+Nagpur,23-03-2023,09:32,Cyber Crime,Property,Blunt object,52,Female
+Surat,13-03-2023,22:51,Vehicle Theft,Property,Unknown,21,Female
+Hyderabad,13-11-2024,22:06,Assault,Violent,None,40,Female
+Lucknow,12-11-2023,07:07,Vehicle Theft,Property,None,69,Male
+Jaipur,27-03-2024,18:59,Vehicle Theft,Violent,None,80,Male
+Indore,08-01-2024,20:29,Burglary,Property,Knife,72,Male
+Surat,01-05-2023,10:50,Burglary,Violent,None,75,Male
+Jaipur,09-09-2023,19:36,Cyber Crime,Property,Firearm,40,Male
+Bengaluru,19-05-2024,02:28,Vehicle Theft,Cyber,Knife,78,Male
+Ahmedabad,05-12-2023,13:31,Burglary,Property,None,49,Male
+Pune,14-10-2023,16:04,Assault,Property,None,14,Female
+Hyderabad,04-09-2023,14:55,Burglary,Violent,Blunt object,23,Male
+Surat,26-08-2024,12:37,Cyber Crime,Violent,None,67,Male
+Jaipur,22-07-2023,14:16,Burglary,Violent,None,58,Male
+Pune,01-06-2024,16:57,Robbery,Property,Firearm,54,Male
+Mumbai,01-04-2024,01:02,Theft,Property,Knife,34,Male
+Chennai,24-10-2023,17:22,Cyber Crime,Property,None,46,Male
+Surat,17-07-2024,13:37,Theft,Cyber,Blunt object,42,Female
+Bengaluru,23-09-2023,18:21,Assault,Property,None,59,Male
+Pune,07-06-2024,14:51,Assault,Violent,Unknown,38,Female
+Bengaluru,18-06-2024,00:51,Robbery,Violent,None,31,Male
+Ahmedabad,13-03-2023,12:39,Theft,Property,Unknown,43,Male
+Ahmedabad,06-05-2023,08:42,Robbery,Violent,None,52,Male
+Delhi,12-04-2024,16:15,Fraud,Property,Blunt object,45,Female
+Bengaluru,23-03-2024,16:02,Fraud,Property,None,29,Male
+Kolkata,14-05-2023,06:19,Assault,Cyber,Blunt object,57,Male
+Lucknow,29-07-2024,12:53,Robbery,Violent,Unknown,51,Female
+Nagpur,26-04-2024,23:54,Vandalism,Violent,None,65,Male
+Bengaluru,19-10-2024,17:53,Fraud,Cyber,Unknown,49,Female
+Jaipur,30-04-2024,14:44,Theft,Property,Unknown,79,Male
+Hyderabad,19-08-2024,18:45,Burglary,Violent,Knife,47,Female
+Ahmedabad,24-10-2023,14:27,Theft,Property,None,71,Female
+Bhopal,17-08-2023,12:10,Fraud,Property,None,59,Female
+Surat,11-02-2024,12:41,Burglary,Cyber,None,67,Female
+Bengaluru,24-04-2024,21:25,Theft,Property,None,23,Other
+Pune,04-02-2024,06:26,Theft,Cyber,Knife,15,Male
+Pune,25-06-2023,16:45,Assault,Violent,None,46,Other
+Patna,25-03-2024,14:29,Vandalism,Property,None,70,Female
+Kolkata,30-08-2024,15:53,Cyber Crime,Cyber,Knife,68,Female
+Bengaluru,24-06-2023,22:35,Robbery,Cyber,None,20,Female
+Hyderabad,18-01-2023,23:09,Theft,Property,None,50,Female
+Bhopal,28-03-2023,13:37,Fraud,Property,Knife,23,Female
+Bengaluru,06-07-2024,10:17,Assault,Property,None,16,Male
+Mumbai,06-11-2023,12:44,Cyber Crime,Cyber,Unknown,43,Male
+Chennai,21-08-2023,21:24,Assault,Property,None,19,Male
+Mumbai,05-04-2023,02:36,Theft,Cyber,Unknown,15,Female
+Pune,03-08-2023,10:42,Fraud,Cyber,None,27,Male
+Delhi,07-10-2024,10:22,Cyber Crime,Property,Knife,77,Male
+Kolkata,04-08-2024,14:30,Cyber Crime,Property,None,35,Male
+Surat,16-06-2024,12:20,Burglary,Property,Knife,38,Male
+Jaipur,08-02-2023,10:23,Theft,Property,Unknown,23,Female
+Nagpur,12-04-2023,14:20,Theft,Property,None,41,Female
+Surat,15-04-2023,22:31,Robbery,Property,None,66,Other
+Bhopal,26-02-2024,07:11,Burglary,Cyber,None,55,Female
+Mumbai,21-06-2024,07:37,Vandalism,Violent,Blunt object,27,Male
+Chennai,19-12-2024,10:27,Assault,Property,Unknown,16,Male
+Lucknow,08-05-2023,13:46,Robbery,Property,None,53,Female
+Delhi,03-05-2023,21:18,Theft,Property,None,20,Female
+Patna,20-11-2023,13:04,Cyber Crime,Violent,Firearm,16,Female
+Nagpur,12-06-2023,14:08,Fraud,Violent,None,65,Male
+Jaipur,04-03-2023,08:29,Vandalism,Property,Unknown,45,Male
+Hyderabad,04-12-2023,11:44,Burglary,Cyber,Knife,43,Female
+Nagpur,05-03-2023,10:25,Fraud,Property,Unknown,70,Male
+Bengaluru,16-11-2023,23:30,Robbery,Property,Unknown,49,Male
+Delhi,03-05-2023,21:48,Theft,Cyber,Blunt object,76,Female
+Bengaluru,03-08-2024,21:38,Theft,Property,None,28,Female
+Indore,27-01-2024,11:52,Theft,Violent,None,24,Male
+Mumbai,07-03-2023,14:09,Fraud,Violent,None,73,Male
+Delhi,27-03-2024,02:54,Robbery,Cyber,None,57,Male
+Chennai,25-02-2023,13:14,Fraud,Violent,None,43,Female
+Bengaluru,06-06-2023,14:15,Fraud,Cyber,None,53,Male
+Pune,03-11-2023,15:17,Theft,Property,None,51,Male
+Hyderabad,12-09-2023,14:46,Cyber Crime,Property,None,60,Male
+Bhopal,26-09-2023,20:17,Burglary,Cyber,None,80,Male
+Surat,18-01-2024,16:07,Theft,Violent,None,49,Female
+Jaipur,23-07-2023,18:09,Burglary,Property,Firearm,24,Male
+Surat,06-06-2024,12:57,Assault,Property,Knife,38,Male
+Mumbai,22-01-2023,00:28,Vehicle Theft,Property,None,40,Female
+Kolkata,01-12-2023,18:03,Theft,Violent,None,17,Female
+Nagpur,26-12-2024,09:05,Assault,Violent,None,58,Female
+Delhi,16-07-2023,22:48,Theft,Cyber,None,58,Male
+Bengaluru,22-08-2023,11:48,Assault,Cyber,None,33,Female
+Bengaluru,24-09-2024,21:34,Burglary,Property,Blunt object,39,Male
+Chennai,20-10-2023,14:51,Assault,Violent,Knife,62,Male
+Nagpur,25-12-2023,23:38,Robbery,Property,None,28,Male
+Lucknow,06-08-2024,20:12,Assault,Property,None,24,Female
+Kolkata,15-04-2023,13:37,Fraud,Violent,None,42,Female
+Ahmedabad,12-11-2024,21:28,Assault,Violent,None,55,Female
+Patna,21-12-2024,18:38,Theft,Property,None,70,Male
+Delhi,16-01-2023,00:09,Robbery,Violent,Unknown,36,Female
+Jaipur,04-08-2024,06:54,Theft,Property,Blunt object,57,Male
+Ahmedabad,21-03-2023,19:13,Theft,Property,Blunt object,60,Male
+Delhi,20-12-2024,23:29,Theft,Property,Unknown,76,Male
+Bhopal,26-02-2023,08:13,Burglary,Cyber,Knife,20,Male
+Indore,25-06-2023,12:52,Fraud,Violent,Unknown,18,Male
+Bhopal,17-07-2024,20:30,Burglary,Cyber,None,62,Female
+Hyderabad,28-08-2023,21:24,Robbery,Violent,Blunt object,73,Female
+Chennai,19-03-2023,12:20,Assault,Property,None,73,Female
+Ahmedabad,29-10-2024,19:44,Robbery,Cyber,Knife,29,Male
+Jaipur,18-01-2024,10:42,Theft,Cyber,Blunt object,33,Female
+Delhi,24-08-2023,02:38,Robbery,Property,None,78,Male
+Chennai,08-01-2024,20:49,Assault,Property,Unknown,66,Male
+Lucknow,18-10-2023,13:13,Vandalism,Cyber,None,31,Male
+Delhi,06-01-2024,15:35,Cyber Crime,Property,Blunt object,74,Female
+Bengaluru,02-10-2024,22:06,Theft,Violent,Unknown,24,Male
+Mumbai,02-10-2023,02:25,Robbery,Violent,Blunt object,64,Female
+Chennai,28-12-2024,06:12,Vandalism,Property,Firearm,59,Female
+Delhi,24-12-2023,23:48,Robbery,Property,Knife,56,Male
+Mumbai,13-05-2024,22:45,Burglary,Property,None,65,Male
+Ahmedabad,17-06-2024,23:00,Assault,Property,Blunt object,25,Female
+Chennai,22-10-2024,20:09,Cyber Crime,Cyber,None,66,Male
+Mumbai,13-07-2024,16:03,Cyber Crime,Violent,Unknown,35,Female
+Delhi,08-04-2024,00:25,Theft,Property,None,15,Male
+Mumbai,03-08-2023,11:24,Cyber Crime,Property,Unknown,45,Male
+Mumbai,29-03-2023,19:05,Assault,Violent,Blunt object,77,Female
+Bengaluru,18-01-2023,22:37,Robbery,Cyber,None,20,Male
+Hyderabad,11-11-2023,12:14,Robbery,Violent,None,20,Female
+Kolkata,13-05-2023,09:38,Assault,Property,None,18,Female
+Mumbai,09-03-2023,22:25,Theft,Violent,None,46,Male
+Nagpur,09-08-2024,19:30,Fraud,Property,None,22,Female
+Delhi,18-12-2023,00:56,Vehicle Theft,Property,Firearm,27,Female
+Bhopal,30-09-2023,21:07,Theft,Property,None,21,Female
+Jaipur,30-09-2024,13:13,Fraud,Property,None,31,Male
+Lucknow,21-04-2024,16:33,Cyber Crime,Cyber,None,73,Male
+Delhi,25-02-2023,17:19,Fraud,Cyber,None,66,Male
+Lucknow,17-01-2024,18:49,Burglary,Property,None,46,Female
+Bengaluru,28-09-2024,00:04,Burglary,Property,None,40,Other
+Bengaluru,15-05-2023,23:40,Theft,Violent,Blunt object,64,Female
+Chennai,28-08-2023,11:48,Fraud,Property,None,57,Female
+Mumbai,05-10-2024,18:33,Assault,Property,None,64,Female
+Bengaluru,08-03-2024,08:55,Assault,Property,None,57,Male
+Delhi,06-01-2023,21:27,Vehicle Theft,Property,Unknown,66,Male
+Hyderabad,17-09-2023,07:11,Theft,Property,None,47,Female
+Bengaluru,20-08-2023,14:39,Fraud,Property,Unknown,42,Female
+Delhi,01-08-2023,15:09,Assault,Property,None,22,Male
+Patna,13-11-2024,07:00,Burglary,Property,Unknown,63,Male
+Kolkata,01-02-2024,12:44,Burglary,Cyber,None,38,Female
+Nagpur,12-12-2024,20:20,Robbery,Cyber,Blunt object,63,Male
+Lucknow,27-09-2023,20:13,Robbery,Property,Firearm,47,Female
+Kolkata,16-01-2024,09:19,Burglary,Violent,None,40,Male
+Pune,28-11-2024,09:18,Cyber Crime,Cyber,Knife,20,Male
+Surat,22-02-2024,14:44,Vandalism,Violent,None,26,Male
+Mumbai,27-06-2024,00:45,Burglary,Property,Blunt object,24,Male
+Hyderabad,10-07-2023,17:53,Assault,Property,Firearm,29,Male
+Mumbai,28-08-2024,23:56,Robbery,Property,None,52,Female
+Surat,23-10-2023,15:16,Theft,Cyber,Knife,70,Female
+Chennai,28-01-2023,06:18,Assault,Property,Blunt object,53,Male
+Indore,19-07-2023,16:53,Robbery,Violent,Blunt object,76,Male
+Delhi,09-03-2024,14:54,Fraud,Property,None,56,Female
+Nagpur,26-08-2024,10:24,Cyber Crime,Property,None,17,Male
+Delhi,22-07-2023,11:21,Assault,Violent,None,44,Female
+Pune,15-08-2023,17:59,Fraud,Cyber,None,23,Male
+Lucknow,15-11-2024,11:52,Cyber Crime,Property,None,34,Male
+Nagpur,15-10-2024,07:30,Assault,Violent,Unknown,30,Male
+Hyderabad,09-01-2024,19:47,Fraud,Property,Unknown,66,Female
+Lucknow,08-01-2024,13:00,Vehicle Theft,Property,Knife,18,Male
+Pune,21-09-2023,13:26,Theft,Property,None,78,Male
+Ahmedabad,25-11-2023,06:06,Vehicle Theft,Cyber,None,23,Female
+Mumbai,27-06-2024,01:36,Theft,Violent,Knife,78,Female
+Patna,21-04-2023,19:12,Fraud,Property,Blunt object,53,Male
+Mumbai,02-11-2023,23:46,Vandalism,Property,None,23,Male
+Jaipur,28-04-2023,14:28,Fraud,Violent,None,65,Male
+Kolkata,30-05-2023,19:27,Theft,Violent,Knife,72,Male
+Kolkata,22-05-2023,23:57,Vandalism,Property,Unknown,76,Male
+Patna,23-06-2024,23:29,Theft,Violent,None,27,Male
+Delhi,19-04-2024,11:01,Fraud,Violent,None,47,Female
+Kolkata,12-04-2023,19:06,Assault,Violent,None,41,Male
+Ahmedabad,22-06-2023,15:06,Theft,Property,None,26,Male
+Indore,01-03-2024,12:27,Assault,Property,Unknown,16,Male
+Indore,21-07-2024,17:56,Burglary,Property,None,36,Female
+Bengaluru,22-04-2024,18:01,Cyber Crime,Violent,Knife,40,Male
+Pune,13-08-2024,06:15,Burglary,Property,None,36,Female
+Ahmedabad,20-05-2023,12:02,Burglary,Property,None,75,Male
+Jaipur,22-10-2024,13:44,Burglary,Violent,None,60,Male
+Jaipur,10-02-2024,20:59,Burglary,Property,None,72,
+Indore,20-03-2024,08:13,Burglary,Violent,None,15,Female
+Kolkata,23-04-2023,16:09,Cyber Crime,Property,Blunt object,32,Male
+Kolkata,24-04-2023,08:12,Burglary,Violent,None,46,Male
+Ahmedabad,22-02-2024,09:13,Fraud,Property,Knife,19,Male
+Indore,01-02-2024,14:24,Vandalism,Cyber,None,68,Male
+Bengaluru,29-01-2023,01:52,Theft,Violent,Knife,46,Male
+Hyderabad,27-07-2023,16:49,Theft,Property,Knife,53,Female
+Hyderabad,09-06-2023,17:27,Cyber Crime,Violent,None,79,Male
+Mumbai,05-12-2024,02:34,Burglary,Property,Firearm,74,Male
+Bhopal,29-10-2023,15:51,Robbery,Property,None,66,Male
+Kolkata,07-01-2023,22:28,Vandalism,Cyber,Unknown,27,Female
+Ahmedabad,10-08-2023,22:57,Vehicle Theft,Property,None,61,Male
+Mumbai,11-01-2024,21:07,Theft,Property,Unknown,70,Male
+Delhi,21-11-2023,11:54,Cyber Crime,Violent,None,55,Female
+Mumbai,22-10-2024,20:38,Cyber Crime,Violent,None,23,Male
+Bhopal,08-07-2024,19:10,Assault,Violent,Unknown,38,Male
+Lucknow,17-03-2024,11:12,Assault,Violent,None,18,Male
+Kolkata,30-06-2023,15:08,Burglary,Property,Blunt object,75,Male
+Mumbai,03-02-2024,02:48,Burglary,Property,Unknown,63,Female
+Patna,23-08-2024,16:12,Robbery,Property,Unknown,26,Male
+Mumbai,13-06-2023,23:21,Theft,Property,Unknown,40,Male
+Delhi,14-09-2023,15:04,Fraud,Cyber,None,17,Male
+Surat,29-01-2024,15:54,Cyber Crime,Property,None,40,Female
+Lucknow,04-07-2024,19:32,Theft,Violent,None,32,Female
+Jaipur,01-02-2023,20:13,Theft,Cyber,None,67,Female
+Chennai,15-12-2024,13:19,Fraud,Property,None,42,Male
+Patna,02-01-2023,12:05,Theft,Violent,Unknown,57,Male
+Surat,26-02-2023,14:04,Robbery,Property,Blunt object,42,Female
+Pune,29-05-2024,14:19,Fraud,Property,None,24,Female
+Chennai,08-10-2024,15:27,Vehicle Theft,Violent,Knife,24,Male
+Mumbai,06-11-2023,00:26,Theft,Property,Blunt object,49,Female
+Delhi,05-11-2023,02:32,Burglary,Cyber,None,40,Male
+Delhi,06-02-2024,08:57,Assault,Property,Knife,56,Male
+Chennai,01-07-2023,14:58,Cyber Crime,Violent,Unknown,25,Female
+Ahmedabad,11-11-2023,11:33,Assault,Property,Firearm,45,Male
+Hyderabad,12-06-2023,15:58,Cyber Crime,Violent,Blunt object,66,Male
+Patna,14-07-2024,21:22,Theft,Property,None,44,Female
+Mumbai,17-11-2024,22:42,Theft,Property,None,65,Male
+Delhi,12-02-2023,03:26,Vehicle Theft,Violent,Unknown,34,Male
+Indore,23-10-2024,17:54,Assault,Violent,None,71,Female
+Kolkata,16-05-2023,14:02,Assault,Property,Knife,72,Male
+Pune,16-10-2024,06:22,Burglary,Violent,None,65,Male
+Hyderabad,18-11-2023,22:34,Vandalism,Violent,Knife,76,Male
+Bengaluru,28-10-2023,23:20,Theft,Property,None,60,Female
+Patna,29-08-2023,19:18,Robbery,Property,Knife,34,Male
+Delhi,22-10-2023,12:41,Cyber Crime,Cyber,Unknown,55,Female
+Mumbai,23-05-2024,02:28,Theft,Property,Knife,47,Female
+Chennai,14-07-2024,18:02,Theft,Property,Knife,15,Male
+Surat,23-11-2023,09:41,Cyber Crime,Property,None,29,Female
+Bengaluru,16-09-2023,22:45,Burglary,Property,Unknown,65,Female
+Mumbai,28-09-2023,18:13,Cyber Crime,Cyber,Blunt object,47,Female
+Bengaluru,24-01-2023,15:23,Vandalism,Cyber,None,75,Female
+Ahmedabad,23-08-2024,19:24,Robbery,Property,None,46,Male
+Bhopal,10-10-2023,19:07,Vandalism,Property,Unknown,67,Female
+Hyderabad,04-07-2023,11:12,Fraud,Violent,None,15,Male
+Nagpur,16-02-2023,10:40,Vandalism,Property,Knife,52,Male
+Lucknow,20-08-2024,18:37,Burglary,Property,Knife,79,Male
+Indore,19-03-2024,19:32,Vandalism,Property,None,38,Female
+Patna,01-12-2024,11:53,Theft,Violent,None,61,Female
+Jaipur,27-08-2023,08:26,Theft,Property,None,47,Male
+Ahmedabad,22-02-2024,19:47,Assault,Cyber,Unknown,45,Female
+Pune,28-11-2023,23:16,Theft,Cyber,Blunt object,32,Female
+Delhi,19-10-2024,18:15,Assault,Property,None,68,Male
+Ahmedabad,21-03-2023,14:14,Assault,Property,Knife,37,Male
+Delhi,24-08-2023,21:38,Theft,Cyber,Unknown,51,Male
+Kolkata,03-01-2023,20:02,Theft,Property,Unknown,62,Female
+Jaipur,16-12-2023,07:18,Assault,Violent,Firearm,74,Female
+Bengaluru,03-10-2023,01:16,Robbery,Property,Firearm,57,Male
+Patna,06-07-2024,10:51,Fraud,Cyber,None,70,Male
+Lucknow,27-09-2024,08:58,Theft,Property,None,53,Male
+Patna,20-02-2023,06:19,Theft,Property,None,27,Male
+Nagpur,23-04-2023,14:14,Theft,Property,Unknown,31,Female
+Pune,02-09-2024,15:02,Cyber Crime,Violent,Firearm,66,Male
+Delhi,03-10-2024,21:41,Burglary,Cyber,None,28,Male
+Mumbai,25-06-2023,02:30,Theft,Cyber,None,37,Female
+Delhi,09-05-2024,08:32,Cyber Crime,Property,Unknown,21,Female
+Nagpur,27-09-2024,19:27,Burglary,Cyber,Knife,24,Female
+Kolkata,10-03-2024,23:34,Vehicle Theft,Cyber,Blunt object,23,Male
+Bengaluru,17-10-2023,23:58,Robbery,Property,None,56,Male
+Pune,04-08-2023,22:24,Theft,Property,Blunt object,43,Male
+Indore,08-11-2024,23:28,Vehicle Theft,Property,Blunt object,67,Male
+Pune,26-07-2024,17:49,Burglary,Property,Blunt object,22,Male
+Mumbai,18-09-2023,02:56,Theft,Violent,None,47,Female
+Bhopal,12-05-2024,22:48,Vehicle Theft,Violent,None,19,Female
+Jaipur,15-08-2024,19:42,Cyber Crime,Cyber,Unknown,66,Male
+Chennai,25-10-2023,22:20,Robbery,Violent,None,22,Female
+Kolkata,16-10-2023,21:58,Assault,Violent,Knife,14,Male
+Jaipur,19-01-2023,18:04,Burglary,Property,Unknown,76,Male
+Lucknow,16-01-2023,12:01,Vehicle Theft,Violent,Firearm,54,Female
+Bhopal,17-02-2023,20:08,Assault,Property,Unknown,60,Male
+Mumbai,13-12-2023,14:29,Cyber Crime,Property,Unknown,75,Female
+Kolkata,23-07-2024,16:12,Vandalism,Violent,None,65,Male
+Patna,28-07-2023,07:16,Robbery,Violent,Blunt object,49,Female
+Ahmedabad,20-05-2024,14:08,Robbery,Property,None,16,Female
+Kolkata,16-06-2023,17:48,Burglary,Property,Unknown,65,Male
+Hyderabad,16-08-2023,10:52,Vehicle Theft,Property,Knife,29,Male
+Mumbai,27-01-2024,21:00,Vehicle Theft,Property,None,46,Male
+Mumbai,30-03-2024,03:12,Robbery,Property,None,55,Male
+Hyderabad,21-05-2023,11:44,Assault,Property,None,48,Female
+Chennai,08-05-2023,14:33,Theft,Violent,Knife,50,Male
+Ahmedabad,21-10-2023,11:16,Cyber Crime,Cyber,Unknown,17,Female
+Indore,06-05-2024,14:44,Theft,Violent,None,41,Male
+Lucknow,30-12-2023,12:58,Vehicle Theft,Violent,Knife,19,Male
+Bhopal,04-02-2024,18:53,Vandalism,Property,Blunt object,30,
+Surat,26-11-2023,19:43,Theft,Property,Blunt object,26,Female
+Mumbai,04-06-2024,06:49,Vandalism,Property,Knife,16,Male
+Mumbai,15-04-2023,21:52,Theft,Cyber,Blunt object,52,Male
+Bhopal,01-01-2023,23:14,Theft,Violent,Knife,66,Other
+Chennai,03-10-2024,15:23,Robbery,Property,Blunt object,22,Male
+Pune,11-03-2023,10:12,Robbery,Property,Knife,67,Male
+Ahmedabad,08-11-2024,18:29,Robbery,Violent,Blunt object,68,Male
+Mumbai,12-04-2023,10:05,Fraud,Violent,None,28,Male
+Ahmedabad,04-04-2024,19:48,Assault,Property,None,62,Male
+Chennai,30-05-2024,10:15,Robbery,Violent,Unknown,48,Female
+Bengaluru,14-10-2024,08:50,Cyber Crime,Property,None,31,Male
+Mumbai,26-12-2024,23:26,Vehicle Theft,Property,Knife,36,Male
+Lucknow,28-09-2023,12:53,Assault,Property,None,53,Male
+Patna,25-08-2024,14:19,Fraud,Violent,None,66,Male
+Patna,16-08-2024,08:26,Theft,Violent,None,58,Female
+Mumbai,08-04-2024,21:14,Theft,Property,Unknown,14,Male
+Surat,28-05-2023,09:08,Vehicle Theft,Cyber,None,74,Male
+Lucknow,19-04-2023,20:37,Robbery,Property,Unknown,55,Male
+Ahmedabad,21-01-2024,13:52,Burglary,Property,None,40,Female
+Patna,25-04-2023,10:02,Cyber Crime,Property,Blunt object,32,Male
+Chennai,19-05-2023,23:23,Vehicle Theft,Violent,Blunt object,76,Female
+Chennai,13-01-2023,11:00,Fraud,Property,Blunt object,59,Male
+Delhi,15-03-2023,21:41,Theft,Violent,Blunt object,38,Male
+Delhi,20-10-2024,21:06,Burglary,Violent,None,45,Male
+Indore,20-06-2024,20:54,Vehicle Theft,Property,None,22,Male
+Delhi,12-12-2024,03:44,Theft,Property,None,35,Female
+Surat,17-11-2023,12:32,Fraud,Violent,Blunt object,53,Male
+Bengaluru,20-08-2023,23:19,Burglary,Property,Knife,33,Female
+Kolkata,28-06-2023,09:19,Assault,Cyber,Knife,18,Female
+Ahmedabad,20-12-2023,07:26,Robbery,Property,Knife,69,Female
+Mumbai,22-07-2024,02:01,Burglary,Cyber,Blunt object,19,Female
+Chennai,08-01-2023,13:55,Cyber Crime,Property,Knife,53,Male
+Ahmedabad,07-05-2023,16:05,Vandalism,Cyber,None,31,Female
+Mumbai,05-07-2023,17:16,Assault,Property,None,70,Female
+Mumbai,28-01-2023,13:03,Cyber Crime,Property,None,74,Male
+Nagpur,27-03-2023,08:47,Theft,Cyber,Knife,21,Male
+Bengaluru,12-05-2023,22:52,Theft,Violent,None,29,Male
+Mumbai,05-03-2024,01:16,Burglary,Property,Unknown,65,Other
+Hyderabad,05-04-2023,15:50,Cyber Crime,Cyber,None,55,Female
+Hyderabad,03-02-2024,18:50,Theft,Property,Knife,33,Male
+Hyderabad,19-08-2024,06:12,Vandalism,Violent,None,19,Male
+Bhopal,24-09-2024,21:45,Burglary,Cyber,None,77,Male
+Chennai,13-10-2024,11:31,Assault,Violent,None,24,Male
+Chennai,12-10-2024,21:05,Theft,Property,Blunt object,29,Female
+Kolkata,23-10-2024,22:12,Assault,Violent,Unknown,14,Male
+Hyderabad,01-12-2023,14:06,Fraud,Property,Blunt object,39,Male
+Delhi,12-09-2024,01:04,Burglary,Property,None,25,Female
+Bhopal,15-06-2023,11:09,Assault,Violent,Unknown,63,Female
+Chennai,24-12-2023,10:54,Cyber Crime,Cyber,Blunt object,30,Male
+Nagpur,15-05-2023,18:47,Robbery,Violent,None,45,Female
+Mumbai,24-06-2023,21:53,Assault,Cyber,Blunt object,26,Female
+Kolkata,03-03-2024,10:14,Theft,Violent,Knife,40,Female
+Mumbai,08-01-2023,01:24,Robbery,Property,None,62,Female
+Mumbai,23-04-2023,09:40,Fraud,Cyber,None,67,Female
+Bengaluru,17-03-2024,23:14,Vehicle Theft,Property,None,19,Male
+Bengaluru,16-12-2023,15:01,Fraud,Cyber,None,71,Female
+Chennai,27-04-2023,12:03,Vandalism,Property,None,37,Female
+Patna,27-04-2024,11:41,Cyber Crime,Property,Unknown,47,Female
+Kolkata,21-09-2024,18:11,Theft,Property,Unknown,23,Female
+Hyderabad,01-02-2023,11:23,Assault,Property,None,58,Female
+Chennai,07-04-2024,17:47,Burglary,Violent,None,35,Male
+Jaipur,28-09-2023,06:31,Robbery,Violent,Unknown,51,Female
+Nagpur,27-01-2023,13:49,Robbery,Property,None,78,Male
+Nagpur,21-12-2023,20:38,Theft,Cyber,Unknown,34,Male
+Patna,12-08-2024,11:59,Assault,Property,None,47,Male
+Delhi,09-09-2023,03:00,Theft,Property,Knife,71,Female
+Kolkata,12-10-2024,09:40,Vehicle Theft,Violent,None,55,Male
+Mumbai,03-12-2024,21:54,Burglary,Property,None,73,Female
+Delhi,17-07-2024,21:54,Theft,Property,Knife,47,Male
+Nagpur,28-06-2023,12:41,Theft,Violent,Unknown,22,Male
+Nagpur,07-10-2024,16:01,Robbery,Violent,None,43,Female
+Chennai,06-12-2024,13:13,Vehicle Theft,Property,Blunt object,51,Female
+Pune,03-08-2023,11:35,Assault,Violent,Knife,34,Male
+Hyderabad,04-10-2024,18:28,Assault,Violent,None,62,
+Bengaluru,14-05-2023,23:16,Robbery,Property,None,75,Male
+Pune,28-11-2023,22:26,Assault,Property,Unknown,70,Male
+Kolkata,22-05-2023,22:04,Assault,Violent,Blunt object,72,Female
+Patna,27-07-2024,10:25,Cyber Crime,Violent,Unknown,25,Other
+Nagpur,30-06-2024,13:19,Vandalism,Property,Unknown,17,Male
+Patna,01-09-2023,15:10,Cyber Crime,Cyber,None,69,Male
+Indore,11-01-2024,20:52,Assault,Violent,Blunt object,62,Male
+Indore,16-01-2023,18:49,Assault,Violent,None,43,Female
+Lucknow,01-02-2024,18:19,Vandalism,Property,Knife,59,Female
+Ahmedabad,04-02-2024,20:29,Assault,Property,None,41,Female
+Surat,06-01-2024,14:51,Theft,Cyber,Blunt object,74,Female
+Bhopal,10-03-2024,22:38,Vehicle Theft,Violent,Unknown,77,Male
+Delhi,06-12-2023,21:44,Theft,Violent,Blunt object,42,Male
+Jaipur,28-03-2023,08:15,Burglary,Cyber,Blunt object,75,Female
+Delhi,28-08-2023,21:08,Theft,Violent,Firearm,63,Female
+Kolkata,23-10-2023,07:02,Robbery,Property,None,21,Female
+Patna,15-12-2024,21:53,Theft,Cyber,Knife,45,Male
+Patna,02-02-2023,22:45,Theft,Cyber,Unknown,75,Male
+Bengaluru,27-06-2023,22:10,Robbery,Violent,Unknown,42,Female
+Mumbai,25-05-2023,23:02,Vehicle Theft,Property,None,51,Male
+Chennai,17-09-2024,22:27,Burglary,Property,None,32,Female
+Jaipur,06-05-2024,13:34,Assault,Property,None,17,Male
+Ahmedabad,01-06-2024,23:01,Theft,Violent,None,66,Male
+Ahmedabad,20-03-2024,13:06,Theft,Property,Knife,79,Male
+Patna,09-07-2024,20:27,Theft,Property,Unknown,44,Male
+Jaipur,13-06-2024,14:43,Assault,Violent,None,29,Male
+Patna,02-12-2024,08:09,Vehicle Theft,Property,Firearm,16,Male
+Surat,08-07-2023,18:33,Assault,Cyber,None,37,Male
+Delhi,11-06-2024,13:25,Fraud,Property,None,18,Male
+Delhi,10-12-2023,01:02,Theft,Property,Knife,69,Female
+Chennai,01-12-2024,15:05,Fraud,Property,Unknown,24,Male
+Indore,18-05-2024,23:41,Robbery,Cyber,Unknown,17,Female
+Ahmedabad,01-11-2023,23:07,Burglary,Property,None,73,Female
+Surat,18-02-2023,21:35,Vehicle Theft,Violent,None,67,Female
+Bengaluru,16-11-2024,12:43,Fraud,Violent,Unknown,45,Male
+Mumbai,01-01-2023,13:53,Fraud,Cyber,Unknown,68,Male
+Pune,11-03-2023,16:53,Assault,Violent,None,55,Male
+Bhopal,21-03-2023,15:23,Robbery,Cyber,None,37,Male
+Jaipur,27-01-2023,13:31,Vandalism,Property,None,33,Female
+Surat,17-08-2024,12:22,Vehicle Theft,Cyber,Unknown,65,Male
+Ahmedabad,09-03-2023,11:35,Fraud,Cyber,Knife,61,Female
+Kolkata,22-12-2024,16:12,Robbery,Violent,Firearm,57,Female
+Bengaluru,18-04-2023,21:18,Robbery,Property,Unknown,20,Female
+Bhopal,09-09-2024,21:49,Theft,Property,Blunt object,36,Female
+Lucknow,15-03-2024,08:02,Assault,Violent,Blunt object,71,Male
+Pune,22-09-2023,12:49,Fraud,Violent,Firearm,41,Female
+Chennai,30-06-2024,16:35,Cyber Crime,Property,None,16,Male
+Pune,18-07-2024,20:05,Vandalism,Cyber,Unknown,51,Male
+Mumbai,01-12-2023,22:09,Vehicle Theft,Property,None,75,Male
+Mumbai,27-01-2024,23:49,Burglary,Property,None,52,Male
+Kolkata,22-12-2023,19:50,Assault,Violent,None,68,Female
+Pune,13-09-2024,15:10,Vandalism,Property,None,20,Male
+Hyderabad,09-07-2024,14:12,Vandalism,Property,None,55,Female
+Surat,16-10-2024,18:49,Vehicle Theft,Property,None,51,Female
+Chennai,08-11-2024,06:08,Vandalism,Violent,None,46,Female
+Bhopal,16-10-2024,23:44,Vandalism,Violent,Blunt object,22,Female
+Delhi,09-05-2023,02:00,Burglary,Violent,Knife,43,Male
+Kolkata,08-02-2024,15:11,Theft,Violent,Firearm,78,Male
+Delhi,14-08-2023,23:47,Theft,Property,Blunt object,52,Male
+Delhi,27-06-2024,18:26,Cyber Crime,Violent,None,64,Male
+Indore,18-07-2024,16:41,Vandalism,Property,None,32,Male
+Pune,30-01-2023,14:32,Theft,Cyber,Knife,42,Male
+Pune,17-08-2023,12:24,Fraud,Property,None,77,Female
+Bengaluru,27-10-2023,22:23,Theft,Violent,Unknown,65,Male
+Ahmedabad,29-12-2023,22:59,Theft,Property,Blunt object,51,Female
+Patna,23-09-2023,11:44,Robbery,Property,Unknown,31,Female
+Lucknow,12-07-2024,21:41,Theft,Violent,None,30,Male
+Mumbai,16-08-2024,00:45,Theft,Property,None,51,Female
+Lucknow,19-03-2024,23:42,Assault,Property,Unknown,70,Male
+Ahmedabad,16-04-2023,11:52,Robbery,Property,Knife,44,Other
+Jaipur,17-01-2023,06:42,Assault,Property,Blunt object,33,Male
+Indore,15-09-2024,14:04,Vehicle Theft,Violent,Blunt object,27,Male
+Mumbai,26-11-2023,00:31,Theft,Violent,None,51,Male
+Chennai,14-07-2024,17:56,Vehicle Theft,Property,Knife,17,Male
+Mumbai,24-07-2024,16:47,Vandalism,Property,Unknown,62,Male
+Bhopal,03-06-2024,11:45,Fraud,Property,Knife,41,Male
+Ahmedabad,09-09-2024,15:01,Vehicle Theft,Property,Unknown,61,Male
+Kolkata,10-05-2024,21:25,Assault,Cyber,None,70,Female
+Mumbai,07-08-2024,02:02,Burglary,Property,None,21,Male
+Bhopal,20-12-2024,16:49,Cyber Crime,Property,None,33,Female
+Lucknow,18-01-2024,13:14,Theft,Property,None,16,Male
+Hyderabad,05-09-2024,22:34,Theft,Property,Unknown,32,Male
+Bengaluru,24-04-2024,14:30,Cyber Crime,Violent,None,26,Male
+Ahmedabad,28-08-2024,15:34,Vandalism,Violent,Blunt object,17,Female
+Jaipur,02-05-2023,15:42,Vehicle Theft,Violent,None,27,Male
+Hyderabad,08-03-2023,19:19,Robbery,Violent,None,33,Female
+Ahmedabad,26-06-2023,06:09,Robbery,Property,Blunt object,71,Male
+Hyderabad,04-11-2024,08:42,Cyber Crime,Property,Knife,33,Male
+Bhopal,08-08-2024,13:43,Fraud,Property,Blunt object,35,Male
+Mumbai,27-05-2023,22:29,Burglary,Property,Knife,70,Male
+Kolkata,03-12-2023,10:42,Robbery,Cyber,Knife,41,Other
+Pune,17-09-2024,15:32,Fraud,Property,None,73,Female
+Ahmedabad,21-11-2024,12:07,Robbery,Violent,None,58,Female
+Delhi,28-12-2023,15:49,Fraud,Cyber,None,39,Male
+Hyderabad,21-02-2023,19:13,Fraud,Violent,None,28,Female
+Delhi,03-09-2024,20:43,Assault,Property,None,51,Male
+Chennai,18-04-2023,08:29,Theft,Cyber,Knife,37,Male
+Bengaluru,28-09-2023,00:15,Robbery,Violent,Unknown,66,Male
+Lucknow,12-10-2024,13:04,Assault,Property,None,72,Male
+Indore,18-01-2023,15:05,Cyber Crime,Cyber,Knife,18,Male
+Patna,04-11-2023,06:31,Vehicle Theft,Violent,Unknown,42,Female
+Nagpur,17-01-2024,18:46,Cyber Crime,Violent,None,52,Other
+Pune,05-09-2024,08:31,Cyber Crime,Violent,Knife,54,Male
+Bengaluru,23-08-2024,02:33,Theft,Property,None,27,Male
+Mumbai,06-03-2024,00:42,Robbery,Violent,Blunt object,55,Male
+Bengaluru,25-03-2023,21:54,Assault,Violent,None,14,Male
+Delhi,02-09-2024,03:22,Robbery,Cyber,Firearm,75,Female
+Mumbai,15-09-2023,08:29,Cyber Crime,Violent,None,28,Male
+Jaipur,08-02-2023,09:49,Burglary,Property,Unknown,78,Female
+Lucknow,30-03-2024,15:40,Assault,Violent,None,21,Female
+Bengaluru,12-06-2023,16:50,Fraud,Violent,Blunt object,47,Female
+Patna,13-01-2024,10:51,Theft,Property,Unknown,29,Male
+Delhi,09-08-2024,21:58,Theft,Violent,Blunt object,56,Female
+Kolkata,31-01-2023,15:12,Assault,Cyber,Unknown,42,Female
+Pune,17-09-2023,15:11,Fraud,Cyber,None,72,Male
+Mumbai,26-05-2023,00:56,Burglary,Property,Unknown,61,Female
+Mumbai,17-05-2024,19:53,Vandalism,Property,None,21,Female
+Delhi,02-10-2023,21:01,Vandalism,Property,None,79,Male
+Mumbai,22-07-2024,22:21,Theft,Violent,None,48,Male
+Lucknow,07-08-2023,16:59,Robbery,Property,Blunt object,49,Male
+Ahmedabad,04-10-2023,23:50,Vehicle Theft,Cyber,None,58,Female
+Bhopal,09-06-2023,09:18,Theft,Property,None,24,Male
+Bengaluru,28-08-2024,12:32,Cyber Crime,Property,Unknown,60,Female
+Hyderabad,05-07-2024,13:37,Vehicle Theft,Violent,Blunt object,25,Male
+Chennai,18-09-2024,06:51,Theft,Property,Unknown,44,Male
+Ahmedabad,03-09-2023,18:34,Robbery,Property,Knife,43,Male
+Mumbai,10-04-2024,02:10,Theft,Property,Unknown,38,Female
+Ahmedabad,24-09-2024,16:44,Theft,Cyber,Unknown,40,Female
+Hyderabad,14-10-2023,19:29,Assault,Property,Blunt object,15,Female
+Patna,01-06-2023,09:55,Fraud,Property,Unknown,34,Male
+Jaipur,30-04-2023,14:16,Fraud,Violent,None,67,Female
+Nagpur,23-12-2024,21:21,Robbery,Property,Knife,22,Male
+Delhi,01-08-2024,10:33,Fraud,Property,None,65,Male
+Delhi,14-01-2024,22:32,Burglary,Property,None,70,Male
+Kolkata,02-07-2023,15:24,Vehicle Theft,Cyber,None,75,Female
+Kolkata,05-04-2024,13:26,Theft,Property,None,58,Male
+Nagpur,11-11-2023,13:44,Cyber Crime,Property,Knife,24,Male
+Hyderabad,04-10-2023,14:12,Robbery,Property,None,56,Male
+Mumbai,11-10-2024,23:50,Assault,Cyber,None,20,Male
+Jaipur,01-01-2024,13:04,Cyber Crime,Property,None,32,Male
+Bhopal,19-03-2023,17:47,Burglary,Property,None,30,Male
+Patna,07-03-2023,10:23,Theft,Violent,Blunt object,21,Male
+Patna,11-08-2023,15:51,Vandalism,Cyber,Knife,41,Male
+Hyderabad,03-11-2023,17:56,Fraud,Property,None,53,Male
+Lucknow,08-05-2023,20:00,Assault,Cyber,Firearm,25,Male
+Ahmedabad,16-05-2023,07:19,Theft,Property,Blunt object,28,Female
+Jaipur,25-06-2024,20:33,Vandalism,Property,Blunt object,29,Female
+Mumbai,19-11-2024,22:51,Vandalism,Property,Blunt object,34,Male
+Nagpur,10-04-2023,14:31,Cyber Crime,Property,None,73,Female
+Bengaluru,20-06-2023,21:55,Theft,Property,None,49,Female
+Delhi,02-12-2024,22:11,Theft,Property,Firearm,23,Male
+Delhi,06-12-2023,12:25,Cyber Crime,Property,None,51,Other
+Delhi,03-05-2023,21:35,Theft,Property,Blunt object,49,Female
+Nagpur,01-12-2023,11:45,Robbery,Violent,Blunt object,39,Male
+Delhi,05-05-2023,02:00,Robbery,Violent,Blunt object,51,Male
+Kolkata,23-07-2023,15:55,Cyber Crime,Cyber,None,44,Male
+Kolkata,09-10-2023,10:22,Cyber Crime,Violent,,71,Female
+Surat,24-10-2023,08:35,Theft,Violent,None,54,Male
+Jaipur,16-05-2023,16:13,Vehicle Theft,Property,None,18,Male
+Jaipur,15-09-2023,23:08,Robbery,Property,Knife,63,Male
+Bengaluru,02-07-2024,21:10,Vehicle Theft,Violent,None,74,Female
+Delhi,17-08-2024,01:14,Robbery,Property,Unknown,48,Male
+Hyderabad,31-01-2024,14:55,Vehicle Theft,Violent,None,51,Male
+Chennai,31-01-2023,21:46,Assault,Cyber,None,66,Male
+Jaipur,18-05-2024,22:36,Burglary,Violent,None,36,Female
+Hyderabad,03-07-2024,10:00,Assault,Property,Unknown,67,Female
+Ahmedabad,28-02-2023,21:51,Burglary,Violent,None,63,Male
+Patna,04-12-2024,06:43,Robbery,Property,None,62,Female
+Indore,17-07-2024,22:49,Assault,Property,Unknown,30,Male
+Chennai,04-03-2024,14:06,Fraud,Property,None,51,Female
+Lucknow,14-07-2024,11:15,Vehicle Theft,Property,None,34,Male
+Kolkata,29-03-2023,09:06,Burglary,Cyber,None,36,Male
+Indore,07-12-2023,14:36,Fraud,Cyber,None,55,Female
+Surat,09-12-2023,07:05,Assault,Property,None,50,Male
+Surat,27-12-2024,23:44,Assault,Property,Blunt object,58,Female
+Kolkata,08-05-2023,14:19,Cyber Crime,Property,None,50,Female
+Bhopal,28-10-2024,08:52,Theft,Property,Knife,69,Female
+Bengaluru,09-10-2023,17:51,Assault,Violent,None,72,Male
+Indore,19-01-2024,21:34,Theft,Property,None,18,Male
+Bhopal,09-10-2024,16:11,Vehicle Theft,Violent,None,33,Male
+Mumbai,20-05-2024,01:44,Vehicle Theft,Violent,None,77,Female
+Pune,03-09-2023,08:28,Cyber Crime,Violent,None,16,Male
+Patna,13-02-2024,19:54,Burglary,Cyber,None,17,Male
+Mumbai,12-09-2024,14:51,Assault,Property,None,75,Male
+Hyderabad,25-05-2023,18:09,Theft,Property,Unknown,49,Female
+Ahmedabad,18-01-2024,08:31,Vandalism,Property,Knife,33,Male
+Chennai,25-09-2023,22:22,Robbery,Cyber,None,77,Female
+Mumbai,10-02-2024,16:19,Cyber Crime,Cyber,Unknown,57,Female
+Hyderabad,24-04-2023,10:14,Fraud,Property,Unknown,49,Male
+Hyderabad,30-07-2023,12:00,Vandalism,Property,Blunt object,72,Female
+Pune,17-12-2024,13:53,Vehicle Theft,Property,None,25,Male
+Bhopal,20-12-2024,18:43,Vandalism,Property,None,48,Male
+Hyderabad,08-07-2023,10:47,Theft,Violent,None,73,Male
+Kolkata,19-04-2024,23:03,Assault,Property,None,59,Male
+Delhi,01-11-2024,19:31,Assault,Property,Blunt object,16,Male
+Pune,19-08-2023,13:57,Vehicle Theft,Violent,None,27,Male
+Delhi,19-10-2023,01:45,Vehicle Theft,Property,Firearm,63,Female
+Indore,13-07-2023,11:35,Vandalism,Property,None,80,Male
+Nagpur,13-06-2024,06:19,Assault,Cyber,Firearm,75,Other
+Delhi,24-09-2024,03:31,Burglary,Property,None,34,Female
+Indore,21-04-2023,08:46,Theft,Cyber,None,38,Male
+Lucknow,16-10-2023,16:39,Cyber Crime,Property,None,35,Female
+Mumbai,25-11-2024,22:35,Theft,Violent,None,55,Female
+Mumbai,23-01-2023,21:54,Vehicle Theft,Cyber,Firearm,58,Female
+Jaipur,24-02-2023,06:04,Robbery,Property,Unknown,79,Male
+Jaipur,03-09-2024,17:56,Vehicle Theft,Violent,None,52,Female
+Mumbai,21-02-2024,11:03,Vandalism,Property,None,55,Female
+Bengaluru,24-10-2023,08:48,Cyber Crime,Property,Unknown,62,Female
+Delhi,23-05-2024,21:12,Theft,Violent,None,56,Male
+Nagpur,21-01-2023,14:30,Fraud,Violent,None,76,Female
+Delhi,28-03-2023,22:34,Vehicle Theft,Property,Firearm,74,Male
+Kolkata,09-07-2024,10:42,Assault,Property,None,17,Male
+Indore,21-07-2024,12:00,Assault,Cyber,None,49,Male
+Mumbai,12-07-2024,21:53,Theft,Property,Firearm,15,Female
+Delhi,23-10-2024,00:12,Burglary,Property,Knife,37,Male
+Ahmedabad,30-05-2023,13:05,Fraud,Cyber,Blunt object,48,Male
+Lucknow,01-08-2024,07:28,Burglary,Property,Knife,19,Female
+Bengaluru,12-12-2023,03:46,Vehicle Theft,Cyber,None,40,Female
+Patna,13-04-2023,07:46,Robbery,Violent,Blunt object,48,Female
+Chennai,24-09-2023,21:29,Burglary,Violent,None,36,Male
+Bengaluru,19-02-2023,13:15,Fraud,Property,None,17,Female
+Bengaluru,06-05-2023,21:41,Assault,Cyber,None,48,Male
+Hyderabad,09-03-2023,11:51,Fraud,Violent,Unknown,61,Female
+Delhi,07-06-2023,02:08,Theft,Violent,None,71,Male
+Lucknow,30-09-2023,15:13,Fraud,Property,Blunt object,43,Female
+Hyderabad,03-08-2024,06:22,Burglary,Violent,None,57,Male
+Indore,28-07-2024,12:18,Theft,Property,Firearm,58,Male
+Kolkata,03-12-2023,10:43,Robbery,Property,Blunt object,77,Male
+Nagpur,10-10-2023,16:12,Theft,Property,None,60,Male
+Indore,02-07-2024,19:15,Theft,Property,None,72,Female
+Indore,19-06-2023,11:10,Cyber Crime,Violent,Unknown,41,Male
+Mumbai,19-05-2023,15:49,Fraud,Property,Firearm,54,Male
+Surat,14-01-2023,13:43,Robbery,Property,Knife,22,Female
+Lucknow,03-12-2024,23:16,Burglary,Property,Unknown,41,Female
+Pune,23-10-2024,15:46,Burglary,Property,None,78,Female
+Patna,06-08-2023,23:17,Robbery,Property,Firearm,24,Female
+Surat,25-08-2024,13:12,Robbery,Cyber,Firearm,49,Male
+Ahmedabad,08-07-2024,09:46,Assault,Cyber,Blunt object,43,Female
+Surat,15-04-2024,11:14,Assault,Cyber,None,47,Male
+Hyderabad,26-08-2024,20:15,Burglary,Violent,Knife,62,Male
+Chennai,09-02-2023,15:39,Assault,Cyber,None,80,Male
+Pune,19-06-2024,06:23,Assault,Property,Knife,41,Female
+Bengaluru,05-09-2024,14:13,Fraud,Property,None,41,Female
+Bengaluru,11-11-2024,02:55,Robbery,Property,None,45,Female
+Jaipur,01-05-2024,23:56,Burglary,Property,Unknown,19,Female
+Bengaluru,07-07-2023,08:44,Vandalism,Property,Blunt object,71,Female
+Mumbai,22-05-2024,22:28,Theft,Property,Knife,47,Male
+Patna,24-01-2024,08:53,Burglary,Property,Knife,64,Other
+Hyderabad,05-01-2023,18:46,Assault,Violent,Unknown,44,Male
+Delhi,29-06-2023,14:55,Cyber Crime,Violent,None,19,Male
+Lucknow,05-05-2023,16:14,Assault,Property,Unknown,33,Male
+Mumbai,06-09-2023,19:13,Assault,Cyber,None,18,Male
+Bengaluru,15-05-2024,03:46,Burglary,Violent,Unknown,57,Female
+Pune,19-09-2023,06:53,Burglary,Property,Unknown,27,Male
+Bengaluru,28-08-2023,21:39,Theft,Property,None,64,Female
+Mumbai,04-09-2023,09:04,Cyber Crime,Cyber,None,47,Female
+Lucknow,21-09-2024,22:19,Theft,Cyber,None,78,Female
+Bengaluru,24-02-2024,08:48,Cyber Crime,Property,None,34,Male
+Nagpur,20-02-2024,09:06,Burglary,Property,None,49,Female
+Chennai,18-03-2024,11:53,Fraud,Violent,Knife,20,Female
+Jaipur,09-11-2024,16:04,Vandalism,Property,Knife,34,Male
+Bengaluru,10-09-2024,00:58,Burglary,Property,Unknown,32,Male
+Jaipur,28-06-2024,08:21,Fraud,Property,None,26,Male
+Surat,20-08-2024,13:34,Cyber Crime,Property,Unknown,16,Male
+Kolkata,12-10-2023,07:58,Robbery,Cyber,None,55,Female
+Lucknow,04-06-2024,18:02,Cyber Crime,Property,Blunt object,33,Male
+Pune,24-05-2023,21:13,Assault,Violent,None,69,Female
+Chennai,13-01-2023,22:39,Burglary,Cyber,Knife,37,Female
+Hyderabad,19-03-2024,10:33,Robbery,Violent,Unknown,70,Male
+Bengaluru,30-08-2023,08:30,Vandalism,Property,None,23,Other
