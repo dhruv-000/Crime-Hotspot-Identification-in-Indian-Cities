@@ -37,4 +37,8 @@ streamlit run app.py
 ```
 
 Replace the sample input with the Kaggle CSV using the same column names to explore a real dataset. The priority labels and van counts are a classroom example, not operational police recommendations.
-# Crime-Hotspot-Identification-in-Indian-Cities
+## Notebook walkthrough
+
+Open [`notebooks/exploration.ipynb`](notebooks/exploration.ipynb) for an easy-to-follow explanation of the dataset, data quality checks, cleaning, exploratory plots, K-Means clustering, PCA visualization, and cluster summaries. Run the cells from top to bottom from the project folder (or open the notebook in Jupyter). The notebook uses the same functions as `train_all.py`.
+
+The included 3,000-row dataset is synthetic sample data. Its clusters and classroom patrol priority labels are for demonstrating the workflow only; they are not official crime statistics or real operational recommendations.
