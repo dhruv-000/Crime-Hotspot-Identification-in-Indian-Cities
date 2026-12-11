@@ -5,6 +5,7 @@
 from pathlib import Path
 
 import pandas as pd
+import numpy as np
 import plotly.express as px
 import streamlit as st
 from joblib import load
@@ -40,12 +41,18 @@ def read_model():
     return load(ROOT / "models" / "kmeans_pipeline.joblib")
 
 
+@st.cache_resource
+def read_pca_model():
+    return load(ROOT / "models" / "pca_model.joblib")
+
+
 st.set_page_config(page_title="Crime Hotspot Identification", layout="wide")
 st.title("Crime Hotspot Identification in Indian Cities")
 try:
     crimes = read_data()
     profiles = read_profiles()
     model = read_model()
+    pca_model = read_pca_model()
 except (FileNotFoundError, ValueError) as exc:
     st.error(f"Project files are not ready. Run python train_all.py first. Details: {exc}")
     st.stop()
@@ -101,7 +108,6 @@ with t_patrol:
     time_slot = st.selectbox("Time of Day", sorted(crimes.time_of_day.unique()))
     crime_type = st.selectbox("Crime Type", sorted(crimes.crime_type.unique()))
     hour_for_slot = {"Late Night": 2, "Morning": 9, "Afternoon": 14, "Evening": 20}.get(time_slot, 12)
-    import numpy as np
     sample = pd.DataFrame([{"City": city, "time_of_day": time_slot, "crime_type": crime_type,
                             "hour_sin": np.sin(2 * np.pi * hour_for_slot / 24),
                             "hour_cos": np.cos(2 * np.pi * hour_for_slot / 24)}])
@@ -109,6 +115,11 @@ with t_patrol:
     tier = tier_map.get(predicted, "Unranked")
     st.metric("Predicted cluster", predicted)
     st.write(f"Suggested priority: **{tier}**")
+    encoded_sample = model.named_steps["preprocessor"].transform(sample)
+    if hasattr(encoded_sample, "toarray"):
+        encoded_sample = encoded_sample.toarray()
+    pca_sample = pca_model.transform(encoded_sample)[0]
+    st.caption(f"PCA position for this example: {pca_sample[0]:.2f}, {pca_sample[1]:.2f}")
     vans = st.slider("Total patrol vans", 1, 100, 20)
     summary = allocate_patrol_units(profiles, vans)
     st.dataframe(summary[["cluster", "risk_tier", "crime_count", "recommended_vans", "top_cities"]],

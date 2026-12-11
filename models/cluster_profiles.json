@@ -15,21 +15,6 @@
     "risk_weight":3
   },
   {
-    "cluster":1,
-    "crime_count":872,
-    "dominant_time":"Morning",
-    "dominant_crime":"Theft",
-    "top_cities":[
-      "Chennai",
-      "Ahmedabad",
-      "Lucknow"
-    ],
-    "late_night_share":0.0,
-    "priority_score":872.0,
-    "risk_tier":"Low Patrol Priority",
-    "risk_weight":1
-  },
-  {
     "cluster":2,
     "crime_count":959,
     "dominant_time":"Afternoon",
@@ -43,5 +28,20 @@
     "priority_score":959.0,
     "risk_tier":"Medium Patrol Priority",
     "risk_weight":2
+  },
+  {
+    "cluster":1,
+    "crime_count":872,
+    "dominant_time":"Morning",
+    "dominant_crime":"Theft",
+    "top_cities":[
+      "Chennai",
+      "Ahmedabad",
+      "Lucknow"
+    ],
+    "late_night_share":0.0,
+    "priority_score":872.0,
+    "risk_tier":"Low Patrol Priority",
+    "risk_weight":1
   }
 ]

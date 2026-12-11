@@ -30,7 +30,9 @@ def run_eda(data_path=None, plot_dir=None):
     fig.tight_layout(); fig.savefig(plot_dir / "top_cities.png", dpi=150); plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(8, 5))
-    order = ["Morning", "Afternoon", "Evening", "Late Night", "Unknown"]
+    order = ["Morning", "Afternoon", "Evening", "Late Night"]
+    if "Unknown" in df["time_of_day"].values:
+        order.append("Unknown")
     sns.countplot(data=df, x="time_of_day", order=[x for x in order if x in df.time_of_day.unique()], ax=ax)
     ax.set(title="Incidents by time of day", xlabel="Time of day", ylabel="Incidents")
     fig.tight_layout(); fig.savefig(plot_dir / "time_of_day.png", dpi=150); plt.close(fig)

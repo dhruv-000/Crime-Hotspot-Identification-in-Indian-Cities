@@ -18,8 +18,6 @@ def make_sample_data(rows=3000, seed=19):
     city_weights /= city_weights.sum()
     crimes = ["Theft", "Robbery", "Assault", "Burglary", "Fraud", "Cyber Crime",
               "Vehicle Theft", "Vandalism"]
-    descriptions = ["Theft", "Robbery", "Assault", "Burglary", "Fraud", "Cyber Crime",
-                    "Vehicle Theft", "Vandalism"]
     crime_weights = [0.22, 0.12, 0.15, 0.14, 0.12, 0.11, 0.09, 0.05]
     city = rng.choice(cities, rows, p=city_weights)
     crime = rng.choice(crimes, rows, p=crime_weights)
@@ -34,12 +32,23 @@ def make_sample_data(rows=3000, seed=19):
     dates = pd.Timestamp("2023-01-01") + pd.to_timedelta(rng.integers(0, 730, rows), unit="D")
     weapon = rng.choice(["None", "Knife", "Firearm", "Blunt object", "Unknown"], rows,
                         p=[.5, .14, .05, .13, .18])
+    domain_map = {
+        "Assault": "Violent Crime",
+        "Robbery": "Violent Crime",
+        "Kidnapping": "Violent Crime",
+        "Theft": "Property Crime",
+        "Burglary": "Property Crime",
+        "Vehicle Theft": "Property Crime",
+        "Vandalism": "Property Crime",
+        "Fraud": "Financial/Cyber Crime",
+        "Cyber Crime": "Financial/Cyber Crime",
+    }
     data = pd.DataFrame({
         "City": city,
         "Date of Occurrence": dates.strftime("%d-%m-%Y"),
         "Time of Occurrence": [f"{h:02d}:{rng.integers(0, 60):02d}" for h in hour],
         "Crime Description": crime,
-        "Crime Domain": rng.choice(["Property", "Violent", "Cyber"], rows, p=[.5, .32, .18]),
+        "Crime Domain": pd.Series(crime).map(domain_map).to_numpy(),
         "Weapon Used": weapon,
         "Victim Age": rng.integers(14, 81, rows),
         "Victim Gender": rng.choice(["Male", "Female", "Other"], rows, p=[.55, .43, .02]),
