@@ -1,44 +1,31 @@
 # Crime Hotspot Identification in Indian Cities
 
-## Problem statement
-
-This mini-project groups reported crime incidents by city, time of day, and crime type. The clusters and simple risk profiles can help a student demonstrate how data analysis might support patrol planning. The included dataset is synthetic and should not be treated as real crime statistics.
+This project groups crime incidents by city, time of day, and crime type using K-Means. The clusters and charts are a classroom example for studying patrol planning.
 
 ## Team
 
-| Member | Module | Roll number |
+| Member | Roll number | Work |
 | --- | --- | --- |
-| Krishna Bhedage | Data cleaning | AD3119 |
-| Vishwajeet Baing | EDA | AD3110 |
-| Abhishek Dawalbaje | Clustering | AD3139 |
-| Himanshu Badole | PCA and patrol allocation | AD3108 |
-| Dhruv Gosavi | Runner and app | AD3162 |
+| Krishna Bhedage | AD3119 | Data import and cleaning |
+| Vishwajeet Baing | AD3110 | EDA |
+| Abhishek Dawalbaje | AD3139 | Clustering |
+| Himanshu Badole | AD3108 | PCA and patrol allocation |
+| Dhruv Gosavi | AD3162 | Runner and Streamlit app |
 
-## Project structure
+## Files
 
-```text
-app.py
-train_all.py
-src/                 cleaning, EDA, clustering, PCA, sample generator
-data/                raw and generated CSV files
-models/              saved sklearn and PCA models, cluster profiles
-outputs/plots/        EDA, elbow, silhouette, and PCA figures
-notebooks/exploration.ipynb
-```
+- `train_all.py` runs the training steps.
+- `app.py` contains the Streamlit dashboard.
+- `src/` contains cleaning, EDA, clustering, and PCA modules.
+- `notebooks/exploration.ipynb` shows the project steps.
+- `data/crime_dataset_india.csv` is the input dataset (40,160 records, 14 columns).
+- `data/`, `models/`, and `outputs/plots/` contain project inputs and regenerated results.
 
-## Run it
+The training pipeline reads `data/crime_dataset_india.csv`, cleans the occurrence date/time fields, and regenerates the cleaned data, EDA plots, clustering model, PCA model, and cluster profiles. The dashboard map includes coordinates for each city in this dataset.
 
-Install the packages and train the pipeline. If `data/indian_crimes.csv` is missing, the runner creates a 3,000-row sample file.
+## Run
 
 ```bash
-pip install -r requirements.txt
-python train_all.py
-streamlit run app.py
+.venv/bin/python train_all.py
+.venv/bin/streamlit run app.py
 ```
-
-Replace the sample input with the Kaggle CSV using the same column names to explore a real dataset. The priority labels and van counts are a classroom example, not operational police recommendations.
-## Notebook walkthrough
-
-Open [`notebooks/exploration.ipynb`](notebooks/exploration.ipynb) for an easy-to-follow explanation of the dataset, data quality checks, cleaning, exploratory plots, K-Means clustering, PCA visualization, and cluster summaries. Run the cells from top to bottom from the project folder (or open the notebook in Jupyter). The notebook uses the same functions as `train_all.py`.
-
-The included 3,000-row dataset is synthetic sample data. Its clusters and classroom patrol priority labels are for demonstrating the workflow only; they are not official crime statistics or real operational recommendations.

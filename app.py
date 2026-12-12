@@ -16,13 +16,21 @@ ROOT = Path(__file__).resolve().parent
 PLOTS = ROOT / "outputs" / "plots"
 CITY_COORDS = {
     "Mumbai": (19.0760, 72.8777), "Delhi": (28.6139, 77.2090),
-    "Bengaluru": (12.9716, 77.5946), "Hyderabad": (17.3850, 78.4867),
+    "Bangalore": (12.9716, 77.5946), "Bengaluru": (12.9716, 77.5946),
+    "Hyderabad": (17.3850, 78.4867),
     "Chennai": (13.0827, 80.2707), "Kolkata": (22.5726, 88.3639),
     "Pune": (18.5204, 73.8567), "Jaipur": (26.9124, 75.7873),
     "Lucknow": (26.8467, 80.9462), "Ahmedabad": (23.0225, 72.5714),
     "Surat": (21.1702, 72.8311), "Indore": (22.7196, 75.8577),
     "Patna": (25.5941, 85.1376), "Nagpur": (21.1458, 79.0882),
-    "Bhopal": (23.2599, 77.4126),
+    "Bhopal": (23.2599, 77.4126), "Agra": (27.1767, 78.0081),
+    "Faridabad": (28.4089, 77.3178), "Ghaziabad": (28.6692, 77.4538),
+    "Kalyan": (19.2437, 73.1355), "Kanpur": (26.4499, 80.3319),
+    "Ludhiana": (30.900965, 75.857277), "Meerut": (28.9845, 77.7064),
+    "Nashik": (19.9975, 73.7898), "Rajkot": (22.3039, 70.8022),
+    "Srinagar": (34.0837, 74.7973), "Thane": (19.2183, 72.9781),
+    "Varanasi": (25.3176, 82.9739), "Vasai": (19.3919, 72.8397),
+    "Visakhapatnam": (17.6868, 83.2185),
 }
 
 
@@ -70,11 +78,11 @@ with t_overview:
                                 ["Top cities", "Incidents by time"]):
         path = PLOTS / name
         if path.exists():
-            col.image(str(path), caption=title, use_container_width=True)
+            col.image(str(path), caption=title, width="stretch")
     for name, title in [("crime_types.png", "Crime types"), ("city_time_heatmap.png", "City and time")]:
         if (PLOTS / name).exists():
-            st.image(str(PLOTS / name), caption=title, use_container_width=True)
-    st.dataframe(profiles, use_container_width=True)
+            st.image(str(PLOTS / name), caption=title, width="stretch")
+    st.dataframe(profiles, width="stretch")
 
 with t_map:
     slots = ["All"] + sorted(crimes.time_of_day.dropna().unique().tolist())
@@ -91,17 +99,17 @@ with t_map:
                          hover_name="City", hover_data={"incidents": True, "cluster": True},
                          scope="asia", projection="natural earth", title="City level crime hotspots")
     fig.update_geos(lataxis_range=[5, 38], lonaxis_range=[67, 98])
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 with t_clusters:
     elbow = PLOTS / "elbow_silhouette.png"
     if elbow.exists():
-        st.image(str(elbow), caption="K selection checks", use_container_width=True)
+        st.image(str(elbow), caption="K selection checks", width="stretch")
     pca_view = crimes.dropna(subset=["pca_1", "pca_2"])
     fig = px.scatter(pca_view.sample(min(len(pca_view), 1800), random_state=42), x="pca_1", y="pca_2",
                      color=pca_view.sample(min(len(pca_view), 1800), random_state=42).cluster.astype(str),
                      hover_data=["City", "time_of_day", "crime_type"], title="PCA view of incidents")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 with t_patrol:
     city = st.selectbox("City", sorted(crimes.City.unique()))
@@ -123,4 +131,4 @@ with t_patrol:
     vans = st.slider("Total patrol vans", 1, 100, 20)
     summary = allocate_patrol_units(profiles, vans)
     st.dataframe(summary[["cluster", "risk_tier", "crime_count", "recommended_vans", "top_cities"]],
-                 use_container_width=True)
+                 width="stretch")

@@ -1,46 +1,61 @@
 [
   {
-    "cluster":0,
-    "crime_count":1169,
-    "dominant_time":"Evening",
-    "dominant_crime":"Theft",
+    "cluster":1,
+    "crime_count":10055,
+    "dominant_time":"Late Night",
+    "dominant_crime":"Sexual Assault",
     "top_cities":[
       "Delhi",
       "Mumbai",
-      "Bengaluru"
+      "Bangalore"
     ],
-    "late_night_share":0.2215568862,
-    "priority_score":1428.0,
+    "late_night_share":1.0,
+    "priority_score":20110.0,
     "risk_tier":"High Patrol Priority",
     "risk_weight":3
   },
   {
     "cluster":2,
-    "crime_count":959,
-    "dominant_time":"Afternoon",
-    "dominant_crime":"Fraud",
+    "crime_count":10061,
+    "dominant_time":"Morning",
+    "dominant_crime":"Assault",
     "top_cities":[
-      "Kolkata",
-      "Hyderabad",
-      "Chennai"
+      "Delhi",
+      "Mumbai",
+      "Bangalore"
     ],
     "late_night_share":0.0,
-    "priority_score":959.0,
+    "priority_score":10061.0,
     "risk_tier":"Medium Patrol Priority",
     "risk_weight":2
   },
   {
-    "cluster":1,
-    "crime_count":872,
-    "dominant_time":"Morning",
-    "dominant_crime":"Theft",
+    "cluster":0,
+    "crime_count":10022,
+    "dominant_time":"Afternoon",
+    "dominant_crime":"Public Intoxication",
     "top_cities":[
-      "Chennai",
-      "Ahmedabad",
-      "Lucknow"
+      "Delhi",
+      "Mumbai",
+      "Bangalore"
     ],
     "late_night_share":0.0,
-    "priority_score":872.0,
+    "priority_score":10022.0,
+    "risk_tier":"Low Patrol Priority",
+    "risk_weight":1
+  },
+  {
+    "cluster":3,
+    "crime_count":10022,
+    "dominant_time":"Evening",
+    "dominant_crime":"Robbery",
+    "top_cities":[
+      "Delhi",
+      "Mumbai",
+      "Bangalore"
+    ],
+    "late_night_share":0.0,
+    "priority_score":10022.0,
     "risk_tier":"Low Patrol Priority",
     "risk_weight":1
   }

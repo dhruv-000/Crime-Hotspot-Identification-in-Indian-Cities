@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def load_and_clean(input_path=None, output_path=None):
-    input_path = Path(input_path or ROOT / "data" / "indian_crimes.csv")
+    input_path = Path(input_path or ROOT / "data" / "crime_dataset_india.csv")
     output_path = Path(output_path or ROOT / "data" / "cleaned_crimes.csv")
     df = pd.read_csv(input_path)
     required = ["City", "Date of Occurrence", "Time of Occurrence", "Crime Description"]
@@ -24,8 +24,10 @@ def load_and_clean(input_path=None, output_path=None):
     df["City"] = df["City"].fillna("Unknown").astype(str).str.strip().str.title()
     df["crime_type"] = df["Crime Description"].fillna("Unknown").astype(str).str.strip().str.title()
     date_text = df["Date of Occurrence"].astype(str)
-    df["date"] = pd.to_datetime(date_text, errors="coerce", dayfirst=True)
-    times = pd.to_datetime(df["Time of Occurrence"].astype(str), format="%H:%M", errors="coerce")
+    df["date"] = pd.to_datetime(date_text, format="%m-%d-%Y %H:%M", errors="coerce")
+    # The supplied dataset stores occurrence times with a date and minutes.
+    time_text = df["Time of Occurrence"].astype(str).str.extract(r"(\d{1,2}:\d{2})$")[0]
+    times = pd.to_datetime(time_text, format="%H:%M", errors="coerce")
     missing_time = times.isna()
     df["hour"] = times.dt.hour
     # A missing or malformed time is marked Unknown and encoded as hour zero.
